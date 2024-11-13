@@ -4,6 +4,7 @@ import (
 	"fmt"
 	"math/bits"
 	"math/rand"
+	"sync"
 )
 
 type CoordSet struct {
@@ -78,22 +79,8 @@ type Maze struct {
 	End      Coord
 	Grid     CoordSet
 
-	maxSteps    int
-	cache       map[cacheKey]cacheVal
-	hitCount    int64
-	accessCount int64
-	pruneCount  int64
-	pruneHits   int64
-}
-
-type cacheKey struct {
-	pos       Coord
-	unvisited CoordSet
-}
-
-type cacheVal struct {
-	steps   int
-	reached bool
+	maxSteps int
+	mut      sync.Mutex
 }
 
 func NewMaze(data []string) *Maze {
@@ -106,7 +93,6 @@ func NewMaze(data []string) *Maze {
 		Start:    Coord{0, 1},
 		End:      Coord{rowCount - 1, colCount - 2},
 		Grid:     CoordSet{rows: rowCount, cols: colCount},
-		cache:    make(map[cacheKey]cacheVal),
 	}
 
 	for row, line := range data {
@@ -123,9 +109,7 @@ func NewMaze(data []string) *Maze {
 
 func (m *Maze) Solve() int {
 	m.maxSteps = 0
-	m.cache = make(map[cacheKey]cacheVal)
-	m.hitCount = 0
-	m.accessCount = 0
+
 	if l, reached := m.maxLen(m.Start, m.Grid, 0); reached {
 		return l
 	}
@@ -135,25 +119,13 @@ func (m *Maze) Solve() int {
 func (m *Maze) maxLen(pos Coord, unvisited CoordSet, stepCount int) (maxLen int, reached bool) {
 	if pos == m.End {
 		if stepCount > m.maxSteps {
-			fmt.Printf("So far %d\n", stepCount)
+			m.mut.Lock()
+			defer m.mut.Unlock()
 			m.maxSteps = stepCount
+			fmt.Printf("So far %d\n", stepCount)
 		}
 		return 0, true
 	}
-
-	// some cache / memoization bookkeeping
-	key := cacheKey{pos, unvisited}
-	m.accessCount++
-	if m.accessCount%1_000_000 == 0 {
-		defer m.printCache()
-	}
-	if v, ok := m.cache[key]; ok {
-		m.hitCount++
-		return v.steps, v.reached
-	}
-	defer func() {
-		// m.cache[key] = cacheVal{steps: maxLen, reached: reached}
-	}()
 
 	// now check to see what the next steps could be, based on what
 	// hasn't been visited yet.
@@ -173,9 +145,13 @@ func (m *Maze) maxLen(pos Coord, unvisited CoordSet, stepCount int) (maxLen int,
 		}
 	}
 	if len(nextSteps) > 1 {
-		rand.Shuffle(len(nextSteps), func(i, j int) {
-			nextSteps[i], nextSteps[j] = nextSteps[j], nextSteps[i]
-		})
+		func() {
+			m.mut.Lock()
+			defer m.mut.Unlock()
+			rand.Shuffle(len(nextSteps), func(i, j int) {
+				nextSteps[i], nextSteps[j] = nextSteps[j], nextSteps[i]
+			})
+		}()
 	}
 
 	maxLen = 0
@@ -192,10 +168,19 @@ func (m *Maze) maxLen(pos Coord, unvisited CoordSet, stepCount int) (maxLen int,
 				m.pruneDeadEnds(step2, &nextUnvisited)
 			}
 		}
-		if l, r := m.maxLen(step, nextUnvisited, stepCount+1); r && l+1 > maxLen {
-			maxLen = l + 1
-			reached = true
-		}
+
+		// async call m.maxLen() after attaining weighted semaphore
+		var wg sync.WaitGroup
+		wg.Add(1)
+		go func(maxLen *int, reached *bool) {
+			defer wg.Done()
+
+			if l, r := m.maxLen(step, nextUnvisited, stepCount+1); r && l+1 > *maxLen {
+				*maxLen = l + 1
+				*reached = true
+			}
+		}(&maxLen, &reached)
+		wg.Wait()
 	}
 
 	return maxLen, reached
@@ -205,7 +190,6 @@ func (m *Maze) pruneDeadEnds(pos Coord, unvisited *CoordSet) {
 	// start with pos, building coordinates as it goes
 	// if the maze end is reached, then bail. but if all paths are exhausted,
 	// prune everything visited from pos.
-	m.pruneCount++
 	seen := CoordSet{rows: m.RowCount, cols: m.ColCount}
 	toSee := []Coord{pos}
 	for len(toSee) > 0 {
@@ -232,12 +216,5 @@ func (m *Maze) pruneDeadEnds(pos Coord, unvisited *CoordSet) {
 		}
 	}
 
-	m.pruneHits++
 	unvisited.Subtract(&seen)
-}
-
-func (m *Maze) printCache() {
-	fmt.Printf("accessCount=%d, hitCount=%d, hitPercent=%0.3f, size=%d, pruneCount=%d, pruneHits=%d, maxSteps=%d\n",
-		m.accessCount, m.hitCount, float64(m.hitCount)/float64(m.accessCount)*100.0, len(m.cache),
-		m.pruneCount, m.pruneHits, m.maxSteps)
 }
