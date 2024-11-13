@@ -2,6 +2,7 @@ package day23
 
 import (
 	"fmt"
+	"golang.org/x/sync/semaphore"
 	"math/bits"
 	"math/rand"
 	"sync"
@@ -81,6 +82,7 @@ type Maze struct {
 
 	maxSteps int
 	mut      sync.Mutex
+	sem      *semaphore.Weighted
 }
 
 func NewMaze(data []string) *Maze {
@@ -93,6 +95,7 @@ func NewMaze(data []string) *Maze {
 		Start:    Coord{0, 1},
 		End:      Coord{rowCount - 1, colCount - 2},
 		Grid:     CoordSet{rows: rowCount, cols: colCount},
+		sem:      semaphore.NewWeighted(4),
 	}
 
 	for row, line := range data {
@@ -109,6 +112,7 @@ func NewMaze(data []string) *Maze {
 
 func (m *Maze) Solve() int {
 	m.maxSteps = 0
+	m.sem = semaphore.NewWeighted(4)
 
 	if l, reached := m.maxLen(m.Start, m.Grid, 0); reached {
 		return l
@@ -118,12 +122,14 @@ func (m *Maze) Solve() int {
 
 func (m *Maze) maxLen(pos Coord, unvisited CoordSet, stepCount int) (maxLen int, reached bool) {
 	if pos == m.End {
+		m.mut.Lock()
+		defer m.mut.Unlock()
+
 		if stepCount > m.maxSteps {
-			m.mut.Lock()
-			defer m.mut.Unlock()
 			m.maxSteps = stepCount
 			fmt.Printf("So far %d\n", stepCount)
 		}
+
 		return 0, true
 	}
 
@@ -170,17 +176,24 @@ func (m *Maze) maxLen(pos Coord, unvisited CoordSet, stepCount int) (maxLen int,
 		}
 
 		// async call m.maxLen() after attaining weighted semaphore
-		var wg sync.WaitGroup
-		wg.Add(1)
-		go func(maxLen *int, reached *bool) {
-			defer wg.Done()
+		if m.sem.TryAcquire(1) {
+			var wg sync.WaitGroup
+			wg.Add(1)
+			go func(maxLen *int, reached *bool) {
+				defer wg.Done()
 
-			if l, r := m.maxLen(step, nextUnvisited, stepCount+1); r && l+1 > *maxLen {
-				*maxLen = l + 1
-				*reached = true
+				if l, r := m.maxLen(step, nextUnvisited, stepCount+1); r && l+1 > *maxLen {
+					*maxLen = l + 1
+					*reached = true
+				}
+			}(&maxLen, &reached)
+			wg.Wait()
+		} else {
+			if l, r := m.maxLen(step, nextUnvisited, stepCount+1); r && l+1 > maxLen {
+				maxLen = l + 1
+				reached = true
 			}
-		}(&maxLen, &reached)
-		wg.Wait()
+		}
 	}
 
 	return maxLen, reached
