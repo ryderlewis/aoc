@@ -4,73 +4,49 @@ from .day import Day
 class Day05(Day):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
-        self._seeds = None
-        self._seed_ranges = None
-        self._maps = []
+
+    @staticmethod
+    def is_nice(s: str) -> bool:
+        if any(n in s for n in ('ab', 'cd', 'pq', 'xy')):
+            return False
+        vowel_count = 0
+        twice_count = 0
+        last_c = None
+        for c in s:
+            if c in 'aeiou':
+                vowel_count += 1
+            if c == last_c:
+                twice_count += 1
+            last_c = c
+        return vowel_count >= 3 and twice_count >= 1
 
     def part1(self) -> str:
-        self.parse()
-        return str(min(self.location(s) for s in self._seeds))
+        return str(sum(1 for s in self.data_lines() if self.is_nice(s)))
+
+    @staticmethod
+    def is_nice2(s: str) -> bool:
+        # look for pairs
+        has_pair = False
+        has_double = False
+        for i in range(len(s)):
+            for j in range(i+2, len(s)):
+                if s[i:i+2] == s[j:j+2] and len(s[i:i+2]) == 2:
+                    has_pair = True
+                if s[i] == s[i+2]:
+                    has_double = True
+        return has_pair and has_double
 
     def part2(self) -> str:
-        self.parse()
-        return str(min(self.range_location(s) for s in self._seed_ranges))
+        return str(sum(1 for s in self.data_lines() if self.is_nice2(s)))
 
-    def location(self, seed) -> int:
-        val = seed
-        for curr_map in self._maps:
-            for dest, source, length in curr_map:
-                if source <= val < source + length:
-                    val = dest + val - source
-                    break
-        return val
+if __name__ == '__main__':
+    assert Day05.is_nice('ugknbfddgicrmopn') is True
+    assert Day05.is_nice('aaa') is True
+    assert Day05.is_nice('jchzalrnumimnmhp') is False
+    assert Day05.is_nice('haegwjzuvuyypxyu') is False
+    assert Day05.is_nice('dvszwmarrgswjxmb') is False
 
-    def range_location(self, seed_range: range) -> int:
-        ranges = [seed_range]
-        for curr_map in self._maps:
-            new_ranges = []
-            for curr_range in ranges:
-                r = curr_range
-                for dest, source, length in curr_map:
-                    if r.stop <= source or len(r) == 0:
-                        # r ends before this map begins, and because the map is sorted,
-                        # all the remaining entries will be after this one.
-                        break
-                    if r.start >= source + length:
-                        # r does not overlap this map
-                        continue
-
-                    if r.start < source:
-                        # lop off the part of r that is before the current source
-                        new_ranges.append(range(r.start, source))
-                        r = range(source, r.stop)
-
-                    next_r = range(source + length, r.stop)
-                    r = range(r.start, min(r.stop, source + length))
-                    translated_start = dest + r.start - source
-                    new_ranges.append(range(translated_start, translated_start + len(r)))
-                    r = next_r
-
-                if len(r) > 0:
-                    new_ranges.append(r)
-            ranges = new_ranges
-        return min(r.start for r in ranges)
-
-    def parse(self) -> None:
-        lines = self.data_lines()
-        self._seeds = tuple(map(int, lines.pop(0)[7:].split(' ')))
-        self._seed_ranges = tuple(range(a, a+b) for a, b in zip(self._seeds[::2], self._seeds[1::2]))
-        self._maps = []
-        last_map = None
-
-        for line in lines:
-            if line == "":
-                continue
-            elif 'map:' in line:
-                last_map = []
-                self._maps.append(last_map)
-            else:
-                last_map.append(tuple(map(int, line.split(' '))))
-
-        for m in self._maps:
-            m.sort(key=lambda x: (x[1], x[2]))
+    assert Day05.is_nice2('qjhvhtzxzqqjkmpb') is True
+    assert Day05.is_nice2('xxyxx') is True
+    assert Day05.is_nice2('uurcxstgmygtbstg') is False
+    assert Day05.is_nice2('ieodomkazucvgmuy') is False
