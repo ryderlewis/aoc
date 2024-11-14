@@ -1,4 +1,5 @@
 from .day import Day
+import hashlib
 
 
 class Day04(Day):
@@ -6,29 +7,19 @@ class Day04(Day):
         super().__init__(*args, **kwargs)
 
     def part1(self) -> str:
-        s = 0
-        for card, winning, have in self.cards():
-            matches = [h for h in have if h in winning]
-            if len(matches) > 0:
-                s += 2**(len(matches)-1)
-        return str(s)
+        salt = self.data_lines()[0].strip()
+        i = 1
+        while True:
+            md5_hash = hashlib.md5(f"{salt}{i}".encode()).hexdigest()
+            if md5_hash.startswith("00000"):
+                return str(i)
+            i += 1
 
     def part2(self) -> str:
-        cards = self.cards()
-        copies = [len([h for h in have if h in winning]) for card, winning, have in cards]
-        counts = [1 for _ in range(len(copies))]
-        for i in range(len(counts)):
-            for j in range(copies[i]):
-                counts[i+j+1] += counts[i]
-        return str(sum(counts))
-
-    def cards(self) -> list[tuple]:
-        ret = []
-        for line in self.data_lines():
-            a, c = line.split(' | ')
-            a, b = a.split(': ')
-            card = int(a[4:].strip())
-            winning = tuple(int(n) for n in b.split(' ') if n != '')
-            have = tuple(int(n) for n in c.split(' ') if n != '')
-            ret.append((card, winning, have))
-        return ret
+        salt = self.data_lines()[0].strip()
+        i = 1
+        while True:
+            md5_hash = hashlib.md5(f"{salt}{i}".encode()).hexdigest()
+            if md5_hash.startswith("000000"):
+                return str(i)
+            i += 1
