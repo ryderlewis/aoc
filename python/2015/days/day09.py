@@ -1,5 +1,5 @@
 from .day import Day
-
+from itertools import permutations
 
 class City:
     def __init__(self, name: str):
@@ -21,12 +21,46 @@ class Day09(Day):
         super().__init__(*args, **kwargs)
 
     def part1(self) -> str:
-        for name, city in self.distances().items():
+        distances = self.distances()
+        for name, city in distances.items():
             print(f"{name}: {city}")
-        return ""
+
+        # this is a traveling salesman problem. I think brute force is the only solution.
+        # try traversing all possible paths between cities, starting at all possible
+        # cities (except maybe one, since if it's the beginning city in the optimal solution
+        # it would also be the ending city in the reverse direction)?
+        shortest = None
+        all_cities = list(distances.values())
+        for p in permutations(all_cities):
+            curr_city = p[0]
+            dist = 0
+            for next_city in p[1:]:
+                dist += curr_city.connections[next_city]
+                curr_city = next_city
+            if shortest is None or dist < shortest:
+                shortest = dist
+        return str(shortest)
 
     def part2(self) -> str:
-        pass
+        distances = self.distances()
+        for name, city in distances.items():
+            print(f"{name}: {city}")
+
+        # this is a traveling salesman problem. I think brute force is the only solution.
+        # try traversing all possible paths between cities, starting at all possible
+        # cities (except maybe one, since if it's the beginning city in the optimal solution
+        # it would also be the ending city in the reverse direction)?
+        longest = None
+        all_cities = list(distances.values())
+        for p in permutations(all_cities):
+            curr_city = p[0]
+            dist = 0
+            for next_city in p[1:]:
+                dist += curr_city.connections[next_city]
+                curr_city = next_city
+            if longest is None or dist > longest:
+                longest = dist
+        return str(longest)
 
     def distances(self) -> dict[str, City]:
         cities: dict[str, City] = {}
