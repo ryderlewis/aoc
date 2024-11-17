@@ -1,29 +1,15 @@
 from .day import Day
+import re
+from itertools import permutations
 
 
-class Grid:
-    def __init__(self, rows):
-        self.rows = rows
+class Person:
+    def __init__(self, name: str):
+        self.name = name
+        self.happiness: dict["Person", int] = {}
 
-    def vertical_mirrors(self, smudge_count: int):
-        for i in range(1, len(self.rows[0])):
-            smudges = 0
-            for left, right in zip(range(i-1, -1, -1), range(i, len(self.rows[0]))):
-                smudges += len([1 for r in range(len(self.rows)) if self.rows[r][left] != self.rows[r][right]])
-                if smudges > smudge_count:
-                    break
-            if smudges == smudge_count:
-                yield i
-
-    def horizontal_mirrors(self, smudge_count: int):
-        for i in range(1, len(self.rows)):
-            smudges = 0
-            for top, bottom in zip(range(i-1, -1, -1), range(i, len(self.rows))):
-                smudges += len([1 for c in range(len(self.rows[top])) if self.rows[top][c] != self.rows[bottom][c]])
-                if smudges > smudge_count:
-                    break
-            if smudges == smudge_count:
-                yield i
+    def add_happiness(self, person: "Person", happiness: int) -> None:
+        self.happiness[person] = happiness
 
 
 class Day13(Day):
@@ -31,31 +17,41 @@ class Day13(Day):
         super().__init__(*args, **kwargs)
 
     def part1(self) -> str:
-        s = 0
-        for grid in self.parse():
-            v = sum(grid.vertical_mirrors(0))
-            h = sum(grid.horizontal_mirrors(0))
-            # print(f"{grid}: {v} + 100*{h}")
-            s += v + 100*h
-        return str(s)
+        happiest = 0
+        for perm in permutations(self.parse()):
+            happiness = 0
+            for i in range(len(perm)):
+                a, b = perm[i], perm[(i+1)%len(perm)]
+                happiness += a.happiness[b]
+                happiness += b.happiness[a]
+            happiest = max(happiest, happiness)
+        return str(happiest)
 
     def part2(self) -> str:
-        s = 0
-        for grid in self.parse():
-            v = sum(grid.vertical_mirrors(1))
-            h = sum(grid.horizontal_mirrors(1))
-            # print(f"{grid}: {v} + 100*{h}")
-            s += v + 100*h
-        return str(s)
+        happiest = 0
+        for perm in permutations(self.parse(include_me=True)):
+            happiness = 0
+            for i in range(len(perm)):
+                a, b = perm[i], perm[(i+1)%len(perm)]
+                happiness += a.happiness[b]
+                happiness += b.happiness[a]
+            happiest = max(happiest, happiness)
+        return str(happiest)
 
-    def parse(self) -> tuple[Grid, ...]:
-        grids = []
-        cur_grid = []
+    def parse(self, include_me: bool = False) -> list[Person]:
+        peeps = {}
         for line in self.data_lines():
-            if line == '':
-                grids.append(Grid(cur_grid))
-                cur_grid = []
-            else:
-                cur_grid.append(line)
-        grids.append(Grid(cur_grid))
-        return tuple(grids)
+            m = re.match(r'^(\w+) would (gain|lose) (\d+) happiness units by sitting next to (\w+)\.$', line)
+            assert m is not None
+            name_a, neg, points, name_b = m.groups()
+            person_a = peeps.setdefault(name_a, Person(name_a))
+            person_b = peeps.setdefault(name_b, Person(name_b))
+            points = int(points) if neg == 'gain' else -int(points)
+            person_a.add_happiness(person_b, points)
+        if include_me:
+            me = Person("Me")
+            for p in peeps.values():
+                me.add_happiness(p, 0)
+                p.add_happiness(me, 0)
+            peeps["Me"] = me
+        return list(peeps.values())
