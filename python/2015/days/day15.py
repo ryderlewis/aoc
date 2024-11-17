@@ -1,4 +1,10 @@
+from typing import Iterator
+
 from .day import Day
+from collections import namedtuple
+import re
+
+Ingredient = namedtuple('Ingredient', 'name, capacity durability flavor texture calories')
 
 
 class Day15(Day):
@@ -6,47 +12,51 @@ class Day15(Day):
         super().__init__(*args, **kwargs)
 
     def part1(self) -> str:
-        return str(sum(self.hash(s) for s in self.sequence()))
+        ingredients = self.parse()
+        best_score = 0
+        for counts in self.count_generator(len(ingredients), 100):
+            capacity, durability, flavor, texture = 0, 0, 0, 0
+            for i, c in zip(ingredients, counts):
+                capacity += i.capacity * c
+                durability += i.durability * c
+                flavor += i.flavor * c
+                texture += i.texture * c
+            score = max(capacity,0) * max(durability,0) * max(flavor,0) * max(texture,0)
+            if score > best_score:
+                best_score = score
+        return f"{best_score}"
 
     def part2(self) -> str:
-        boxes = [[] for _ in range(256)]
-        for s in self.sequence():
-            if '=' in s:
-                label, focus = s.split('=')
-                focus = int(focus)
-                box = self.hash(label)
-                arr = boxes[box]
-                found = False
-                for pos in range(len(arr)):
-                    if arr[pos][0] == label:
-                        arr[pos] = (label, focus)
-                        found = True
-                        break
-                if not found:
-                    arr.append((label, focus))
-            else:
-                label = s.rstrip('-')
-                box = self.hash(label)
-                arr = boxes[box]
-                for pos in range(len(arr)):
-                    if arr[pos][0] == label:
-                        arr.pop(pos)
-                        break
+        ingredients = self.parse()
+        best_score = 0
+        for counts in self.count_generator(len(ingredients), 100):
+            capacity, durability, flavor, texture, calories = 0, 0, 0, 0, 0
+            for i, c in zip(ingredients, counts):
+                capacity += i.capacity * c
+                durability += i.durability * c
+                flavor += i.flavor * c
+                texture += i.texture * c
+                calories += i.calories * c
+            if calories != 500:
+                continue
+            score = max(capacity,0) * max(durability,0) * max(flavor,0) * max(texture,0)
+            if score > best_score:
+                best_score = score
+        return f"{best_score}"
 
-        s = 0
-        for i, box in enumerate(boxes):
-            for j, lens in enumerate(box):
-                s += (i+1) * (j+1) * lens[1]
-        return str(s)
+    def parse(self) -> list[Ingredient]:
+        ret = []
+        for line in self.data_lines():
+            name, rest = line.split(':')
+            ingredient = Ingredient(name, *[int(m.group(0)) for m in re.finditer(r'-?\d+', rest)])
+            ret.append(ingredient)
+        return ret
 
-    def sequence(self) -> tuple[str, ...]:
-        return tuple(self.data_lines().pop(0).split(','))
+    def count_generator(self, item_count: int, num: int) -> Iterator[tuple[int, ...]]:
+        if item_count == 1:
+            yield (num,)
+            return
 
-    @staticmethod
-    def hash(s: str) -> int:
-        val = 0
-        for c in s:
-            val += ord(c)
-            val *= 17
-            val %= 256
-        return val
+        for i in range(num+1):
+            for sub in self.count_generator(item_count-1, num-i):
+                yield (i,) + sub
