@@ -1,107 +1,44 @@
+from collections import defaultdict
+
 from .day import Day
+import re
 
+class Reindeer:
+    def __init__(self, name, km_per_sec, fly_sec, rest_sec):
+        self.name = name
+        self.km_per_sec = int(km_per_sec)
+        self.fly_sec = int(fly_sec)
+        self.rest_sec = int(rest_sec)
 
-class Grid:
-    def __init__(self, inputs):
-        self._grid = [list(line) for line in inputs]
-
-    def __str__(self) -> str:
-        output = []
-        for i, line in enumerate(self._grid):
-            starting = 'Grid(' if i == 0 else '     '
-            ending = ')' if i == len(self._grid) - 1 else ''
-            output.append(f"{starting}{''.join(line)}{ending}")
-        return "\n".join(output)
-
-    def load(self) -> int:
-        load = 0
-        for row in range(len(self._grid)):
-            weight = len(self._grid)-row
-            load += weight * len([c for c in self._grid[row] if c == 'O'])
-        return load
-
-    def spin(self) -> None:
-        self.north()
-        self.west()
-        self.south()
-        self.east()
-
-    def north(self) -> None:
-        for row in range(len(self._grid)):
-            for col in range(len(self._grid[0])):
-                if self._grid[row][col] == '.':
-                    curr_row = row
-                    for iter_row in range(row+1, len(self._grid)):
-                        if self._grid[iter_row][col] == 'O':
-                            self._grid[iter_row][col] = '.'
-                            self._grid[curr_row][col] = 'O'
-                            curr_row += 1
-                        elif self._grid[iter_row][col] == '#':
-                            break
-
-    def south(self) -> None:
-        for row in range(len(self._grid)-1, -1, -1):
-            for col in range(len(self._grid[0])):
-                if self._grid[row][col] == '.':
-                    curr_row = row
-                    for iter_row in range(row-1, -1, -1):
-                        if self._grid[iter_row][col] == 'O':
-                            self._grid[iter_row][col] = '.'
-                            self._grid[curr_row][col] = 'O'
-                            curr_row -= 1
-                        elif self._grid[iter_row][col] == '#':
-                            break
-
-    def west(self) -> None:
-        for col in range(len(self._grid[0])):
-            for row in range(len(self._grid)):
-                if self._grid[row][col] == '.':
-                    curr_col = col
-                    for iter_col in range(col+1, len(self._grid[0])):
-                        if self._grid[row][iter_col] == 'O':
-                            self._grid[row][iter_col] = '.'
-                            self._grid[row][curr_col] = 'O'
-                            curr_col += 1
-                        elif self._grid[row][iter_col] == '#':
-                            break
-
-    def east(self) -> None:
-        for col in range(len(self._grid[0])-1, -1, -1):
-            for row in range(len(self._grid)):
-                if self._grid[row][col] == '.':
-                    curr_col = col
-                    for iter_col in range(col-1, -1, -1):
-                        if self._grid[row][iter_col] == 'O':
-                            self._grid[row][iter_col] = '.'
-                            self._grid[row][curr_col] = 'O'
-                            curr_col -= 1
-                        elif self._grid[row][iter_col] == '#':
-                            break
-
+    def how_far(self, seconds: int):
+        cycle_seconds = self.fly_sec + self.rest_sec
+        cycle_count = seconds // cycle_seconds
+        extra_seconds = seconds % cycle_seconds
+        fly_seconds = cycle_count * self.fly_sec + min(self.fly_sec, extra_seconds)
+        return fly_seconds * self.km_per_sec
 
 class Day14(Day):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
 
     def part1(self) -> str:
-        grid = Grid(self.data_lines())
-        grid.north()
-        return str(grid.load())
+        deer = self.parse()
+        return str(max(d.how_far(2503) for d in deer))
 
     def part2(self) -> str:
-        grid = Grid(self.data_lines())
-        memo = {}
-        for i in range(1000):
-            gstr = str(grid)
-            if gstr in memo:
-                # print(f"cycle {i} first seen at {memo[gstr]}")
-                # how many more spins necessary?
-                remaining = (1_000_000_000 - memo[gstr]) % (i - memo[gstr])
-                # print(f"remaining: {remaining}")
-                for _ in range(remaining):
-                    grid.spin()
-                break
-            else:
-                memo[gstr] = i
-            grid.spin()
-        return str(grid.load())
+        deer = self.parse()
+        scores = defaultdict(int)
+        for i in range(1, 2504):
+            winning = max(d.how_far(i) for d in deer)
+            for d in deer:
+                if d.how_far(i) == winning:
+                    scores[d.name] += 1
+        return str(max(scores.values()))
+
+    def parse(self) -> list[Reindeer]:
+        deer = []
+        for line in self.data_lines():
+            m = re.match(r"^(\w+) can fly (\d+) km/s for (\d+) seconds, but then must rest for (\d+) seconds.", line)
+            assert m is not None
+            deer.append(Reindeer(*m.groups()))
+        return deer
