@@ -1,95 +1,74 @@
 from .day import Day
-from collections import namedtuple
 
-Step = namedtuple('Step', 'direction steps')
-Coordinate = namedtuple('Coordinate', 'x y')
+
+class Grid:
+    def __init__(self, lines: list[str], stuck_on: bool = False):
+        row_count = len(lines)
+        col_count = len(lines[0])
+        cells = [False for _ in range(row_count * col_count)]
+        cell_neighbors = [[] for _ in range(row_count * col_count)]
+        for row, line in enumerate(lines):
+            for col, char in enumerate(line):
+                idx = row * col_count + col
+                if char == '#':
+                    cells[idx] = True
+                for nr in (-1, 0, 1):
+                    for nc in (-1, 0, 1):
+                        if nr == 0 and nc == 0:
+                            continue
+                        nrow = row + nr
+                        ncol = col + nc
+                        nidx = nrow * col_count + ncol
+                        if 0 <= nrow < row_count and 0 <= ncol < col_count:
+                            cell_neighbors[idx].append(nidx)
+        self.cells = cells
+        self.cell_neighbors = cell_neighbors
+        self.row_count = row_count
+        self.col_count = col_count
+        self.stuck_on = stuck_on
+        self.corners = [0, col_count-1, len(cells)-col_count, len(cells)-1]
+        if stuck_on:
+            for idx in self.corners:
+                self.cells[idx] = True
+
+    def step(self) -> int:
+        next_cells = self.cells.copy()
+        count = 0
+        for idx, on in enumerate(self.cells):
+            if self.stuck_on and idx in self.corners:
+                next_cells[idx] = True
+            else:
+                neighbors_on = sum(1 for i in self.cell_neighbors[idx] if self.cells[i])
+                next_cells[idx] = (on and neighbors_on in [2, 3]) or (not on and neighbors_on == 3)
+            if next_cells[idx]:
+                count += 1
+        self.cells = next_cells
+        return count
+
+    def __str__(self):
+        parts = [f"Grid: {self.row_count}x{self.col_count}"]
+        # parts.append(f"{self.cell_neighbors=}")
+        for r in range(self.row_count):
+            line = []
+            for c in range(self.col_count):
+                idx = r * self.col_count + c
+                line.append('#' if self.cells[idx] else '.')
+            parts.append(''.join(line))
+        return "\n".join(parts)
 
 
 class Day18(Day):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
 
-    @staticmethod
-    def area(steps: tuple[Step, ...]) -> int:
-        curr = (0, 0)
-        coords = {curr}
-        for s in steps:
-            mod = (0, 0)
-            if s.direction == 'U':
-                mod = (-1, 0)
-            if s.direction == 'D':
-                mod = (1, 0)
-            if s.direction == 'L':
-                mod = (0, -1)
-            if s.direction == 'R':
-                mod = (0, 1)
-
-            for _ in range(s.steps):
-                curr = (curr[0] + mod[0], curr[1] + mod[1])
-                coords.add(curr)
-
-        min_row = min(coord[0] for coord in coords) - 1
-        max_row = max(coord[0] for coord in coords) + 1
-        min_col = min(coord[1] for coord in coords) - 1
-        max_col = max(coord[1] for coord in coords) + 1
-
-        # calculate area by expanding coordinates 1 in each direction, and finding all exterior points
-        trench_size = len(coords)
-        visited = coords
-        to_visit = [(min_row, min_col)]
-        while len(to_visit) > 0:
-            row, col = to_visit.pop(0)
-            if row-1 >= min_row and (row-1, col) not in visited:
-                to_visit.append((row-1, col))
-                visited.add((row-1, col))
-            if row+1 <= max_row and (row+1, col) not in visited:
-                to_visit.append((row+1, col))
-                visited.add((row+1, col))
-            if col-1 >= min_col and (row, col-1) not in visited:
-                to_visit.append((row, col-1))
-                visited.add((row, col-1))
-            if col+1 <= max_col and (row, col+1) not in visited:
-                to_visit.append((row, col+1))
-                visited.add((row, col+1))
-
-        area = (max_row-min_row+1)*(max_col-min_col+1)-len(visited)+trench_size
-        return area
-
     def part1(self) -> str:
-        s = []
-        for line in self.data_lines():
-            direction, steps, _ = line.split()
-            s.append(Step(direction, int(steps)))
-        return str(self.area(tuple(s)))
+        grid = Grid(self.data_lines())
+        for _ in range(100):
+            count = grid.step()
+        return str(count)
 
     def part2(self) -> str:
-        coords = self.coordinates()
-
-        s = 0
-        p = 0
-        for i in range(len(coords)):
-            c1, c2 = coords[i], coords[(i+1) % len(coords)]
-            s += (c1.x * c2.y - c2.x * c1.y)
-            p += abs(c1.x - c2.x) + abs(c1.y - c2.y)
-        polygon_area = abs(s)/2
-        outside_area = 0.5 * p + 1
-
-        return str(int(polygon_area + outside_area))
-
-    def coordinates(self) -> tuple[Coordinate, ...]:
-        ret = []
-        x, y = 0, 0
-        for line in self.data_lines():
-            _, _, rgb = line.split()
-            steps = int(rgb[2:7], 16)
-            di = int(rgb[7:8])
-            if di == 0:  # R
-                x += steps
-            elif di == 1:  # D
-                y -= steps
-            elif di == 2:  # L
-                x -= steps
-            else:  # U
-                y += steps
-            ret.append(Coordinate(x=x, y=y))
-        return tuple(ret[-1:] + ret[:-1])
+        grid = Grid(self.data_lines(), True)
+        for _ in range(100):
+            count = grid.step()
+        return str(count)
