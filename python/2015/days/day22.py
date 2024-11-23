@@ -34,6 +34,12 @@ class Day22(Day):
         super().__init__(*args, **kwargs)
 
     def part1(self) -> str:
+        return str(self.min_mana())
+
+    def part2(self) -> str:
+        return str(self.min_mana(loss_per_turn=1))
+
+    def min_mana(self, loss_per_turn: int = 0) -> int:
         boss = self.parse_boss()
         player = Player(hit_points=50, damage=0, mana=500)
         spells = Spell.spells()
@@ -44,6 +50,11 @@ class Day22(Day):
 
             # apply any effects
             next_player: Player = state.player
+            if loss_per_turn and state.turn == 'p':
+                next_player = next_player._replace(hit_points=next_player.hit_points - loss_per_turn)
+                if next_player.hit_points <= 0:
+                    continue
+
             next_boss: Player = state.boss
             effects = list(state.effects.keys())
             next_effects = {k: v-1 for k, v in state.effects.items() if v > 1}
@@ -55,7 +66,7 @@ class Day22(Day):
 
             if next_boss.hit_points <= 0:
                 # we can safely return now, since no more mana was spent to kill the boss
-                return str(state.total_mana)
+                return state.total_mana
 
             # go ahead and apply mana effects now
             mana_effect = sum(e.mana for e in effects)
@@ -104,10 +115,6 @@ class Day22(Day):
                         turn='p',
                         effects=next_effects.copy(),
                     ))
-
-
-    def part2(self) -> str:
-        return ""
 
     def parse_boss(self) -> Player:
         hp, d = 0, 0
