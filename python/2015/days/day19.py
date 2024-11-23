@@ -1,50 +1,57 @@
 from .day import Day
-from collections import defaultdict
+from collections import defaultdict, deque
 
 
 class Machine:
     def __init__(self, lines: list[str]):
         self.remaps = defaultdict(list)
+        self.reverse_remaps = defaultdict(list)
         self.medicine: str = ""
         for line in lines:
             if " => " in line:
                 start, end = line.split(" => ")
                 self.remaps[start].append(end)
+                self.reverse_remaps[end].append(start)
             elif line:
                 self.medicine = line
 
     def calibration(self) -> int:
-        return len(self.mutations(self.medicine))
+        return len(self.mutations(self.medicine, self.remaps))
 
-    def mutations(self, molecule: str) -> set[str]:
+    @staticmethod
+    def mutations(molecule: str, remaps: dict[str, list[str]], preserve_ar: bool = False) -> set[str]:
         transforms = set()
-        i = 0
-        while i < len(molecule):
-            if (k := molecule[i:i+1]) in self.remaps:
-                for v in self.remaps[k]:
-                    transforms.add(molecule[:i] + v + molecule[i+1:])
-                i += 1
-            elif (k := molecule[i:i+2]) in self.remaps:
-                for v in self.remaps[k]:
-                    transforms.add(molecule[:i] + v + molecule[i+2:])
-                i += 2
-            else:
-                i += 1
+        range_max = len(molecule)
+        if preserve_ar:
+            if (ar_index := molecule.find('Ar')) >= 0:
+                range_max = ar_index
+        for i in range(range_max):
+            for k, vals in remaps.items():
+                if molecule[i:].startswith(k):
+                    for v in vals:
+                        transforms.add(molecule[:i] + v + molecule[i+len(k):])
         return transforms
 
     def steps_to_make_medicine(self) -> int:
-        molecules = [('e', 0)]
+        molecules = deque([('e', 0)])
         seen = set()
         max_steps = 0
         while molecules:
-            molecule, steps = molecules.pop()
-            if steps > max_steps or len(seen) % 1000 == 0:
-                max_steps = max(steps, max_steps)
-                print(f"{steps=}, {len(seen)=}")
+            molecule, steps = molecules.popleft()
+            if steps != max_steps:
+                print(f"{steps=}, {len(molecules)=}, {molecule=}")
+                max_steps = steps
             if molecule == self.medicine:
                 return steps
-            for mutation in self.mutations(molecule):
+            for mutation in self.mutations(molecule, self.remaps, True):
                 if len(mutation) <= len(self.medicine) and mutation not in seen:
+                    # see if this is valid. Keep anything after 'Ar' static to help break the problem
+                    # into small, solvable (in reasonable time) steps.
+                    ar_index = mutation.find('Ar')
+                    if ar_index >= 0 and not self.medicine.endswith(mutation[ar_index:]):
+                        continue
+                    if ar_index > 30 or (ar_index < 0 and len(mutation) > 30):
+                        continue
                     seen.add(mutation)
                     molecules.append((mutation, steps + 1))
         return -1
@@ -59,4 +66,9 @@ class Day19(Day):
 
     def part2(self) -> str:
         machine = Machine(self.data_lines())
+        parts = machine.medicine.split('Ar')
+        print(max(len(p) for p in parts))
+        return ""
+        for mutation in machine.mutations('BAr_XX_BAr_XX_B', machine.remaps, True):
+            print(mutation)
         return str(machine.steps_to_make_medicine())
