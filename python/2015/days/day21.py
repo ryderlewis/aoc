@@ -1,5 +1,4 @@
 import math
-from typing import Iterable
 
 from .day import Day
 from enum import Enum

@@ -1,65 +1,32 @@
 from .day import Day
 from collections import namedtuple
-from collections.abc import Iterable
-from copy import deepcopy
-
-Coord = namedtuple('Coord', 'x y z')
+import heapq
 
 
-class Brick:
-    def __init__(self, identifier: str, start_coord: Coord, end_coord: Coord):
-        s, e = sorted([start_coord, end_coord])
-        self.identifier = identifier
-        self.start_coord = s
-        self.end_coord = e
+Player = namedtuple('Player', ('hit_points', 'damage', 'mana'))
+GameState = namedtuple('GameState', ('total_mana', 'player', 'boss', 'turn', 'effects'))
 
-    def volume(self) -> int:
-        xl = abs(self.start_coord.x - self.end_coord.x)
-        yl = abs(self.start_coord.y - self.end_coord.y)
-        zl = abs(self.start_coord.z - self.end_coord.z)
 
-        lengths = sorted([xl, yl, zl])
-        if lengths[0] != 0 or lengths[1] != 0:
-            raise Exception(f"Unexpected: {self.start_coord}, {self.end_coord}")
+class Spell:
+    def __init__(self, name: str, cost: int, damage: int = 0, armor: int = 0,
+                 heal: int = 0, mana: int = 0, effect: int = 0):
+        self.name = name
+        self.cost = cost
+        self.damage = damage
+        self.armor = armor
+        self.heal = heal
+        self.mana = mana
+        self.effect = effect
 
-        return lengths[-1] + 1
-
-    def coords(self) -> Iterable[Coord]:
-        for x in range(self.start_coord.x, self.end_coord.x+1):
-            for y in range(self.start_coord.y, self.end_coord.y+1):
-                for z in range(self.start_coord.z, self.end_coord.z+1):
-                    yield Coord(x, y, z)
-
-    def fall_coords(self) -> Iterable[Coord]:
-        for x in range(self.start_coord.x, self.end_coord.x+1):
-            for y in range(self.start_coord.y, self.end_coord.y+1):
-                for z in range(self.start_coord.z, self.end_coord.z+1):
-                    yield Coord(x, y, z-1)
-
-    def can_fall(self) -> bool:
-        return self.min_z() > 1
-
-    def fall(self) -> None:
-        self.start_coord = self.start_coord._replace(z=self.start_coord.z-1)
-        self.end_coord = self.end_coord._replace(z=self.end_coord.z-1)
-
-    def min_x(self) -> int:
-        return min(self.start_coord.x, self.end_coord.x)
-
-    def max_x(self) -> int:
-        return max(self.start_coord.x, self.end_coord.x)
-
-    def min_y(self) -> int:
-        return min(self.start_coord.y, self.end_coord.y)
-
-    def max_y(self) -> int:
-        return max(self.start_coord.y, self.end_coord.y)
-
-    def min_z(self) -> int:
-        return min(self.start_coord.z, self.end_coord.z)
-
-    def max_z(self) -> int:
-        return max(self.start_coord.z, self.end_coord.z)
+    @staticmethod
+    def spells() -> list["Spell"]:
+        return [
+            Spell("Magic Missile", 53, damage=4),
+            Spell("Drain", 73, damage=2, heal=2),
+            Spell("Shield", 113, armor=7, effect=6),
+            Spell("Poison", 173, damage=3, effect=6),
+            Spell("Recharge", 229, mana=101, effect=5),
+        ]
 
 
 class Day22(Day):
@@ -67,106 +34,88 @@ class Day22(Day):
         super().__init__(*args, **kwargs)
 
     def part1(self) -> str:
-        bricks = self.parse()
+        boss = self.parse_boss()
+        player = Player(hit_points=50, damage=0, mana=500)
+        spells = Spell.spells()
 
-        fell = True
-        while fell:
-            fell = False
-            for bi, brick in enumerate(bricks):
-                all_coords = set()
-                for b in [x for i, x in enumerate(bricks) if i != bi]:
-                    all_coords.update(b.coords())
-                while brick.can_fall() and not any(fc in all_coords for fc in brick.fall_coords()):
-                    fell = True
-                    print(f"hi ryder: {brick.identifier}")
-                    brick.fall()
+        states = [GameState(0, player, boss, 'p', effects={})]
+        while states:
+            state: GameState = heapq.heappop(states)
 
-        for b in bricks:
-            print(f"{b.identifier}: {b.start_coord}, {b.end_coord}")
+            # apply any effects
+            next_player: Player = state.player
+            next_boss: Player = state.boss
+            effects = list(state.effects.keys())
+            next_effects = {k: v-1 for k, v in state.effects.items() if v > 1}
 
-        supports = {}
-        for bi, brick in enumerate(bricks):
-            # find out if this brick is holding up any other bricks
-            brick_coords = set(brick.coords())
-            supports[brick.identifier] = set()
-            for b in [x for i, x in enumerate(bricks) if i != bi]:
-                if b.can_fall() and any(fc in brick_coords for fc in b.fall_coords()):
-                    supports[brick.identifier].add(b.identifier)
+            # go ahead and apply damage effects now
+            damage_effect = sum(e.damage for e in effects)
+            if damage_effect:
+                next_boss = next_boss._replace(hit_points=next_boss.hit_points-damage_effect)
 
-        supported_by = {b.identifier: set() for b in bricks}
-        for a, a_supports in supports.items():
-            for b in a_supports:
-                if b not in supported_by:
-                    supported_by[b] = set()
-                supported_by[b].add(a)
-        print(f"{supports}")
-        print(f"{supported_by}")
+            if next_boss.hit_points <= 0:
+                # we can safely return now, since no more mana was spent to kill the boss
+                return str(state.total_mana)
 
-        can_disintegrate = 0
-        for b, s in supports.items():
-            if len(s) == 0:
-                # b doesn't support any other bricks
-                can_disintegrate += 1
+            # go ahead and apply mana effects now
+            mana_effect = sum(e.mana for e in effects)
+            if mana_effect:
+                next_player = next_player._replace(mana=next_player.mana+mana_effect)
+
+            if state.turn == 'p':
+                # player's turn - try all the spells
+                for spell in spells:
+                    if spell.cost > next_player.mana:
+                        continue
+                    if spell.effect:
+                        if spell not in next_effects:
+                            eff = {spell: spell.effect}
+                            eff.update(next_effects)
+                            heapq.heappush(states, GameState(
+                                total_mana=state.total_mana + spell.cost,
+                                player=next_player._replace(mana=next_player.mana-spell.cost),
+                                boss=next_boss,
+                                turn='b',
+                                effects=eff,
+                            ))
+                    else:
+                        p, b = next_player, next_boss
+                        if spell.heal:
+                            p = p._replace(hit_points=p.hit_points + spell.heal)
+                        if spell.damage:
+                            b = b._replace(hit_points=b.hit_points - spell.damage)
+                        heapq.heappush(states, GameState(
+                            total_mana=state.total_mana + spell.cost,
+                            player=p._replace(mana=p.mana-spell.cost),
+                            boss=b,
+                            turn='b',
+                            effects=next_effects.copy(),
+                        ))
             else:
-                # b supports other bricks - let's see if any _other_ bricks support the same bricks
-                sole_supporter = False
-                for supported in s:
-                    all_supporters = supported_by[supported]
-                    if len(all_supporters) == 1:
-                        sole_supporter = True
-                        break
-                if not sole_supporter:
-                    can_disintegrate += 1
-        return str(can_disintegrate)
+                # boss's turn
+                armor_effect = sum(e.armor for e in effects)
+                damage = max(1, boss.damage - armor_effect)
+                next_player = next_player._replace(hit_points=next_player.hit_points - damage)
+                if next_player.hit_points > 0:
+                    heapq.heappush(states, GameState(
+                        total_mana=state.total_mana,
+                        player=next_player,
+                        boss=next_boss,
+                        turn='p',
+                        effects=next_effects.copy(),
+                    ))
+
 
     def part2(self) -> str:
-        bricks = self.parse()
+        return ""
 
-        fell = True
-        while fell:
-            fell = False
-            for bi, brick in enumerate(bricks):
-                all_coords = set()
-                for b in [x for i, x in enumerate(bricks) if i != bi]:
-                    all_coords.update(b.coords())
-                while brick.can_fall() and not any(fc in all_coords for fc in brick.fall_coords()):
-                    fell = True
-                    print(f"hi ryder: {brick.identifier}")
-                    brick.fall()
-
-        how_many_fall = 0
-        for bi in range(len(bricks)):
-            bricks_copy = []
-            for i, b in enumerate(bricks):
-                if i != bi:
-                    bricks_copy.append(Brick(b.identifier, b.start_coord, b.end_coord))
-            how_many_fall += self.fall_count(bricks[bi].identifier, tuple(bricks_copy))
-
-        return str(how_many_fall)
-
-    @staticmethod
-    def fall_count(identifier: str, bricks: tuple[Brick, ...]) -> int:
-        fall_ids = set()
-        fell = True
-        while fell:
-            fell = False
-            for bi, brick in enumerate(bricks):
-                all_coords = set()
-                for b in [x for i, x in enumerate(bricks) if i != bi]:
-                    all_coords.update(b.coords())
-                while brick.can_fall() and not any(fc in all_coords for fc in brick.fall_coords()):
-                    fell = True
-                    brick.fall()
-                    fall_ids.add(brick.identifier)
-        print(f"fall_count {identifier}: {len(fall_ids)}")
-        return len(fall_ids)
-
-    def parse(self) -> tuple[Brick, ...]:
-        bricks = []
-        for i, line in enumerate(self.data_lines()):
-            start, end = line.split('~')
-            sc = Coord(*map(int, start.split(',')))
-            ec = Coord(*map(int, end.split(',')))
-            identifier = str(i)
-            bricks.append(Brick(identifier, sc, ec))
-        return tuple(bricks)
+    def parse_boss(self) -> Player:
+        hp, d = 0, 0
+        for line in self.data_lines():
+            label, val = line.split(': ')
+            val = int(val)
+            if label.startswith('Hit'):
+                hp = val
+            elif label.startswith('Dam'):
+                d = val
+        return Player(hit_points=hp, damage=d, mana=0)
