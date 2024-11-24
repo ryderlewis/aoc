@@ -129,25 +129,18 @@ class Machine:
         """
         if molecule[-1] in self.static_atoms() and molecule != self.parsed_medicine:
             return False
+        if len(molecule) > 10 and molecule[0] != self.parsed_medicine[0]:
+            return False
+        if len(molecule) > len(self.parsed_medicine):
+            return False
         medicine_spacing = self.static_atom_spacing(self.parsed_medicine)
         molecule_spacing = self.static_atom_spacing(molecule)
-        while molecule_spacing and len(molecule_spacing) <= len(medicine_spacing):
-            # spaces between static atoms in molecule can grow larger, but not smaller.
-            curr_space, curr_atoms = molecule_spacing[0]
-
-            # ensure we move forward in medicine until curr_space is burned
-            while medicine_spacing:
-                med_space, med_atoms = medicine_spacing[0]
-                medicine_spacing = medicine_spacing[1:]
-                curr_space -= med_space
-                if curr_space <= 0 and curr_atoms == med_atoms:
-                    # we have a match
-                    molecule_spacing = molecule_spacing[1:]
-                    break
-                else:
-                    # look for next med atom
-                    curr_space -= len(med_atoms)
-        return len(molecule_spacing) == 0
+        if len(molecule_spacing) > len(medicine_spacing):
+            return False
+        for (mol_space, mol_atom), (med_space, med_atom) in zip(molecule_spacing, medicine_spacing):
+            if mol_space > med_space or mol_atom != med_atom:
+                return False
+        return True
 
 
 class Day19(Day):
