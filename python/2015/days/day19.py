@@ -1,3 +1,4 @@
+from functools import lru_cache
 from .day import Day
 from collections import defaultdict, deque
 
@@ -5,56 +6,149 @@ from collections import defaultdict, deque
 class Machine:
     def __init__(self, lines: list[str]):
         self.remaps = defaultdict(list)
-        self.reverse_remaps = defaultdict(list)
         self.medicine: str = ""
+        self.parsed_remaps = defaultdict(list)
         for line in lines:
             if " => " in line:
                 start, end = line.split(" => ")
                 self.remaps[start].append(end)
-                self.reverse_remaps[end].append(start)
+                self.parsed_remaps[start].append(self.parse_molecule(end))
             elif line:
                 self.medicine = line
+                self.parsed_medicine = self.parse_molecule(line)
 
+    # used by part 1
     def calibration(self) -> int:
         return len(self.mutations(self.medicine, self.remaps))
 
+    # used by part 1
     @staticmethod
-    def mutations(molecule: str, remaps: dict[str, list[str]], preserve_ar: bool = False) -> set[str]:
+    def mutations(molecule: str, remaps: dict[str, list[str]]) -> set[str]:
         transforms = set()
         range_max = len(molecule)
-        if preserve_ar:
-            if (ar_index := molecule.find('Ar')) >= 0:
-                range_max = ar_index
         for i in range(range_max):
             for k, vals in remaps.items():
                 if molecule[i:].startswith(k):
+                    end_part = molecule[i+len(k):]
                     for v in vals:
-                        transforms.add(molecule[:i] + v + molecule[i+len(k):])
+                        if end_part and v.endswith('Ar'):
+                            continue
+                        transforms.add(molecule[:i] + v + end_part)
         return transforms
 
+    # used by part 2
+    @staticmethod
+    def parse_molecule(molecule: str) -> tuple[str, ...]:
+        atoms = []
+        i = 0
+        while i < len(molecule):
+            j = 1
+            while i+j < len(molecule) and molecule[i+j].islower():
+                j += 1
+            atoms.append(molecule[i:i+j])
+            i += j
+        return tuple(atoms)
+
+    # used by part 2
+    @lru_cache
+    def static_atoms(self) -> set[str]:
+        found_in_replacement = set()
+        for vals in self.remaps.values():
+            for val in vals:
+                for atom in self.parse_molecule(val):
+                    found_in_replacement.add(atom)
+        return found_in_replacement - set(self.remaps)
+
+    @lru_cache(maxsize=256_000)
+    def static_atom_positions(self, molecule: tuple[str, ...]) -> dict[str, tuple[int, ...]]:
+        d = defaultdict(list)
+        for i, atom in enumerate(molecule):
+            if atom in self.static_atoms():
+                d[atom].append(i)
+        return {k: tuple(v) for k, v in d.items()}
+
+    @lru_cache(maxsize=256_000)
+    def static_atom_spacing(self, molecule: tuple[str, ...]) -> tuple[tuple[int, tuple[str, ...]], ...]:
+        vals = []
+        last_pos = 0
+        for i, atom in enumerate(molecule):
+            if atom in self.static_atoms():
+                dist = i - last_pos
+                if dist == 0 and vals:
+                    vals[-1] = (vals[-1][0], vals[-1][1] + (atom,))
+                else:
+                    vals.append((dist, (atom,)))
+                last_pos = i+1
+        return tuple(vals)
+
+    # used by part 2
     def steps_to_make_medicine(self) -> int:
-        molecules = deque([('e', 0)])
-        seen = set()
+        work_items = deque([(0, ('e',))])
         max_steps = 0
-        while molecules:
-            molecule, steps = molecules.popleft()
-            if steps != max_steps:
-                print(f"{steps=}, {len(molecules)=}, {molecule=}")
+        iterations = 0
+        skipped_seen = 0
+        skipped_fail = 0
+        last_seen = set()
+        seen = set()
+        while work_items:
+            steps, molecule = work_items.popleft()
+            iterations += 1
+            if steps != max_steps or iterations % 100_000 == 0:
                 max_steps = steps
-            if molecule == self.medicine:
-                return steps
-            for mutation in self.mutations(molecule, self.remaps, True):
-                if len(mutation) <= len(self.medicine) and mutation not in seen:
-                    # see if this is valid. Keep anything after 'Ar' static to help break the problem
-                    # into small, solvable (in reasonable time) steps.
-                    ar_index = mutation.find('Ar')
-                    if ar_index >= 0 and not self.medicine.endswith(mutation[ar_index:]):
+                print(f"{max_steps=}, {iterations=}, {skipped_seen=}, {skipped_fail=} {molecule=}")
+            for i, atom in enumerate(molecule):
+                for replacement in self.parsed_remaps[atom]:
+                    next_molecule = molecule[:i] + replacement + molecule[i+1:]
+                    if next_molecule in seen or next_molecule in last_seen:
+                        skipped_seen += 1
                         continue
-                    if ar_index > 30 or (ar_index < 0 and len(mutation) > 30):
-                        continue
-                    seen.add(mutation)
-                    molecules.append((mutation, steps + 1))
-        return -1
+                    else:
+                        seen.add(next_molecule)
+                        if len(seen) > 256_000:
+                            last_seen = seen
+                            seen = set()
+
+                    if self.could_be_medicine(next_molecule):
+                        if next_molecule == self.parsed_medicine:
+                            return steps + 1
+                        else:
+                            work_items.append((steps+1, next_molecule))
+                    else:
+                        skipped_fail += 1
+        return 0
+
+    # used by part 2
+    @lru_cache(maxsize=256_000)
+    def could_be_medicine(self, molecule: tuple[str, ...]) -> bool:
+        """
+        checks if `molecule` could possibly be self.medicine. It does this by
+        looking at the order and position of the static atoms in `molecule`, as
+        well as the static atoms in `self.medicine`. Note that the relative order
+        of the static atoms must match, and the distance between them cannot
+        exceed the distance between them in `self.medicine`.
+        """
+        if molecule[-1] in self.static_atoms() and molecule != self.parsed_medicine:
+            return False
+        medicine_spacing = self.static_atom_spacing(self.parsed_medicine)
+        molecule_spacing = self.static_atom_spacing(molecule)
+        while molecule_spacing and len(molecule_spacing) <= len(medicine_spacing):
+            # spaces between static atoms in molecule can grow larger, but not smaller.
+            curr_space, curr_atoms = molecule_spacing[0]
+
+            # ensure we move forward in medicine until curr_space is burned
+            while medicine_spacing:
+                med_space, med_atoms = medicine_spacing[0]
+                medicine_spacing = medicine_spacing[1:]
+                curr_space -= med_space
+                if curr_space <= 0 and curr_atoms == med_atoms:
+                    # we have a match
+                    molecule_spacing = molecule_spacing[1:]
+                    break
+                else:
+                    # look for next med atom
+                    curr_space -= len(med_atoms)
+        return len(molecule_spacing) == 0
+
 
 class Day19(Day):
     def __init__(self, *args, **kwargs):
@@ -66,9 +160,4 @@ class Day19(Day):
 
     def part2(self) -> str:
         machine = Machine(self.data_lines())
-        parts = machine.medicine.split('Ar')
-        print(max(len(p) for p in parts))
-        return ""
-        for mutation in machine.mutations('BAr_XX_BAr_XX_B', machine.remaps, True):
-            print(mutation)
         return str(machine.steps_to_make_medicine())
