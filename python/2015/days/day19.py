@@ -97,6 +97,8 @@ class Machine:
                 max_steps = steps
                 print(f"{max_steps=}, {iterations=}, {skipped_seen=}, {skipped_fail=} {molecule=}")
             for i, atom in enumerate(molecule):
+                if atom == self.parsed_medicine[i]:
+                    continue
                 for replacement in self.parsed_remaps[atom]:
                     next_molecule = molecule[:i] + replacement + molecule[i+1:]
                     if next_molecule in seen or next_molecule in last_seen:
@@ -127,9 +129,9 @@ class Machine:
         of the static atoms must match, and the distance between them cannot
         exceed the distance between them in `self.medicine`.
         """
-        if molecule[-1] in self.static_atoms() and molecule != self.parsed_medicine:
+        if len(molecule) > 5 and molecule[-1] in self.static_atoms() and molecule != self.parsed_medicine:
             return False
-        if len(molecule) > 10 and molecule[0] != self.parsed_medicine[0]:
+        if len(molecule) > 20 and molecule[0] != self.parsed_medicine[0]:
             return False
         if len(molecule) > len(self.parsed_medicine):
             return False
@@ -137,9 +139,16 @@ class Machine:
         molecule_spacing = self.static_atom_spacing(molecule)
         if len(molecule_spacing) > len(medicine_spacing):
             return False
-        for (mol_space, mol_atom), (med_space, med_atom) in zip(molecule_spacing, medicine_spacing):
-            if mol_space > med_space or mol_atom != med_atom:
+        for (mol_space, mol_atom) in molecule_spacing:
+            med_space = 0
+            while medicine_spacing and medicine_spacing[0][1] != mol_atom:
+                med_space += medicine_spacing[0][0] + len(medicine_spacing[0][1])
+                medicine_spacing = medicine_spacing[1:]
+            if not medicine_spacing:
                 return False
+            if medicine_spacing[0][0] + med_space < mol_space:
+                return False
+            medicine_spacing = medicine_spacing[1:]
         return True
 
 
