@@ -1,18 +1,13 @@
 from functools import lru_cache
 from .day import Day
-from collections import defaultdict, deque
-from dataclasses import dataclass
+from collections import defaultdict, deque, Counter
 import heapq
 
 
-@dataclass(frozen=True)
-class Squeeze:
-    offset: int
-    bleed_left: bool
-    bleed_right: bool
-    left_atoms: tuple[str, ...]
-    right_atoms: tuple[str, ...]
-    middle_atoms: tuple[str, ...]
+L_PAREN = 'Rn'
+R_PAREN = 'Ar'
+MIDDLE_Y = 'Y'
+START_C = 'C'
 
 
 class Machine:
@@ -20,16 +15,19 @@ class Machine:
         self.remaps = defaultdict(list)
         self.medicine: str = ""
         self.parsed_remaps = defaultdict(list)
-        self.squeezes: list[Squeeze] = []
+        reverse_remaps = {}
         for line in lines:
             if " => " in line:
                 start, end = line.split(" => ")
                 self.remaps[start].append(end)
                 self.parsed_remaps[start].append(self.parse_molecule(end))
+                assert end not in reverse_remaps
+                reverse_remaps[end] = start
             elif line:
                 self.medicine = line
                 self.parsed_medicine = self.parse_molecule(line)
-        self._populate_squeezes()
+        self.reverse_remaps = {k: reverse_remaps[k]
+                               for k in sorted(reverse_remaps.keys(), key=lambda x: -len(reverse_remaps[x]))}
 
     # used by part 1
     def calibration(self) -> int:
@@ -82,24 +80,20 @@ class Machine:
         return {k: tuple(v) for k, v in d.items()}
 
     @lru_cache(maxsize=256_000)
-    def static_atom_spacing(self, molecule: tuple[str, ...]) -> tuple[tuple[int, tuple[str, ...]], ...]:
+    def static_atom_spacing(self, molecule: tuple[str, ...]) -> tuple[tuple[tuple[str, ...], ...], ...]:
         vals = []
         last_pos = 0
         for i, atom in enumerate(molecule):
             if atom in self.static_atoms():
-                dist = i - last_pos
-                if dist == 0 and vals:
-                    vals[-1] = (vals[-1][0], vals[-1][1] + (atom,))
-                else:
-                    vals.append((dist, (atom,)))
+                vals.append((molecule[last_pos:i], (atom,)))
                 last_pos = i+1
         if last_pos < len(molecule):
-            vals.append((len(molecule)-last_pos, ()))
+            vals.append((molecule[last_pos:], ()))
         return tuple(vals)
 
     # used by part 2
     def steps_to_make_medicine(self) -> int:
-        work_items = deque([(0, ('e',))])
+        work_items = [(0, 0, ('e',), self.parsed_medicine)]
         max_steps = 0
         iterations = 0
         skipped_seen = 0
@@ -107,7 +101,7 @@ class Machine:
         last_seen = set()
         seen = set()
         while work_items:
-            steps, molecule = work_items.popleft()
+            _, steps, molecule, medicine_remaining = heapq.heappop(work_items)
             iterations += 1
             if steps != max_steps or iterations % 100_000 == 0:
                 max_steps = steps
@@ -117,10 +111,11 @@ class Machine:
                     match_len += 1
                 matching, non_matching = squeezed_molecule[-match_len:], squeezed_molecule[:-match_len]
                 print(f"{max_steps=}, {iterations=}, {skipped_seen=}, {skipped_fail=}, {matching=}, {non_matching=}")
+
             for i, atom in enumerate(molecule):
-                if atom == self.parsed_medicine[i-len(molecule)]:
-                    continue
                 for replacement in self.parsed_remaps[atom]:
+                    if i > 0 and 'C' in replacement:
+                        continue
                     next_molecule = molecule[:i] + replacement + molecule[i+1:]
                     if next_molecule in seen or next_molecule in last_seen:
                         skipped_seen += 1
@@ -132,13 +127,23 @@ class Machine:
                             seen = set()
 
                     if self.could_be_medicine(next_molecule):
-                        if next_molecule == self.parsed_medicine:
+                        if next_molecule == medicine_remaining:
                             return steps + 1
                         else:
-                            work_items.append((steps+1, next_molecule))
+                            match_len = self.match_len(next_molecule)
+                            heapq.heappush(work_items, (-match_len*5, steps+1, next_molecule, medicine_remaining))
                     else:
                         skipped_fail += 1
         return 0
+
+    def match_len(self, molecule: tuple[str, ...]) -> int:
+        l = 0
+        for m, x in zip(reversed(molecule), reversed(self.parsed_medicine)):
+            if m == x:
+                l += 1
+            else:
+                break
+        return l
 
     # used by part 2
     @lru_cache(maxsize=256_000)
@@ -155,7 +160,9 @@ class Machine:
             return False
         medicine_spacing = self.static_atom_spacing(self.parsed_medicine)
         molecule_spacing = self.static_atom_spacing(molecule)
-        for (mol_space, mol_atom), (med_space, med_atom) in zip(reversed(molecule_spacing), reversed(medicine_spacing)):
+        for (mol_chars, mol_atom), (med_chars, med_atom) in zip(reversed(molecule_spacing), reversed(medicine_spacing)):
+            mol_space = len(mol_chars)
+            med_space = len(med_chars)
             if len(mol_atom) == 0:
                 if mol_space > med_space + len(med_atom):
                     return False
@@ -167,95 +174,27 @@ class Machine:
                 return False
         # make sure all but the first 2 molecule sections are exact matches
         if len(molecule_spacing) > 3:
-            last_n = sum(ms[0] + len(ms[1]) for ms in molecule_spacing[3:])
+            last_n = sum(len(ms[0]) + len(ms[1]) for ms in molecule_spacing[3:])
             if not self.molecule_endswith(self.parsed_medicine, molecule[-last_n:]):
                 return False
         return True
 
-    def _populate_squeezes(self) -> None:
-        medicine_spacing = self.static_atom_spacing(self.parsed_medicine)
-        self.squeezes = []
-        offset = 0
-        for i, m in enumerate(medicine_spacing):
-            if i > 0:
-                squeeze = Squeeze(
-                    offset = offset,
-                    bleed_left = i > 1,
-                    bleed_right = i < len(medicine_spacing) - 1,
-                    left_atoms = medicine_spacing[i-1][1],
-                    right_atoms = m[1],
-                    middle_atoms = self.parsed_medicine[offset:offset+m[0]],
-                )
-                self.squeezes.append(squeeze)
-            offset += m[0] + len(m[1])
-
     def print_interesting_info(self) -> None:
         static_atoms = self.static_atoms()
         print(f"{static_atoms=}")
+        counter = Counter([a for a in self.parsed_medicine if a in static_atoms])
+        print(f"{counter=}")
         medicine_spacing = self.static_atom_spacing(self.parsed_medicine)
         print(f"{medicine_spacing=}")
         med_len = sum(x[0] + len(x[1]) for x in medicine_spacing)
         print(f"{med_len=}, {len(self.parsed_medicine)=}")
         skip_lens = [x[0] for x in medicine_spacing]
         print(f"{sorted(skip_lens)=}")
-        for squeeze in self.squeezes:
-            print(f"{squeeze=}")
         print(f"{self.static_atom_spacing(('H', 'O', 'H'))=}")
         print(f"{self.static_atom_spacing(('H', 'Y', 'H'))=}")
         print(f"{self.static_atom_spacing(('Ar', 'Y', 'H'))=}")
         print(f"{self.static_atom_spacing(('O', 'Ar', 'Y', 'H'))=}")
         print(f"{self.static_atom_spacing(('O', 'Ar', 'Y', 'H', 'Y'))=}")
-        print([s for s in self.squeezes if s.left_atoms == s.right_atoms])
-
-    def do_part_2(self) -> int:
-        # try different starting points for the starting molecule
-        min_steps = None
-        for i in range(len(self.squeezes)):
-            length = self.length_from_squeezes(i)
-            if length is not None:
-                if min_steps is None:
-                    min_steps = length
-                else:
-                    min_steps = min(length, min_steps)
-            print(f"length_from_squeezes({i})={length}. {min_steps=}")
-        return min_steps
-
-    def length_from_squeezes(self, squeeze_index: int) -> int | None:
-        # start at the current index, then fill left followed by fill right
-        steps, left, right = self.steps_for_squeeze(self.squeezes[squeeze_index], ('e',), True, True)
-        if steps is None:
-            return None
-        for i in range(squeeze_index-1, -1, -1):
-            s, left, _ = self.steps_for_squeeze(self.squeezes[i], left, True, False)
-            if s is None:
-                return None
-            steps += s
-        for i in range(squeeze_index+1, len(self.squeezes)):
-            s, _, right = self.steps_for_squeeze(self.squeezes[i], right, False, True)
-            if s is None:
-                return None
-            steps += s
-        return steps
-
-    @lru_cache(maxsize=None)
-    def steps_for_squeeze(
-        self,
-        squeeze: Squeeze,
-        starting: tuple[str, ...],
-        go_left: bool,
-        go_right: bool
-    ) -> tuple[int | None, tuple[str, ...], tuple[str, ...]]:
-        static_atoms = self.static_atoms()
-        if len(starting) > len(squeeze.middle_atoms):
-            return None, (), ()
-        seen = {starting}
-        work_items = deque([(0, starting)])
-        while work_items:
-            steps, molecule = work_items.popleft()
-            static_spacing = self.static_atom_spacing(molecule)
-            for i, m in enumerate(molecule):
-                # TODO(ryder) HERE HERE
-                pass
 
     @staticmethod
     def molecule_contains(tuple2: tuple[str, ...], tuple1: tuple[str, ...]) -> bool:
@@ -286,6 +225,26 @@ class Machine:
             return False
         return tuple2[-len(tuple1):] == tuple1
 
+    def do_part_2_reverse(self) -> int:
+        work_items = [(0, 0, self.medicine)]
+        iterations = 0
+        while work_items:
+            steps, statics_eliminated, molecule = heapq.heappop(work_items)
+            iterations += 1
+            if molecule == ('e',):
+                return steps
+            if iterations % 1000 == 0:
+                print(f"{iterations=}, {steps=}, {statics_eliminated=}, {len(molecule)=}")
+            for k, v in self.reverse_remaps.items():
+                idx = molecule.find(k)
+                while idx >= 0:
+                    next_molecule = molecule[:idx] + v + molecule[idx+len(k):]
+                    next_eliminated = statics_eliminated - sum(1 for x in self.parse_molecule(k) if x in self.static_atoms())
+                    next_steps = steps + 1
+                    heapq.heappush(work_items, (next_steps, next_eliminated, next_molecule))
+                    idx = molecule.find(k, idx+1)
+        return 0
+
 class Day19(Day):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -296,6 +255,10 @@ class Day19(Day):
 
     def part2(self) -> str:
         machine = Machine(self.data_lines())
-        # machine.print_interesting_info()
-        return str(machine.steps_to_make_medicine())
-        # return str(machine.do_part_2())
+        change_count = 0
+        for atom in machine.parsed_medicine:
+            if atom == MIDDLE_Y:
+                change_count -= 1
+            elif atom not in (START_C, L_PAREN, R_PAREN):
+                change_count += 1
+        return str(change_count)
