@@ -24,11 +24,34 @@ class Machine:
     def reset(self, a: int = 0, b: int = 0, c: int = 0, d: int = 0) -> None:
         self.registers = dict(a=a, b=b, c=c, d=d)
 
-    def run(self, instructions: list[Instruction], a: int = 0, b: int = 0, c: int = 0, d: int = 0) -> None:
+    def run(
+            self,
+            instructions: list[Instruction],
+            a: int = 0,
+            b: int = 0,
+            c: int = 0,
+            d: int = 0,
+            debug: bool = False,
+    ) -> None:
         self.reset(a, b, c, d)
         idx = 0
+        instruction = instructions[idx]
+        iteration = 0
+
+        def debug_func() -> None:
+            if not debug:
+                return
+            nonlocal instruction, idx
+            print(f"{idx=}, {instruction=}, {self.registers=}")
+
         while 0 <= idx < len(instructions):
+            iteration += 1
+
+            if debug and iteration % 10_000_000 == 0:
+                print(f"{iteration=}, {idx=}, {instruction=}, {self.registers=}")
+
             instruction = instructions[idx]
+            debug_func()
             if instruction.action == Action.CPY:
                 if isinstance(instruction.val2, str):
                     src_val = (instruction.val1 if isinstance(instruction.val1, int)
@@ -75,15 +98,15 @@ class Day23(Day):
         super().__init__(*args, **kwargs)
 
     def part1(self) -> str:
-        instructions = self.parse()
         machine = Machine()
-        machine.run(instructions, a=7)
+        instructions = self.parse()
+        machine.run(instructions, a=7, debug=False)
         return str(machine.registers['a'])
 
     def part2(self) -> str:
         instructions = self.parse()
         machine = Machine()
-        machine.run(instructions, a=12)
+        machine.run(instructions, a=12, debug=False)
         return str(machine.registers['a'])
 
     def parse(self) -> list[Instruction]:
