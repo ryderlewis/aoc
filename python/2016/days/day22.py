@@ -75,7 +75,24 @@ class Day22(Day):
         rows = max(n.y for n in nodes) + 1
         assert len(ndict) == rows * cols
         assert all((x, y) in ndict for x in range(cols) for y in range(rows))
+        used_max = max(n.used for n in nodes)
+        size_max = max(n.size for n in nodes)
+        used_len = len(str(used_max))
+        size_len = len(str(size_max))
 
+        for y in range(rows):
+            for x in range(cols):
+                node = ndict[(x, y)]
+                if x > 0:
+                    print(f" ", end='')
+                print(f"{node.used:{used_len}d}/{node.size:{size_len}d}", end='')
+            print()
+            """
+            ultimately, this was just a maze problem that was easily traced by hand once it was
+            obvious where the huge data spots were (basically a wall in the maze).
+            """
+
+        """
         grid_state = [n for n in nodes]
         for n in nodes:
             if n.y == 0 and n.x == cols - 1:
@@ -127,6 +144,7 @@ class Day22(Day):
                                 work_items.append((steps+1, new_state))
                             else:
                                 skipped += 1
+        """
         return ""
 
     def parse(self) -> list[Node]:
