@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+venv/
+.tools/
+.build/
+reports/
+__pycache__/
+*.py[cod]
+target/
+.idea/
+*.iml

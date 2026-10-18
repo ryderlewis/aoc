@@ -1,0 +1,61 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "AoC: setup year",
+      "type": "process",
+      "command": "${workspaceFolder}/../../aoc",
+      "args": [
+        "setup",
+        "--lang",
+        "c",
+        "--year",
+        "2017"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "AoC: run day",
+      "type": "process",
+      "command": "${workspaceFolder}/../../aoc",
+      "args": [
+        "run",
+        "2017",
+        "${input:day}",
+        "--lang",
+        "c"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "AoC: build day",
+      "type": "process",
+      "command": "${workspaceFolder}/../../aoc",
+      "args": [
+        "build",
+        "2017",
+        "${input:day}",
+        "--lang",
+        "c"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "day",
+      "type": "promptString",
+      "description": "AoC day",
+      "default": "23"
+    }
+  ]
+}

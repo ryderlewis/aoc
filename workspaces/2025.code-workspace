@@ -1,0 +1,11 @@
+{
+  "folders": [
+    {
+      "name": "python 2025",
+      "path": "../python/2025"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": false
+  }
+}

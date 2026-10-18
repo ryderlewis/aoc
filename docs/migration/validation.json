@@ -1,0 +1,120 @@
+{
+  "validated_utc": "2026-10-18T21:54:20.220676+00:00",
+  "imported_files_verified": 587,
+  "original_files_verified": 622,
+  "original_repositories_unchanged": 9,
+  "original_heads_refs_and_clean_status_unchanged": true,
+  "history": {
+    "commits_verified": 215,
+    "preserved_fields": [
+      "author name",
+      "author email",
+      "author date",
+      "committer name",
+      "committer email",
+      "committer date",
+      "commit message"
+    ],
+    "all_import_tips_are_ancestors_of_main": true,
+    "file_modes_and_git_blobs_verified": 587
+  },
+  "infrastructure_tests": {
+    "passed": 14,
+    "failed": 0,
+    "log": "/Users/ryder/Projects/.aoc-migration/20261018T214226Z/infrastructure-tests.log",
+    "real_blank_template_languages": [
+      "python",
+      "go",
+      "rust",
+      "c"
+    ]
+  },
+  "editor": {
+    "valid_json_configs": 41,
+    "valid_workspaces": 9,
+    "all_folder_paths_exist": true,
+    "gui_debugging_manually_tested": false
+  },
+  "execution": {
+    "initial_sweep_timeout_seconds": 3,
+    "initial_sweep_counts": {
+      "timeout": 30,
+      "ok": 252,
+      "skipped": 121
+    },
+    "initial_sweep_report": "reports/20261018T214728Z-2a2e30/report.json",
+    "followup_timeout_seconds": 15,
+    "comparison_summary": {
+      "matching-output": 252,
+      "original-nondeterministic-output": 1,
+      "time-limited": 29,
+      "status-difference": 0,
+      "output-difference": 0
+    },
+    "completed_after_followups": 253,
+    "still_time_limited": 29,
+    "time_limited_entries": [
+      "c/2017/23/native",
+      "go/2023/23/native",
+      "python/2015/20/1",
+      "python/2016/05/2",
+      "python/2016/11/1",
+      "python/2016/11/2",
+      "python/2016/12/2",
+      "python/2016/14/2",
+      "python/2016/23/2",
+      "python/2017/15/1",
+      "python/2017/15/2",
+      "python/2017/18/2",
+      "python/2017/23/2",
+      "python/2018/06/1",
+      "python/2023/17/1",
+      "python/2023/17/2",
+      "python/2023/21/2",
+      "python/2023/22/1",
+      "python/2023/22/2",
+      "python/2023/23/1",
+      "python/2023/23/2",
+      "python/2024/06/2",
+      "python/2024/09/1",
+      "python/2024/14/2",
+      "python/2024/18/2",
+      "python/2024/23/1",
+      "python/2024/23/2",
+      "python/2025/09/2",
+      "python/2025/10/2"
+    ],
+    "all_entries_completed_without_timeout": false,
+    "unexplained_behavior_differences": 0,
+    "nondeterministic_entry": "python/2023/25/1",
+    "nondeterministic_observation": "Original diagnostic output varies on repeated runs; final output line agrees in all observed original and migrated runs. No solution code or randomness was changed."
+  },
+  "known_existing_test_failure": {
+    "project": "go/2023",
+    "command": "go test -mod=vendor ./... -timeout 30s",
+    "original_and_migrated_match": true,
+    "details": [
+      "day23/maze_test.go:28: cannot use cs2 (CoordSet) as *CoordSet in cs.Update",
+      "day23/maze_test.go:35: cannot use cs2 (CoordSet) as *CoordSet in cs.Subtract"
+    ]
+  },
+  "acceptance_checks": [
+    "Run from outside the repository",
+    "Default input and custom relative input",
+    "Absolute input resolution (fixture test)",
+    "Sequential batch continuation after failures",
+    "Process-group timeout cleanup",
+    "Refusal to overwrite year/day scaffolds",
+    "All source worktrees and Git refs preserved"
+  ],
+  "tool_versions": {
+    "python": "Python 3.14.7",
+    "go": "go version go1.27.1 darwin/arm64",
+    "rust": "rustc 1.98.1 (48a229cea 2026-09-01) (Homebrew)",
+    "cc": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "git": "git version 2.54.0 (Apple Git-157)"
+  },
+  "backups": "/Users/ryder/Projects/.aoc-migration/20261018T214226Z",
+  "github_push_performed": false,
+  "original_repositories_removed": false
+}

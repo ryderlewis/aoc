@@ -1,0 +1,11 @@
+{
+  "folders": [
+    {
+      "name": "python 2016",
+      "path": "../python/2016"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": false
+  }
+}

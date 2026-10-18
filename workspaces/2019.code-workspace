@@ -1,0 +1,11 @@
+{
+  "folders": [
+    {
+      "name": "python 2019",
+      "path": "../python/2019"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": false
+  }
+}

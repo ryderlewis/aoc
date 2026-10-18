@@ -1,0 +1,15 @@
+{
+  "folders": [
+    {
+      "name": "go 2023",
+      "path": "../go/2023"
+    },
+    {
+      "name": "python 2023",
+      "path": "../python/2023"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": false
+  }
+}

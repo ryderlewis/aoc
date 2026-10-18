@@ -1,0 +1,5464 @@
+{
+  "preserved": [
+    {
+      "source": "aoc15py",
+      "original": ".gitignore",
+      "destination": "python/2015/.gitignore",
+      "sha256": "30b06332e6faca1892d2ade1a033e713edb4a36501de2831c2292fe9a91733f2",
+      "size": 4670,
+      "git_mode": "100644",
+      "git_blob": "2f474abd220afd682614f16be7856bfec4c3354b"
+    },
+    {
+      "source": "aoc15py",
+      "original": "LICENSE",
+      "destination": "python/2015/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357,
+      "git_mode": "100644",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "source": "aoc15py",
+      "original": "README.md",
+      "destination": "python/2015/README.md",
+      "sha256": "2b9f9ba03a7f453f730ce5a85552d0f4bb1bd09b86f17560affc85859b548a21",
+      "size": 9,
+      "git_mode": "100644",
+      "git_blob": "0ff4a772ab864fad5a1451ce070222cd6205d748"
+    },
+    {
+      "source": "aoc15py",
+      "original": "__init__.py",
+      "destination": "python/2015/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day01",
+      "destination": "python/2015/data/day01",
+      "sha256": "2a437a2bc7ea1a15b3a2cdbbc53e4f7c9422fc0a42a54fcb51e3e7eff47c2c54",
+      "size": 7000,
+      "git_mode": "100644",
+      "git_blob": "73e014ea2763c0a542188ed5a089868f3d15face"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day02",
+      "destination": "python/2015/data/day02",
+      "sha256": "79a2c6132ccf1d7ff3082f503cb64a97222f31699113ee4ac4ed43f6e8d6a2ac",
+      "size": 8111,
+      "git_mode": "100644",
+      "git_blob": "74fefbf062fad7afb568026fa656ba8ea3b1a647"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day03",
+      "destination": "python/2015/data/day03",
+      "sha256": "75175db93543aec7260d2655c0bf65a3f3a4db761c49334ef13005cab5b82f06",
+      "size": 8192,
+      "git_mode": "100644",
+      "git_blob": "783e28b703c7007c33240e0f73b24b3186969e4c"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day04",
+      "destination": "python/2015/data/day04",
+      "sha256": "b782ba074539741f052715c37c00293bd1ca607c1de17607a9721cbdcb665625",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "73269d7b710cf73b43f28195648ed9923cd43577"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day05",
+      "destination": "python/2015/data/day05",
+      "sha256": "68369e6b3763e04836864705c49517d91116c86fbe01a919e71245de969334cf",
+      "size": 16999,
+      "git_mode": "100644",
+      "git_blob": "17f709fe5208a36fe3988a83d870ea904be1871d"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day06",
+      "destination": "python/2015/data/day06",
+      "sha256": "b07a27f7d959290473561c94dc152fb92f482f271f3f817fc384823a4c912cd9",
+      "size": 9530,
+      "git_mode": "100644",
+      "git_blob": "459b435b06039f8408d48f129d641e4b4d2bc168"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day07",
+      "destination": "python/2015/data/day07",
+      "sha256": "5720365225c85c4e10ef1d742c9664abf95b7e8e82946817484bec948c77f398",
+      "size": 5303,
+      "git_mode": "100644",
+      "git_blob": "61c01851437b64dc0adb5cb007fd01476f1b450a"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day08",
+      "destination": "python/2015/data/day08",
+      "sha256": "2299d80ba74fabf0c9f55e750ada84965825d6857b7625e851495bd65f2344d3",
+      "size": 6494,
+      "git_mode": "100644",
+      "git_blob": "a7de67fa8fe82997d4fc1f9b0ecae3f74f1e50bd"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day09",
+      "destination": "python/2015/data/day09",
+      "sha256": "624b890b16d6c31fbba005fec4764bfd492dd3f22817360ba17521ef4a56635f",
+      "size": 709,
+      "git_mode": "100644",
+      "git_blob": "ed251ee5aa8983d8fb1982a13ea9a1e37e44b679"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day10",
+      "destination": "python/2015/data/day10",
+      "sha256": "9cda07ebddb1f9c2255e6856a3b2b66b27737b9261bf80fd19162e7f5bc8ed2e",
+      "size": 10,
+      "git_mode": "100644",
+      "git_blob": "bf144d588c4fbb257aee0ec97df15f980f8bf9f7"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day11",
+      "destination": "python/2015/data/day11",
+      "sha256": "bf6777b56e62e00726ab45705596cbb57eeb4cb6ec2efe7b0e89eef16b77fa55",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "0b7a42665165dc84f8fd616c666f1827f7922c8a"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day12",
+      "destination": "python/2015/data/day12",
+      "sha256": "48dc95948ed4b1ab354264cb758d6267e7411ab1c039e209048347a13e770724",
+      "size": 27277,
+      "git_mode": "100644",
+      "git_blob": "ff28da87264e00175e9acee89abf380ae6627f8d"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day13",
+      "destination": "python/2015/data/day13",
+      "sha256": "5a835029e995a5ad0442af9e8c7f5a0ad00d53d2be07e28e4c5c3e5d8719bcdc",
+      "size": 3464,
+      "git_mode": "100644",
+      "git_blob": "06f51d109459b8daf17ca3cc96e16b071f3f7640"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day14",
+      "destination": "python/2015/data/day14",
+      "sha256": "6df82fb2df8f1b7b8c61f5cb97c3537f227b020768f5ba3f3fe55bcea9c43a17",
+      "size": 664,
+      "git_mode": "100644",
+      "git_blob": "e4477a7ac63b32bbac9785451bef33352831e0ba"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day15",
+      "destination": "python/2015/data/day15",
+      "sha256": "e1bd5b9a4238c0821f3ceb088acf36a88b3672c363f723aafd1ca4ed19335b50",
+      "size": 273,
+      "git_mode": "100644",
+      "git_blob": "e6ac335cbd81f27501891110f003b8e0c01db1fd"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day16",
+      "destination": "python/2015/data/day16",
+      "sha256": "cd6180672169abffd3b489e01da05c7f4bf6d0fb31a3f670efcfbfe8b2a30b42",
+      "size": 21627,
+      "git_mode": "100644",
+      "git_blob": "c0fc45dc2668ccffd238522236421bfa64c2b531"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day17",
+      "destination": "python/2015/data/day17",
+      "sha256": "8267ccf5548627fa98138ee63577220e2916de69fa808d1f314e5e86b9c69111",
+      "size": 57,
+      "git_mode": "100644",
+      "git_blob": "e87da5fe74ac13fef9a51783e06fab352c0bf92c"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day18",
+      "destination": "python/2015/data/day18",
+      "sha256": "de6f46467ed2cbc980cfc49ec39aae6de9c75541901479bd949f40ac5b92ef11",
+      "size": 10099,
+      "git_mode": "100644",
+      "git_blob": "6a14c51e898451868543ddd3d6356697a1ec9fd4"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day19",
+      "destination": "python/2015/data/day19",
+      "sha256": "a8ae42fae7e9b133153462e01b10f0d44fcab946a6db32e6c5165d6fdd565a17",
+      "size": 947,
+      "git_mode": "100644",
+      "git_blob": "4bfabdd6c2bdef7381e69a284ae6d51dadb764c0"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day20",
+      "destination": "python/2015/data/day20",
+      "sha256": "3e11d8cfec31e1f9a77a488d75f3452a948983564d5d04a15d7c04aa1d550831",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "8ba64a8d69c4debc9b61348c6a50c1c1bb319df7"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day21",
+      "destination": "python/2015/data/day21",
+      "sha256": "aaaaa07f7d759368ff2148ee5b9214a8391183b2e6b50427788ec5c5588bbf91",
+      "size": 34,
+      "git_mode": "100644",
+      "git_blob": "5ba6f4c2c1b3f0afb15d4e460aaf53ac0a5f22ee"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day22",
+      "destination": "python/2015/data/day22",
+      "sha256": "45ac2ff0c1a665ac503c77769206284fd472264a3c49516859dbb853313e0007",
+      "size": 24,
+      "git_mode": "100644",
+      "git_blob": "cf0eb7c06fd03d992df1f03639154e8811f7ec5d"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day23",
+      "destination": "python/2015/data/day23",
+      "sha256": "780557c20cbab27946114d4cf04359045dd76b6bfdb28b5bde2e1ceb2c520173",
+      "size": 298,
+      "git_mode": "100644",
+      "git_blob": "cc9420768fdec900bde43108c4ef668bcd8a1e28"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day24",
+      "destination": "python/2015/data/day24",
+      "sha256": "58338a3a98ac6923faa1225110f0ccd180513f9959e479711e6abe8fbda3e5b6",
+      "size": 85,
+      "git_mode": "100644",
+      "git_blob": "3a72cd23a11e62611447a2cad053493d7fc78659"
+    },
+    {
+      "source": "aoc15py",
+      "original": "data/day25",
+      "destination": "python/2015/data/day25",
+      "sha256": "908d6e320dd21cf3681bd9caa8c65d9269fe8dd2a4f9b3442db0af7a89b6ef0a",
+      "size": 98,
+      "git_mode": "100644",
+      "git_blob": "b1a1e8a8bca0041c77df37c6899f9d3ce4383d72"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/__init__.py",
+      "destination": "python/2015/days/__init__.py",
+      "sha256": "fd881383f1d24759b56d92228f334f7d942e424a35a5b4f2a0aaa146f29aace8",
+      "size": 28,
+      "git_mode": "100644",
+      "git_blob": "b189d74756a479e59f9477c51d549575265ef115"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day.py",
+      "destination": "python/2015/days/day.py",
+      "sha256": "675f6cb4138715e05816dd187b29ab2125bbb5aea4cd8054a434057bd4986ee2",
+      "size": 571,
+      "git_mode": "100644",
+      "git_blob": "0ab7e8f356905d447e249eda2f81becc96e7e807"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day01.py",
+      "destination": "python/2015/days/day01.py",
+      "sha256": "84c4b9489e74dbe1a295dd49dc9d7b4ba1b34c50e4b8b548fbc9bcd1e01839b5",
+      "size": 734,
+      "git_mode": "100644",
+      "git_blob": "2b3fc03d19cb850ea2c508cb0570d4f9b886d392"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day02.py",
+      "destination": "python/2015/days/day02.py",
+      "sha256": "bfebcc633fb0fbaee3b9de1aff4307add6625f57ac8d5c3352660629021b4b97",
+      "size": 506,
+      "git_mode": "100644",
+      "git_blob": "658cc088ab4aa09e4ce1a6fd3e33e23906126181"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day03.py",
+      "destination": "python/2015/days/day03.py",
+      "sha256": "06725ebe735ee73a27aa3bc8164dc1b2beadd3c72965126754df764ad274b4da",
+      "size": 982,
+      "git_mode": "100644",
+      "git_blob": "7b0f1bd61e8b7ce362a6d8f976c6cf2fbf17e5b5"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day04.py",
+      "destination": "python/2015/days/day04.py",
+      "sha256": "e279f331eadcadfcc604124cbeb0754584b6b5cadf4ef4fbc78a34e672c51520",
+      "size": 682,
+      "git_mode": "100644",
+      "git_blob": "b2c741e6a44a55bee45cd74d470c6eee1adff208"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day05.py",
+      "destination": "python/2015/days/day05.py",
+      "sha256": "a2afe13e1bc5c98a07ef388bba0db2fe7ff1737abbde90989b3e55c09af1751c",
+      "size": 1659,
+      "git_mode": "100644",
+      "git_blob": "d5eac7c5dae1de36d0a613a677e837976ae4483d"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day06.py",
+      "destination": "python/2015/days/day06.py",
+      "sha256": "19b3a172e6410d3cf30be90f9c2fe626a4cb5728e43e764ae6b3b1f82ec7f31b",
+      "size": 2728,
+      "git_mode": "100644",
+      "git_blob": "1d7cbcc955428fc0edffd998f12dd798c881f470"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day07.py",
+      "destination": "python/2015/days/day07.py",
+      "sha256": "e87fc0c464694015f316ce4bfe06a29639f891469fe29209772c7290a5d9ebe8",
+      "size": 7581,
+      "git_mode": "100644",
+      "git_blob": "87779558e1fcc2712cab7fbc8a4b12cd76386fcf"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day08.py",
+      "destination": "python/2015/days/day08.py",
+      "sha256": "9c960a6f686f9ab2c43cbf7c47def151f62a29644a2a35bcbacb3713a237de2f",
+      "size": 1081,
+      "git_mode": "100644",
+      "git_blob": "a68c4e466905e0ea881097fb9d249190184ba9f7"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day09.py",
+      "destination": "python/2015/days/day09.py",
+      "sha256": "331916972840b9d1e70eb7cb24887a17144275ae7f85729b3e686a76ef3dcebc",
+      "size": 2869,
+      "git_mode": "100644",
+      "git_blob": "a717bde106e8f40a7396815eb2d177d812fac123"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day10.py",
+      "destination": "python/2015/days/day10.py",
+      "sha256": "cefc6c81e1dd19d6414fb9d889733e8e1c00e39981662160dfd1c0b6e5c05f43",
+      "size": 931,
+      "git_mode": "100644",
+      "git_blob": "84de0f39203d7d30124a7de055eca344d2bf53af"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day11.py",
+      "destination": "python/2015/days/day11.py",
+      "sha256": "3bbaf575d26347085de5a01bba44ea31fe20592b2acd160b6c38e5e8acd249d6",
+      "size": 455,
+      "git_mode": "100644",
+      "git_blob": "6d188187f93f1e2a37da9cb5fc49a0cf00f9034f"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day12.py",
+      "destination": "python/2015/days/day12.py",
+      "sha256": "f91b3ad8a7eb48fe83a4579076b8da5669a5b73fdcb9faa843031641e8a6bf11",
+      "size": 817,
+      "git_mode": "100644",
+      "git_blob": "cbb0b8d56f6b8c9369aee0712563a747345d9de0"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day13.py",
+      "destination": "python/2015/days/day13.py",
+      "sha256": "cedbd9fe1679a5bf1162b64ff3319f8d3c379ffd0a04620d724d34fdf5bfb702",
+      "size": 1987,
+      "git_mode": "100644",
+      "git_blob": "6d68e12b3ae81da16b12157b1f49b5fcd0bfbc65"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day14.py",
+      "destination": "python/2015/days/day14.py",
+      "sha256": "06da247360ebaa29518feb1ccf5506853ca89756f5d3b2d60910498842cb9d93",
+      "size": 1461,
+      "git_mode": "100644",
+      "git_blob": "7deb8d8693012bdf9ab09adcf653b2909582a2d5"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day15.py",
+      "destination": "python/2015/days/day15.py",
+      "sha256": "9d148a712cdf5654a8066112186c3f9172ef5e91c6d1579e31150c8a805a570c",
+      "size": 2239,
+      "git_mode": "100644",
+      "git_blob": "4a44092acb32901bb0998adee79fe71804c0db78"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day16.py",
+      "destination": "python/2015/days/day16.py",
+      "sha256": "bcf9122746f6d92d9de909dd9c978e5fcf5b7681d52db54337ed3cac92905e6d",
+      "size": 2924,
+      "git_mode": "100644",
+      "git_blob": "5a7fd8cf71cbc080792e3ab27253af7e31298135"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day17.py",
+      "destination": "python/2015/days/day17.py",
+      "sha256": "19f649e90077bb1724bbb1ec42e0663fa26cd06cd20361b003165e9eaa57a55e",
+      "size": 1299,
+      "git_mode": "100644",
+      "git_blob": "2056af496e3919dad6aad3cbfc58cfa31ead6865"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day18.py",
+      "destination": "python/2015/days/day18.py",
+      "sha256": "6d156099159689604a0f3e73bf57feaf17b3091ed5924cabf2a3d34a964e5347",
+      "size": 2665,
+      "git_mode": "100644",
+      "git_blob": "26fc61717fc790c9870c1893fe2c0cec28507cd4"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day19.py",
+      "destination": "python/2015/days/day19.py",
+      "sha256": "136c8f1bce32635328df9507a1e8beea54c882cdacf6e2b3ef1770852106a4c6",
+      "size": 10619,
+      "git_mode": "100644",
+      "git_blob": "50676c5828804c71375796af92848c0cca56b4f7"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day20.py",
+      "destination": "python/2015/days/day20.py",
+      "sha256": "a7644a51747b7f87e9a952d6919fa70d43552f4be160d991443148cda07358cb",
+      "size": 1359,
+      "git_mode": "100644",
+      "git_blob": "70aead821e571ac33696c30934ecf9e41424bb57"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day21.py",
+      "destination": "python/2015/days/day21.py",
+      "sha256": "be25e8132b05e8ce516327e8da778da0693a2399b2a1342023ab34b6b7b61086",
+      "size": 4250,
+      "git_mode": "100644",
+      "git_blob": "16536f2eb22abd4cc9f3308b6d7accf339b4bd8a"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day22.py",
+      "destination": "python/2015/days/day22.py",
+      "sha256": "6da7e7ec982a24d63aee99087c0adbf1d4f94d943801fe42932227e9c1289cc5",
+      "size": 5044,
+      "git_mode": "100644",
+      "git_blob": "b9a3a540585eb57a854daf1808e431f742d4bdac"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day23.py",
+      "destination": "python/2015/days/day23.py",
+      "sha256": "853e0cc9b4315601ee8dfa556816d572cfa561104c4e82ab644410ebaefe6452",
+      "size": 2594,
+      "git_mode": "100644",
+      "git_blob": "5bd4e9f7faf169befabf3f87e57d6e5bfb7cd722"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day24.py",
+      "destination": "python/2015/days/day24.py",
+      "sha256": "3851257c2a61a9ebef8cf6225da37fb433afacf48b1b078e4c91685190942e86",
+      "size": 2295,
+      "git_mode": "100644",
+      "git_blob": "3b698d39d2ad13b1d9b95e07b00c952085d048f3"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/day25.py",
+      "destination": "python/2015/days/day25.py",
+      "sha256": "7161a64ba0b8e5d47b9ca4ec39db7837b65e5eed671249802a5013a821d8e189",
+      "size": 1070,
+      "git_mode": "100644",
+      "git_blob": "9faae737b151a85b302300413c860c123ab9617a"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/dayXX.py",
+      "destination": "python/2015/days/dayXX.py",
+      "sha256": "ecaaa30a0d5b1550887be5ccb7b201a5b3c663ac38b1b9d4d00ea092d7b4676a",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "b948deef069d879a9e131d7a909a34bdbaf351e8"
+    },
+    {
+      "source": "aoc15py",
+      "original": "days/factory.py",
+      "destination": "python/2015/days/factory.py",
+      "sha256": "01f18302759d0992d2dfc5a8d5d15592b37dabddeacac924f8662c3f2ad606bc",
+      "size": 2084,
+      "git_mode": "100644",
+      "git_blob": "236fd612a26a8db12eb95904bb461144b28bdeb8"
+    },
+    {
+      "source": "aoc15py",
+      "original": "main.py",
+      "destination": "python/2015/main.py",
+      "sha256": "f9c842aa9bff1b66e13a001973fd5e0cf9280b45ba157b51b52d2b0404823e74",
+      "size": 545,
+      "git_mode": "100755",
+      "git_blob": "06baeb22eede070f1cbf50ad4c7d0a5e8c48283a"
+    },
+    {
+      "source": "aoc15py",
+      "original": "requirements.txt",
+      "destination": "python/2015/requirements.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc16py",
+      "original": ".gitignore",
+      "destination": "python/2016/.gitignore",
+      "sha256": "30b06332e6faca1892d2ade1a033e713edb4a36501de2831c2292fe9a91733f2",
+      "size": 4670,
+      "git_mode": "100644",
+      "git_blob": "2f474abd220afd682614f16be7856bfec4c3354b"
+    },
+    {
+      "source": "aoc16py",
+      "original": "LICENSE",
+      "destination": "python/2016/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357,
+      "git_mode": "100644",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "source": "aoc16py",
+      "original": "README.md",
+      "destination": "python/2016/README.md",
+      "sha256": "75c16662aed4b14ace3a2116579f81e1f6b80729a49e4a65ba6b7b635ff6d426",
+      "size": 10,
+      "git_mode": "100644",
+      "git_blob": "b00bb75c9954b58c1643123a110aec5876bd9e46"
+    },
+    {
+      "source": "aoc16py",
+      "original": "__init__.py",
+      "destination": "python/2016/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day01",
+      "destination": "python/2016/data/day01",
+      "sha256": "3fbf5937a2e1f277119a2b5f465ac9907e61db18e4cfe014510389cbf3b39d5e",
+      "size": 592,
+      "git_mode": "100644",
+      "git_blob": "7d6d80a14a5454bbe280bb2a38fc286adeb79942"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day01a",
+      "destination": "python/2016/data/day01a",
+      "sha256": "15eab3eeb43214a533d25a0aff3c50cb4ea3d2b769c9a92dd9cb6ed4e55e2d4c",
+      "size": 15,
+      "git_mode": "100644",
+      "git_blob": "1d6615f125a003fc28026a1e166945b9a32b6c71"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day02",
+      "destination": "python/2016/data/day02",
+      "sha256": "3b35640130f117b67cfaa32cf82d230d0aac825f71ccc11ea5f6945df8bb3c60",
+      "size": 2522,
+      "git_mode": "100644",
+      "git_blob": "b20f38460a6100fe3546368843f73b02e4407de5"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day03",
+      "destination": "python/2016/data/day03",
+      "sha256": "5a5f28255b9517b33c97cc15bacb6421b4a5895ba29f9d98814090ee55648bc3",
+      "size": 25583,
+      "git_mode": "100644",
+      "git_blob": "40378d006773aedefd4eb2df785c8374fd1c45db"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day04",
+      "destination": "python/2016/data/day04",
+      "sha256": "f14fe82c549cbf2de3fe0a1d8ef0c985053b5214904200cc5332d9170bf5fc83",
+      "size": 39556,
+      "git_mode": "100644",
+      "git_blob": "a61364c62ba2032347cb1d6e35ebf457b48a9e44"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day04a",
+      "destination": "python/2016/data/day04a",
+      "sha256": "788a198f0ab8bbb33ef5afbd23e87a08fda53336c37adc20c30384f29cf6af7c",
+      "size": 110,
+      "git_mode": "100644",
+      "git_blob": "1d296afc9f5caa16707b6b6b23ec930db6d68d8a"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day05",
+      "destination": "python/2016/data/day05",
+      "sha256": "47ebe58e10ab49d58ee49b94f32f2dfa3a8137a99b241173efd219de3f0799f2",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "6cd7f7000a89753550c2cff23cadca4a1ebdb72b"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day06",
+      "destination": "python/2016/data/day06",
+      "sha256": "e320a39869c8493948f5ee34f069392598c792c96aa589456073689da632ec11",
+      "size": 5147,
+      "git_mode": "100644",
+      "git_blob": "4249f29926e77b5498ed5965e33f569616daaa10"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day07",
+      "destination": "python/2016/data/day07",
+      "sha256": "6e28a887e3d910e07f2ab0e1a7cdcd04a18e163084f9b2c360f6eb21a199c01b",
+      "size": 179768,
+      "git_mode": "100644",
+      "git_blob": "8b5be3cf517ef2a846bcf38b83da6066b492fa2e"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day08",
+      "destination": "python/2016/data/day08",
+      "sha256": "233a144ef542352597caa207efea8c422cb593117c0c268c07a1031a68b8fd65",
+      "size": 3961,
+      "git_mode": "100644",
+      "git_blob": "66d55ad502c452b430d01d07b9b2835273e7f622"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day09",
+      "destination": "python/2016/data/day09",
+      "sha256": "cd16fcbcc8b360198a05c69c8702c90bbce590a000b7f7faae9f1cdce36283eb",
+      "size": 13867,
+      "git_mode": "100644",
+      "git_blob": "5196909c1d18069e4116114445d98ef6009d67d2"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day10",
+      "destination": "python/2016/data/day10",
+      "sha256": "c46370de950f18e54cfcd298253f1ad964107e496f8b0f5c6193dc637af67438",
+      "size": 10512,
+      "git_mode": "100644",
+      "git_blob": "590cd8a49d42996797db5b6a8577da5e3ac959f3"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day11",
+      "destination": "python/2016/data/day11",
+      "sha256": "7eca95c2783b06a06aa7a919a6eda008b343834d529921a119f5e2646fb47e48",
+      "size": 419,
+      "git_mode": "100644",
+      "git_blob": "9f11daf433325fa94a736e3ec827127f6965ccc8"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day12",
+      "destination": "python/2016/data/day12",
+      "sha256": "d753b75b077072c6b6cb71a233dfe95a715c474d82cd649a61fcd2619b6060a4",
+      "size": 175,
+      "git_mode": "100644",
+      "git_blob": "22392c76c1636af2eaeebd1e671c4626e9f31074"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day13",
+      "destination": "python/2016/data/day13",
+      "sha256": "40207240ec43f8d817b96f2ee3e78aacd508dd2bea5634bb3284157eb824839a",
+      "size": 4,
+      "git_mode": "100644",
+      "git_blob": "eb0b3e7c26b9814a31f4823c2c2880b49f6d5ba7"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day14",
+      "destination": "python/2016/data/day14",
+      "sha256": "0172d45b207628e1cbcb8a0b8d79782679574a331d13f7fd11f3e9273ee735c3",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "c0466a0896623a03c729675a1f8cc31147ff1893"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day15",
+      "destination": "python/2016/data/day15",
+      "sha256": "e77936921646c968a7c9d8f4b12019e77aa167e4e465d22469c7de02d08733bc",
+      "size": 344,
+      "git_mode": "100644",
+      "git_blob": "1f3a3312e20b5be287a12fb5bfcf30eeaff59306"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day16",
+      "destination": "python/2016/data/day16",
+      "sha256": "945f05acc4e7f94c76b2cb8c569386ef45be2f20020d9c97cf0da28adbefa9dc",
+      "size": 17,
+      "git_mode": "100644",
+      "git_blob": "04e773d40492bf997517b790416cf5275b97e1ee"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day17",
+      "destination": "python/2016/data/day17",
+      "sha256": "b0318e9ff9ced7e3ebf1471752e5abcd6aac6eb5bf63ab48efb2f2f13d55abd9",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "4fa48d183fae0280c9e62349dcd612728917bb00"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day18",
+      "destination": "python/2016/data/day18",
+      "sha256": "9e7e3776cd84044325455377d885e29809ba80fa2a0f3fcf44040bf7657b2748",
+      "size": 100,
+      "git_mode": "100644",
+      "git_blob": "487d6c9dc640cd5d6b8f0f41a3474d302f15108f"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day18a",
+      "destination": "python/2016/data/day18a",
+      "sha256": "d5afcd208d13a3bcf711238ce2493344e085aac81e5867f31d712858b442d73c",
+      "size": 11,
+      "git_mode": "100644",
+      "git_blob": "ff2880aaa7803447e69be1e97d96c17fb80c1c0f"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day19",
+      "destination": "python/2016/data/day19",
+      "sha256": "f94e155859bc9f6473ac30ee2c56b7ec4071add907b47f390b5b6c19dfe95785",
+      "size": 7,
+      "git_mode": "100644",
+      "git_blob": "13d850969a18f268672f5d4f87991b68ddca3c71"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day19a",
+      "destination": "python/2016/data/day19a",
+      "sha256": "f0b5c2c2211c8d67ed15e75e656c7862d086e9245420892a7de62cd9ec582a06",
+      "size": 2,
+      "git_mode": "100644",
+      "git_blob": "7ed6ff82de6bcc2a78243fc9c54d3ef5ac14da69"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day20",
+      "destination": "python/2016/data/day20",
+      "sha256": "2b0a375dfb87c2c5436ff97c8c2c888a4ae10d9aeca21c22d57976edfe1b2a56",
+      "size": 22994,
+      "git_mode": "100644",
+      "git_blob": "61ecc10951425c1c818a9c2775828ce19e68cfce"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day21",
+      "destination": "python/2016/data/day21",
+      "sha256": "3a42f20e69f3c9b782408d557b3856b7e4014f37ac8fbd91a70d315a331b2197",
+      "size": 2964,
+      "git_mode": "100644",
+      "git_blob": "b3490e2a45b855d94d81fd48822b4ae946cd600e"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day22",
+      "destination": "python/2016/data/day22",
+      "sha256": "d4ce7e9ca622188970fe73f62625152b8c873e54c8a38bdccdd6e4867d60ba40",
+      "size": 49803,
+      "git_mode": "100644",
+      "git_blob": "f0eedf1088e8276ad74d18937e3516907c88a5b2"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day23",
+      "destination": "python/2016/data/day23",
+      "sha256": "23b22bbe0dd296354949eb880186d74ab94acba5a3eb1592bcccd732bafd597f",
+      "size": 194,
+      "git_mode": "100644",
+      "git_blob": "61929f715220d90c6d425984190e2bec27bb5f66"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day24",
+      "destination": "python/2016/data/day24",
+      "sha256": "1bccc55e0a222e81f5ea30093397c949fb241ba0f8a00e2ee3ad40d125c8e5a9",
+      "size": 6659,
+      "git_mode": "100644",
+      "git_blob": "0919c4151410d2e2b09d2e883a08d49a1e43721e"
+    },
+    {
+      "source": "aoc16py",
+      "original": "data/day25",
+      "destination": "python/2016/data/day25",
+      "sha256": "2466f6ae59d0571477abce670739ea4208c5c2cefebf45df33ef469c534bf36f",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "361898f4856ca5c3e9efdf923a3feaf7758fed93"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/__init__.py",
+      "destination": "python/2016/days/__init__.py",
+      "sha256": "fd881383f1d24759b56d92228f334f7d942e424a35a5b4f2a0aaa146f29aace8",
+      "size": 28,
+      "git_mode": "100644",
+      "git_blob": "b189d74756a479e59f9477c51d549575265ef115"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day.py",
+      "destination": "python/2016/days/day.py",
+      "sha256": "675f6cb4138715e05816dd187b29ab2125bbb5aea4cd8054a434057bd4986ee2",
+      "size": 571,
+      "git_mode": "100644",
+      "git_blob": "0ab7e8f356905d447e249eda2f81becc96e7e807"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day01.py",
+      "destination": "python/2016/days/day01.py",
+      "sha256": "7dbe88ab7ae806c5f15c27529fab37d4fae083efaa9b3952b975340b278656e2",
+      "size": 1913,
+      "git_mode": "100644",
+      "git_blob": "e5fcda439a370cedb957b846f21eadc579c6920b"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day02.py",
+      "destination": "python/2016/days/day02.py",
+      "sha256": "12551b2ec2677fe18a02c770b699f0811b800614b7d694238ca127a0dea7cd22",
+      "size": 1992,
+      "git_mode": "100644",
+      "git_blob": "3c9d688d6105052c7781417c14601f34f34cce2d"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day03.py",
+      "destination": "python/2016/days/day03.py",
+      "sha256": "e578ccc4d3a5000d7220fbf65fafdab9cf6d56bd0ca26f8cfa16cc6f407f3fdb",
+      "size": 1008,
+      "git_mode": "100644",
+      "git_blob": "43963659cfc66533be05eaaa46c613c60ea24f66"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day04.py",
+      "destination": "python/2016/days/day04.py",
+      "sha256": "7033a325b721f7e33488823e2bffbce61fd186bc08d02ce1df28f5e3fed927a0",
+      "size": 1655,
+      "git_mode": "100644",
+      "git_blob": "fe54e13a615819a8884fef3a6f84954d669fee20"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day05.py",
+      "destination": "python/2016/days/day05.py",
+      "sha256": "bda9dfff8871eef07e865a8a985fcaf8956dc1d09e090a9ccb34828b341ff75d",
+      "size": 934,
+      "git_mode": "100644",
+      "git_blob": "1ee65e8a4be18d8cfd9599a447795d9b04561a84"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day06.py",
+      "destination": "python/2016/days/day06.py",
+      "sha256": "a4535e0fcf0267ee086384ca8ff2fa354c03f5db1ed7833ec60c3c640c17114c",
+      "size": 818,
+      "git_mode": "100644",
+      "git_blob": "7636822e3ef6125aa85ddbf77507f66d3370153c"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day07.py",
+      "destination": "python/2016/days/day07.py",
+      "sha256": "681fef20df04ca8aea0f769aab91f135861950181dadc6f557acb2fa47e3773d",
+      "size": 1705,
+      "git_mode": "100644",
+      "git_blob": "458b3db65e07424d106726ddf7a4943007932dae"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day08.py",
+      "destination": "python/2016/days/day08.py",
+      "sha256": "2859feb90c2f31dc3a266020f79e3924729a1f4d4915da6123caa65948469587",
+      "size": 1886,
+      "git_mode": "100644",
+      "git_blob": "ab740dc38e4c1faae9d9abf49e34b0c310debc8d"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day09.py",
+      "destination": "python/2016/days/day09.py",
+      "sha256": "bb409d213cf7ffb3e9c623d262741215113d245f8556fb668cf51518205403d8",
+      "size": 1272,
+      "git_mode": "100644",
+      "git_blob": "cca293b1ee6ff1a0bbd70de38659f5ac02bfe819"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day10.py",
+      "destination": "python/2016/days/day10.py",
+      "sha256": "142447d0a95f7cf0b3bc09c7013f22b848f5d1bf364b7ee25a871733fec5d7b6",
+      "size": 3757,
+      "git_mode": "100644",
+      "git_blob": "b58074abb562c0f396b498c23d27103bec2b21fb"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day11.py",
+      "destination": "python/2016/days/day11.py",
+      "sha256": "0b2609f19656733c8606e2bbb6ab0eb3c47cd458457339b39a20aa0aaec3ec79",
+      "size": 4380,
+      "git_mode": "100644",
+      "git_blob": "41227e1023a555ae35ed7cf997162fe70fc15234"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day12.py",
+      "destination": "python/2016/days/day12.py",
+      "sha256": "42a4e27b80a6d25454c43e5ec62d7f644cd7ec4a00bf5c0f3c79b691934eea7f",
+      "size": 2814,
+      "git_mode": "100644",
+      "git_blob": "fe6e4ac71c2a647db00f5eb13aa69e7633e3e7c6"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day13.py",
+      "destination": "python/2016/days/day13.py",
+      "sha256": "3034aba02cdf5f7b18adb00f759929a79bbef89f600e756bd0a6fb2af7cc0c44",
+      "size": 1423,
+      "git_mode": "100644",
+      "git_blob": "612dc3b217809b9c9af3c9fd4364128a7c8b6004"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day14.py",
+      "destination": "python/2016/days/day14.py",
+      "sha256": "668ffa6abb3fa6fc05f3022d0c1d63de00cfa946548b36d348c7e7d5a650649c",
+      "size": 2083,
+      "git_mode": "100644",
+      "git_blob": "1750dd17c84be7b034913c520d58bb77d42b2e5e"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day15.py",
+      "destination": "python/2016/days/day15.py",
+      "sha256": "f2c8718e014ab3a29334678ca79db85d9333e4648fb7983511d3a86cf66fc59f",
+      "size": 1708,
+      "git_mode": "100644",
+      "git_blob": "561d9e3aecca9e14307226e1d94e6a53192a21c4"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day16.py",
+      "destination": "python/2016/days/day16.py",
+      "sha256": "d5f0ea4bbf2838c1bae5a67eb6f15d28f4db8b1fdd1fea5158e99f2cec55e5a9",
+      "size": 865,
+      "git_mode": "100644",
+      "git_blob": "625b37d8ad875d6f255add7d01b356e58e62a6a6"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day17.py",
+      "destination": "python/2016/days/day17.py",
+      "sha256": "554a99d2d4e80af7e3b9ed37d923b19f339abb93c868de031aa543301b1ad267",
+      "size": 2083,
+      "git_mode": "100644",
+      "git_blob": "999aa71506c05e982e329b8324a9a75b1b9054ec"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day18.py",
+      "destination": "python/2016/days/day18.py",
+      "sha256": "cf8bd97e80496a7eb6e904ad57aea8d7d68e1d52b54b1401270dfbaa79bf90c9",
+      "size": 695,
+      "git_mode": "100644",
+      "git_blob": "29d9d6f84dd5969d982e85bb15c6211f47ba071a"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day19.py",
+      "destination": "python/2016/days/day19.py",
+      "sha256": "0924902dccf487d525b0956ce1f18136dc62edf9e56b71b7112f36d5323f9378",
+      "size": 1916,
+      "git_mode": "100644",
+      "git_blob": "46a1d6a044e4dcccb45ed0fb43f976095d2cf1dd"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day20.py",
+      "destination": "python/2016/days/day20.py",
+      "sha256": "85e7e60c6bc5d2f00ac575da31c27536dcfcba0076cfbe0d02642e5ca238f228",
+      "size": 1292,
+      "git_mode": "100644",
+      "git_blob": "f1350df2e1c1293bc687be601f3b8403e428e87e"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day21.py",
+      "destination": "python/2016/days/day21.py",
+      "sha256": "351f0b9fdbf88d04f29bfa9cfbdddbc0703350cd46224d8abdbc44dbaaae9b5d",
+      "size": 6314,
+      "git_mode": "100644",
+      "git_blob": "e870d77b540620de1881f00431bf5e35c1e27b2d"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day22.py",
+      "destination": "python/2016/days/day22.py",
+      "sha256": "577c780ff8b1f27567a3123961a779074555e1569473ce1c5e8d61a86d76b043",
+      "size": 6111,
+      "git_mode": "100644",
+      "git_blob": "7e191c250bc8eb03222882ebb83d10b02579da75"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day23.py",
+      "destination": "python/2016/days/day23.py",
+      "sha256": "b05e655179932059f04dc5c60d1ec2738960cd258c85b53b00cb5ef6e574a81f",
+      "size": 4277,
+      "git_mode": "100644",
+      "git_blob": "cb12847b1b874c3ca76c5308d0830dcdac93a15c"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day24.py",
+      "destination": "python/2016/days/day24.py",
+      "sha256": "9e9e064b5e5d3dd18c696f4202bc20142096a8f408cff537e1561029ef2eb9d5",
+      "size": 2420,
+      "git_mode": "100644",
+      "git_blob": "55ce76f7b3f06a52443698e5f412b9dd20273af3"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/day25.py",
+      "destination": "python/2016/days/day25.py",
+      "sha256": "06c9a9932de3a84169e4f959725cc713d4f4367405caf660a8a696b2487463bd",
+      "size": 4562,
+      "git_mode": "100644",
+      "git_blob": "2b2c9b698810712baf2f8d3ae4fb6e7c31e3eb07"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/dayXX.py",
+      "destination": "python/2016/days/dayXX.py",
+      "sha256": "ecaaa30a0d5b1550887be5ccb7b201a5b3c663ac38b1b9d4d00ea092d7b4676a",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "b948deef069d879a9e131d7a909a34bdbaf351e8"
+    },
+    {
+      "source": "aoc16py",
+      "original": "days/factory.py",
+      "destination": "python/2016/days/factory.py",
+      "sha256": "01f18302759d0992d2dfc5a8d5d15592b37dabddeacac924f8662c3f2ad606bc",
+      "size": 2084,
+      "git_mode": "100644",
+      "git_blob": "236fd612a26a8db12eb95904bb461144b28bdeb8"
+    },
+    {
+      "source": "aoc16py",
+      "original": "main.py",
+      "destination": "python/2016/main.py",
+      "sha256": "f9c842aa9bff1b66e13a001973fd5e0cf9280b45ba157b51b52d2b0404823e74",
+      "size": 545,
+      "git_mode": "100755",
+      "git_blob": "06baeb22eede070f1cbf50ad4c7d0a5e8c48283a"
+    },
+    {
+      "source": "aoc16py",
+      "original": "requirements.txt",
+      "destination": "python/2016/requirements.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc17py",
+      "original": ".gitignore",
+      "destination": "python/2017/.gitignore",
+      "sha256": "30b06332e6faca1892d2ade1a033e713edb4a36501de2831c2292fe9a91733f2",
+      "size": 4670,
+      "git_mode": "100644",
+      "git_blob": "2f474abd220afd682614f16be7856bfec4c3354b"
+    },
+    {
+      "source": "aoc17py",
+      "original": "LICENSE",
+      "destination": "python/2017/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357,
+      "git_mode": "100644",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "source": "aoc17py",
+      "original": "README.md",
+      "destination": "python/2017/README.md",
+      "sha256": "32a0d7584c9901e577f2834b20291b88f49273ca63e1c4aa3d326dfe9cd19221",
+      "size": 10,
+      "git_mode": "100644",
+      "git_blob": "b6c6911bf4c43c282ac71ef2580b4dd6e0d5ccf8"
+    },
+    {
+      "source": "aoc17py",
+      "original": "__init__.py",
+      "destination": "python/2017/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day01",
+      "destination": "python/2017/data/day01",
+      "sha256": "1c907e1c7e7aaff22c2470d4c39e4b1c822e1adb5361e0181cc70727e845e105",
+      "size": 2000,
+      "git_mode": "100644",
+      "git_blob": "7965ef338656fafb1d1ddbcbc228e0713c7be423"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day02",
+      "destination": "python/2017/data/day02",
+      "sha256": "c64165a1af8ab4877e736a095bde2b22d523468077099fab5a338f53b0059681",
+      "size": 1102,
+      "git_mode": "100644",
+      "git_blob": "3a771950182cae04d2940b7c95dacc6c34c8aa42"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day03",
+      "destination": "python/2017/data/day03",
+      "sha256": "697301449f3f32ff9e73436c0ee11191f61f63d01afda5637bf644c5aa6042bc",
+      "size": 6,
+      "git_mode": "100644",
+      "git_blob": "67c90e37def9bbe49233514f41269acc53ef74a4"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day04",
+      "destination": "python/2017/data/day04",
+      "sha256": "05572f49945af4eb77583c6b878268f7a816b26d52232d37800fb34298c2e1b8",
+      "size": 23350,
+      "git_mode": "100644",
+      "git_blob": "628a3845281e7e87ad29a5691a45810cf542dbc4"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day05",
+      "destination": "python/2017/data/day05",
+      "sha256": "99ee883bbacd687bffb23363201eefda79c539fc317bbd8145e0438477014e94",
+      "size": 4932,
+      "git_mode": "100644",
+      "git_blob": "f3b10543d0ec5ec7b76d79a0f9f0b2ff1c9a7cf4"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day06",
+      "destination": "python/2017/data/day06",
+      "sha256": "3fe0882e565d2f43ab63d85a5e38d66aa59b7c6d666ef05afc06daa290777826",
+      "size": 35,
+      "git_mode": "100644",
+      "git_blob": "51724363454cb0eb4e56639f448c4dda6595b7c7"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day06a",
+      "destination": "python/2017/data/day06a",
+      "sha256": "4af69f00fc73eadb4f35c5abd96f15846d313ec477d175e1303958e1ea05113b",
+      "size": 11,
+      "git_mode": "100644",
+      "git_blob": "dc19b99dbd6ac7e52ddf23dc1686a6febab6c58a"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day07",
+      "destination": "python/2017/data/day07",
+      "sha256": "d9ba3e0aeb5b394303399ee4fff3e6637b54c322c47ee282adb84fc828221b05",
+      "size": 25916,
+      "git_mode": "100644",
+      "git_blob": "9b2134625188b5f86a31e74b040f12f5c38129b7"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day08",
+      "destination": "python/2017/data/day08",
+      "sha256": "ebe24eebe7794e59dc87c7814091536f3f6c1c07b10772b0dc16a3b8a0e760c6",
+      "size": 25209,
+      "git_mode": "100644",
+      "git_blob": "7067b1f29eee0d23016990f8fd18b92323534a9f"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day09",
+      "destination": "python/2017/data/day09",
+      "sha256": "a4337371849c3a3bc2ec00618e8c5c4104e0abfccfc941f5954bf77fdff8b592",
+      "size": 19135,
+      "git_mode": "100644",
+      "git_blob": "4e5ddda42876e8ddff51f2e85bc8d25e70ea6af3"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day10",
+      "destination": "python/2017/data/day10",
+      "sha256": "6f61bd24240cf5c95ba3da5c9e264681ad0f8234061329241494e4c8a16b996d",
+      "size": 54,
+      "git_mode": "100644",
+      "git_blob": "79fecb9a08dab3292f10320982f7940fdac55323"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day10a",
+      "destination": "python/2017/data/day10a",
+      "sha256": "2985edb6b5b4f9698bf9409c44884213c91394fd68fb18657eed318888b1ac5b",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "cf1512207791ee341fdb7a18c5f589cb83c0f63d"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day11",
+      "destination": "python/2017/data/day11",
+      "sha256": "79d2215d5d50960ca689f8ccb33488d4f0bc6cecb65e7a9d834c7e2ca180c342",
+      "size": 22013,
+      "git_mode": "100644",
+      "git_blob": "1a8c170497b1aa1405ceb8c4b8f696319f05084f"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day12",
+      "destination": "python/2017/data/day12",
+      "sha256": "57d0b257f1cc5f5ad7c9c07a253e5fd22c6db50dec14f26c9f7181acab2879a1",
+      "size": 35546,
+      "git_mode": "100644",
+      "git_blob": "cf5f503fbba6e6cdae3503e759495b56bae83c49"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day13",
+      "destination": "python/2017/data/day13",
+      "sha256": "370dbba74bee5e114c1bb37cf4b42a9386c6d77b75f3c9dac172fa1e00ff7fe2",
+      "size": 278,
+      "git_mode": "100644",
+      "git_blob": "37916d9d14e121150f17c749fb0af4726d75461f"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day13a",
+      "destination": "python/2017/data/day13a",
+      "sha256": "56636659efc735cf080980f586ff976eab22f53b65401ff5b452461dadd139bc",
+      "size": 20,
+      "git_mode": "100644",
+      "git_blob": "0239024df39f481f23c4fc95219e91dba2abc7b6"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day14",
+      "destination": "python/2017/data/day14",
+      "sha256": "9efb18a4fc23540132952b8499b5c1e86bc83e4754dddde9f3b7f7515f6f3b16",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "009548401ed2e1c8985e1d7bef558321ce2d1c83"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day15",
+      "destination": "python/2017/data/day15",
+      "sha256": "5a7bebf49e0b4cef35249942dd10a3822be29c992051d7282310b0f950ba5658",
+      "size": 55,
+      "git_mode": "100644",
+      "git_blob": "04a571f2f2c13ed1bbf441a0b9ba72846ef586c4"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day16",
+      "destination": "python/2017/data/day16",
+      "sha256": "6bb64ef97ccf665f21eccff0a7045717f0a03d39ae06aaac5495dd6fff650818",
+      "size": 48643,
+      "git_mode": "100644",
+      "git_blob": "793c1744da56feac1e78d8440096fd928459bca2"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day17",
+      "destination": "python/2017/data/day17",
+      "sha256": "d874e4e4a5df21173b0f83e313151f813bea4f488686efe670ae47f87c177595",
+      "size": 3,
+      "git_mode": "100644",
+      "git_blob": "55663e5ead480ae5528e47d004baa6d34c3043c5"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day18",
+      "destination": "python/2017/data/day18",
+      "sha256": "9703f23aa4f1a15ed349622a3da161cffd6f00b47af737698956fd5393677ff6",
+      "size": 351,
+      "git_mode": "100644",
+      "git_blob": "7284ae537597626b41c54a79f7907af83e5ff06d"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day18a",
+      "destination": "python/2017/data/day18a",
+      "sha256": "af2e731ad062b2f87783431acbbb062d37ed9be1b63c93de6cb1dd697bac8510",
+      "size": 42,
+      "git_mode": "100644",
+      "git_blob": "bf7e168575bc4b30e6e09fd4f671d07f33ec1bfe"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day19",
+      "destination": "python/2017/data/day19",
+      "sha256": "467f934eba8bc7934640cc0ff16c3befeb54acbfe90be32079c0e858fdd1102d",
+      "size": 39658,
+      "git_mode": "100644",
+      "git_blob": "41c5d48b74040f809b6db16937e171e13b71d041"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day19a",
+      "destination": "python/2017/data/day19a",
+      "sha256": "1c544717ba05b308055537f6789884ee9b2265adc8740b4dbb541071c0797e60",
+      "size": 103,
+      "git_mode": "100644",
+      "git_blob": "6d29f43495c19c54e60eb2e68ca33baf9431623b"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day20",
+      "destination": "python/2017/data/day20",
+      "sha256": "d547bff5444d0d962eb323d6b334275434691fc35e3bf951c3850cf0814a7980",
+      "size": 49675,
+      "git_mode": "100644",
+      "git_blob": "3181ea9644a3755a16b8ce4a669677e822784a1f"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day21",
+      "destination": "python/2017/data/day21",
+      "sha256": "e1c29075f90c6dcbfe88efe4d9da558e2a3dd7fb199444ebbdcef9de53fe6b08",
+      "size": 3695,
+      "git_mode": "100644",
+      "git_blob": "c0ad2b62cca0410399a1973bed92dfe176e3e271"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day22",
+      "destination": "python/2017/data/day22",
+      "sha256": "1e7a57f9c65e8db7211d4719aa9a1fafc412644433c9eecd2b95f4156a1f0de6",
+      "size": 649,
+      "git_mode": "100644",
+      "git_blob": "7658c039dbe6d00bea2aee9cebf7c1a4d3a6fd71"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day23",
+      "destination": "python/2017/data/day23",
+      "sha256": "beb77355d19c96a92807289333558ea5e1d1a61c3ce115057ff87d581517d6f2",
+      "size": 279,
+      "git_mode": "100644",
+      "git_blob": "c537985812a985cef92182f22ff6de483ae4afa4"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day24",
+      "destination": "python/2017/data/day24",
+      "sha256": "48a139f917d7dac161171c28f578d923b212c10108c92bbe05a971f6d8b4fb05",
+      "size": 305,
+      "git_mode": "100644",
+      "git_blob": "0133991a05f25603f42cf978684b317a27f2356a"
+    },
+    {
+      "source": "aoc17py",
+      "original": "data/day25",
+      "destination": "python/2017/data/day25",
+      "sha256": "845df9de2d9ae22616409413bc2b83693102917ea6e7949dccaeab52abd634c8",
+      "size": 1543,
+      "git_mode": "100644",
+      "git_blob": "cc7934c0b1175d258456ad4fe0f41e8b12e6cf8c"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/__init__.py",
+      "destination": "python/2017/days/__init__.py",
+      "sha256": "fd881383f1d24759b56d92228f334f7d942e424a35a5b4f2a0aaa146f29aace8",
+      "size": 28,
+      "git_mode": "100644",
+      "git_blob": "b189d74756a479e59f9477c51d549575265ef115"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day.py",
+      "destination": "python/2017/days/day.py",
+      "sha256": "5f71e99e7fd83628284556b713e15e9ef8682f2b96ed903dad3a5ca97b2a28f4",
+      "size": 572,
+      "git_mode": "100644",
+      "git_blob": "b1b7f5e5db0485641a95d9854e530c3f1e3aa775"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day01.py",
+      "destination": "python/2017/days/day01.py",
+      "sha256": "e78c6af7dc1b4a838225c44f38fb7d363203e8ed5c1892992b32f8b96385add2",
+      "size": 487,
+      "git_mode": "100644",
+      "git_blob": "c71aa212847305afc91fb86ec0e4fd00fc65340c"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day02.py",
+      "destination": "python/2017/days/day02.py",
+      "sha256": "ad21cf3f379a769d8532fd2b5385f116c7f038cb829bbf8583662d8ddcba951e",
+      "size": 722,
+      "git_mode": "100644",
+      "git_blob": "9dfa51d851d198af6ee1aa4e504e29b294a50571"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day03.py",
+      "destination": "python/2017/days/day03.py",
+      "sha256": "dbdaa56fb7e54881d4bf0aef69710ebd8ff0415c780951bcb2a3c11dcef04ff5",
+      "size": 2386,
+      "git_mode": "100644",
+      "git_blob": "d5a872602ae9231e036403f2a421d0f8f011b50a"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day04.py",
+      "destination": "python/2017/days/day04.py",
+      "sha256": "2936f350e33ece9132c443e2f4f59e56a592d1fc70177c83a3e5317ff259b1df",
+      "size": 660,
+      "git_mode": "100644",
+      "git_blob": "d7fa4cc1651a4ecce156bac95a1a99294effcd91"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day05.py",
+      "destination": "python/2017/days/day05.py",
+      "sha256": "8250743fed6dc444311dcd837656c5f6c5ff7e162fc11b5b35be337f362832fd",
+      "size": 748,
+      "git_mode": "100644",
+      "git_blob": "535876326c4c196e77cff41c8a61744c487f988e"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day06.py",
+      "destination": "python/2017/days/day06.py",
+      "sha256": "37851b3d89a6b74047bd9b5ce62ca6914b8187f81e4282e52f064752acdfab60",
+      "size": 1632,
+      "git_mode": "100644",
+      "git_blob": "a94f4a3881ef5da0f4aad574a2cee3c54580f5e4"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day07.py",
+      "destination": "python/2017/days/day07.py",
+      "sha256": "4149d3669b9e02865935735d4ee71c52fa404bb01580f6cf21aa9c4859a8f589",
+      "size": 2456,
+      "git_mode": "100644",
+      "git_blob": "25f4abd895b272a78ebaed0d520286cd2f87f4fc"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day08.py",
+      "destination": "python/2017/days/day08.py",
+      "sha256": "b09be5fcb2aaf9579ce636aec2542fa8b57018be063c7640df9ae58d5b4a41a7",
+      "size": 2339,
+      "git_mode": "100644",
+      "git_blob": "ec3eaf3ee6de4d240477c3785eecfd3523cc1d98"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day09.py",
+      "destination": "python/2017/days/day09.py",
+      "sha256": "ce71d6d2388949fa78576973b6a50fa088ae3a9ec7c8d633964e2ebeeea897cf",
+      "size": 1401,
+      "git_mode": "100644",
+      "git_blob": "5d889608cffa55631bd6c8fbd7423337f0a15e4e"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day10.py",
+      "destination": "python/2017/days/day10.py",
+      "sha256": "01e5b037d1ee079f17994e94a9eccc99abc19e51f6ccd30dbd60404471bbd848",
+      "size": 2319,
+      "git_mode": "100644",
+      "git_blob": "24bfc8685354c8dede8a73ff3eca3b343985aa05"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day11.py",
+      "destination": "python/2017/days/day11.py",
+      "sha256": "26b7e01adbd54d03b75f7c70e78501a18219cc93e621cd12f880c35126c0c67a",
+      "size": 1288,
+      "git_mode": "100644",
+      "git_blob": "aa3f0740f0687bfa41a97d8972dda339285c7fd3"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day12.py",
+      "destination": "python/2017/days/day12.py",
+      "sha256": "a033a657f08a43c8f32923fcf177627462684efc306540774ff6c3cf86f8c1b7",
+      "size": 1308,
+      "git_mode": "100644",
+      "git_blob": "00bf58964efad171f0c5aad016200a5206f52910"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day13.py",
+      "destination": "python/2017/days/day13.py",
+      "sha256": "a455968b5a55744ee905518232a7f0f14c77626da8fd7ed9065a5a40466a53ec",
+      "size": 1180,
+      "git_mode": "100644",
+      "git_blob": "abbcdd8c67962425ddf7bd50ce87fbc5acb175f6"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day14.py",
+      "destination": "python/2017/days/day14.py",
+      "sha256": "22b6f98b026e352e62b45bd2c10d6896048230c5fdff0513ab9b4603c6ca9d8f",
+      "size": 1750,
+      "git_mode": "100644",
+      "git_blob": "b10713c2e99706b36285ae727cb66912af8af121"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day15.py",
+      "destination": "python/2017/days/day15.py",
+      "sha256": "8e47b81c4499442e6430490b3031a52af78072f0f2602e1c5fa607440fb8224c",
+      "size": 1242,
+      "git_mode": "100644",
+      "git_blob": "29c266bce207a2be3b226c36e2f434a9a3b13b33"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day16.py",
+      "destination": "python/2017/days/day16.py",
+      "sha256": "8c4cf248b156fbc88dc96fcc0e0f3018bfe964120a513e35d5adace6e2f464a6",
+      "size": 2167,
+      "git_mode": "100644",
+      "git_blob": "a7e3a6ab5c0902885a5a2591786c4642027db435"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day17.py",
+      "destination": "python/2017/days/day17.py",
+      "sha256": "c62b5d70a7e103cefc0ae4493919011c59c372145debfdd61531da759b0ba1b2",
+      "size": 1337,
+      "git_mode": "100644",
+      "git_blob": "3405857da9c33f82f79c8f1201a71ad3abc1fdbe"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day18.go",
+      "destination": "go/2017/day18/main.go",
+      "sha256": "a60c0856669a2956ffa70e423f3ca98662d7a400cf830fffcf0ad387c0b35357",
+      "size": 2913,
+      "git_mode": "100644",
+      "git_blob": "325a9d71b36b8eb26ac40816ad38e2d0e773077e"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day18.py",
+      "destination": "python/2017/days/day18.py",
+      "sha256": "801acda4b0c46cc3c8fd6548a66f668fff168c3af8143b77cf9bf569076b4638",
+      "size": 4648,
+      "git_mode": "100644",
+      "git_blob": "05ef23ad7a297e6e01a857113979806c1ac513f3"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day19.py",
+      "destination": "python/2017/days/day19.py",
+      "sha256": "89203ef7c1fc53366f9c2e426b89b9df75fd9e0e3b17cf8dfc4a1a3592d68de8",
+      "size": 3509,
+      "git_mode": "100644",
+      "git_blob": "465643f3167811be92411e4c2cdd99f8918fcbd3"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day20.py",
+      "destination": "python/2017/days/day20.py",
+      "sha256": "db0c0f9be2835d67817f3878ab89d5f8a4576d168907756e8e2da761cec34907",
+      "size": 1963,
+      "git_mode": "100644",
+      "git_blob": "c01cc7885b2cefd0b6d8fb6eef38206d000def24"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day21.py",
+      "destination": "python/2017/days/day21.py",
+      "sha256": "8acd1dfa2afb5cca6925423ccbefd5b1695ca397bf0f7ea1dfc3c002a18bc5b4",
+      "size": 2961,
+      "git_mode": "100644",
+      "git_blob": "42999f1d740d4ac8d87beaa585d6a7f4f9289f8a"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day22.py",
+      "destination": "python/2017/days/day22.py",
+      "sha256": "7f1c9aee646eddf37e552df6d2e20a0e39ae749259605b62ad8c4bbac5e95882",
+      "size": 1920,
+      "git_mode": "100644",
+      "git_blob": "f0ff9e7609aed332c655e730b9d2401ca4a19251"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day23.c",
+      "destination": "c/2017/day23/main.c",
+      "sha256": "3d0f4b3b9e3b78a71a5fdf531e56c82e6ba0fef58bb60891bc4b71da45068d61",
+      "size": 3540,
+      "git_mode": "100644",
+      "git_blob": "e71567d40477bb5f455af9c1ca36bae0c5ccc0fb"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day23.py",
+      "destination": "python/2017/days/day23.py",
+      "sha256": "92fb1fc54af927ad8b4c86cd5503297236ebb8a1917c8424fdfba44324aeac7f",
+      "size": 4432,
+      "git_mode": "100644",
+      "git_blob": "6ab8cf892bcb0f3920cda62448705e996177014c"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day24.py",
+      "destination": "python/2017/days/day24.py",
+      "sha256": "d12d2273add4bd71f7ab1436e4b1494ad9accc7bf8b1fa05104a97bce3c7f88e",
+      "size": 1703,
+      "git_mode": "100644",
+      "git_blob": "e7ff280257856de500e63189e93e18d4bd829409"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/day25.py",
+      "destination": "python/2017/days/day25.py",
+      "sha256": "41baefad9ea2b871fd02b0848f6471a602692389cf7f5b99e9e25228e7d3f224",
+      "size": 2195,
+      "git_mode": "100644",
+      "git_blob": "c1a9ae3abd284533f26d0944c6c557594ebaa4d5"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/dayXX.py",
+      "destination": "python/2017/days/dayXX.py",
+      "sha256": "ecaaa30a0d5b1550887be5ccb7b201a5b3c663ac38b1b9d4d00ea092d7b4676a",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "b948deef069d879a9e131d7a909a34bdbaf351e8"
+    },
+    {
+      "source": "aoc17py",
+      "original": "days/factory.py",
+      "destination": "python/2017/days/factory.py",
+      "sha256": "01f18302759d0992d2dfc5a8d5d15592b37dabddeacac924f8662c3f2ad606bc",
+      "size": 2084,
+      "git_mode": "100644",
+      "git_blob": "236fd612a26a8db12eb95904bb461144b28bdeb8"
+    },
+    {
+      "source": "aoc17py",
+      "original": "main.py",
+      "destination": "python/2017/main.py",
+      "sha256": "f9c842aa9bff1b66e13a001973fd5e0cf9280b45ba157b51b52d2b0404823e74",
+      "size": 545,
+      "git_mode": "100755",
+      "git_blob": "06baeb22eede070f1cbf50ad4c7d0a5e8c48283a"
+    },
+    {
+      "source": "aoc17py",
+      "original": "requirements.txt",
+      "destination": "python/2017/requirements.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc18py",
+      "original": ".gitignore",
+      "destination": "python/2018/.gitignore",
+      "sha256": "30b06332e6faca1892d2ade1a033e713edb4a36501de2831c2292fe9a91733f2",
+      "size": 4670,
+      "git_mode": "100644",
+      "git_blob": "2f474abd220afd682614f16be7856bfec4c3354b"
+    },
+    {
+      "source": "aoc18py",
+      "original": "LICENSE",
+      "destination": "python/2018/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357,
+      "git_mode": "100644",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "source": "aoc18py",
+      "original": "README.md",
+      "destination": "python/2018/README.md",
+      "sha256": "942e50c736371fa04bb5156d2c6baf4a6708ad4f0320f40137b65c57e13554cc",
+      "size": 10,
+      "git_mode": "100644",
+      "git_blob": "894e807e2f99447d32b4ff6c16c58ae980628bb7"
+    },
+    {
+      "source": "aoc18py",
+      "original": "__init__.py",
+      "destination": "python/2018/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day01",
+      "destination": "python/2018/data/day01",
+      "sha256": "afdb1b43bd1db9b2de2820fb1f519584090d688a3e5c428b4316475ad67513a4",
+      "size": 3530,
+      "git_mode": "100644",
+      "git_blob": "ec6773afab43bf2a27d6bced8cdd857934be5c77"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day02",
+      "destination": "python/2018/data/day02",
+      "sha256": "70cb19e617e65c3ee264d031f4276d59ae02187e846a0a3a342e9b53c278bf52",
+      "size": 6749,
+      "git_mode": "100644",
+      "git_blob": "1e4e607b31f253bfac9724c10b7a1b4ca4b26989"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day03",
+      "destination": "python/2018/data/day03",
+      "sha256": "6390438be01f9c41b64e5e2226d3d9e49476125759e4441eed45c2882ae8f632",
+      "size": 29981,
+      "git_mode": "100644",
+      "git_blob": "6418ecfafb325df3ee3f02b2c4f65f87bf824575"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day04",
+      "destination": "python/2018/data/day04",
+      "sha256": "71f11ffafed105b127bbfe1d56580c64203990ff93d9905ef5a08ff721ad475a",
+      "size": 37747,
+      "git_mode": "100644",
+      "git_blob": "ea2bb3731add9cc5ba400fb999b35cd9b33b79c6"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day05",
+      "destination": "python/2018/data/day05",
+      "sha256": "04b69a15f9524e33fa067f3d9b8d1900546b6f62ceacf1e131184bb20814b5aa",
+      "size": 50000,
+      "git_mode": "100644",
+      "git_blob": "f4dc485fe56d0541c3f4447c9c1254b294feea65"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day06",
+      "destination": "python/2018/data/day06",
+      "sha256": "bac11eb0e3cbad7d29c8a377ff473ac759bf6232bb143f0b31f769260dbca942",
+      "size": 437,
+      "git_mode": "100644",
+      "git_blob": "ab8c89a158057e50aa1d8610effae64eb32fe4d2"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day06a",
+      "destination": "python/2018/data/day06a",
+      "sha256": "e67a5fb964daf76ddd22836d63a36b3fe2c67f51bb616706a0c314d1506cd5d9",
+      "size": 30,
+      "git_mode": "100644",
+      "git_blob": "95d160ac9ba00d0db5cc45b526b08ec559fe19bf"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day07",
+      "destination": "python/2018/data/day07",
+      "sha256": "5720365225c85c4e10ef1d742c9664abf95b7e8e82946817484bec948c77f398",
+      "size": 5303,
+      "git_mode": "100644",
+      "git_blob": "61c01851437b64dc0adb5cb007fd01476f1b450a"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day08",
+      "destination": "python/2018/data/day08",
+      "sha256": "2299d80ba74fabf0c9f55e750ada84965825d6857b7625e851495bd65f2344d3",
+      "size": 6494,
+      "git_mode": "100644",
+      "git_blob": "a7de67fa8fe82997d4fc1f9b0ecae3f74f1e50bd"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day09",
+      "destination": "python/2018/data/day09",
+      "sha256": "624b890b16d6c31fbba005fec4764bfd492dd3f22817360ba17521ef4a56635f",
+      "size": 709,
+      "git_mode": "100644",
+      "git_blob": "ed251ee5aa8983d8fb1982a13ea9a1e37e44b679"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day10",
+      "destination": "python/2018/data/day10",
+      "sha256": "9cda07ebddb1f9c2255e6856a3b2b66b27737b9261bf80fd19162e7f5bc8ed2e",
+      "size": 10,
+      "git_mode": "100644",
+      "git_blob": "bf144d588c4fbb257aee0ec97df15f980f8bf9f7"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day11",
+      "destination": "python/2018/data/day11",
+      "sha256": "bf6777b56e62e00726ab45705596cbb57eeb4cb6ec2efe7b0e89eef16b77fa55",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "0b7a42665165dc84f8fd616c666f1827f7922c8a"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day12",
+      "destination": "python/2018/data/day12",
+      "sha256": "48dc95948ed4b1ab354264cb758d6267e7411ab1c039e209048347a13e770724",
+      "size": 27277,
+      "git_mode": "100644",
+      "git_blob": "ff28da87264e00175e9acee89abf380ae6627f8d"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day13",
+      "destination": "python/2018/data/day13",
+      "sha256": "5a835029e995a5ad0442af9e8c7f5a0ad00d53d2be07e28e4c5c3e5d8719bcdc",
+      "size": 3464,
+      "git_mode": "100644",
+      "git_blob": "06f51d109459b8daf17ca3cc96e16b071f3f7640"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day14",
+      "destination": "python/2018/data/day14",
+      "sha256": "6df82fb2df8f1b7b8c61f5cb97c3537f227b020768f5ba3f3fe55bcea9c43a17",
+      "size": 664,
+      "git_mode": "100644",
+      "git_blob": "e4477a7ac63b32bbac9785451bef33352831e0ba"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day15",
+      "destination": "python/2018/data/day15",
+      "sha256": "e1bd5b9a4238c0821f3ceb088acf36a88b3672c363f723aafd1ca4ed19335b50",
+      "size": 273,
+      "git_mode": "100644",
+      "git_blob": "e6ac335cbd81f27501891110f003b8e0c01db1fd"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day16",
+      "destination": "python/2018/data/day16",
+      "sha256": "cd6180672169abffd3b489e01da05c7f4bf6d0fb31a3f670efcfbfe8b2a30b42",
+      "size": 21627,
+      "git_mode": "100644",
+      "git_blob": "c0fc45dc2668ccffd238522236421bfa64c2b531"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day17",
+      "destination": "python/2018/data/day17",
+      "sha256": "8267ccf5548627fa98138ee63577220e2916de69fa808d1f314e5e86b9c69111",
+      "size": 57,
+      "git_mode": "100644",
+      "git_blob": "e87da5fe74ac13fef9a51783e06fab352c0bf92c"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day18",
+      "destination": "python/2018/data/day18",
+      "sha256": "de6f46467ed2cbc980cfc49ec39aae6de9c75541901479bd949f40ac5b92ef11",
+      "size": 10099,
+      "git_mode": "100644",
+      "git_blob": "6a14c51e898451868543ddd3d6356697a1ec9fd4"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day19",
+      "destination": "python/2018/data/day19",
+      "sha256": "a8ae42fae7e9b133153462e01b10f0d44fcab946a6db32e6c5165d6fdd565a17",
+      "size": 947,
+      "git_mode": "100644",
+      "git_blob": "4bfabdd6c2bdef7381e69a284ae6d51dadb764c0"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day20",
+      "destination": "python/2018/data/day20",
+      "sha256": "3e11d8cfec31e1f9a77a488d75f3452a948983564d5d04a15d7c04aa1d550831",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "8ba64a8d69c4debc9b61348c6a50c1c1bb319df7"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day21",
+      "destination": "python/2018/data/day21",
+      "sha256": "aaaaa07f7d759368ff2148ee5b9214a8391183b2e6b50427788ec5c5588bbf91",
+      "size": 34,
+      "git_mode": "100644",
+      "git_blob": "5ba6f4c2c1b3f0afb15d4e460aaf53ac0a5f22ee"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day22",
+      "destination": "python/2018/data/day22",
+      "sha256": "45ac2ff0c1a665ac503c77769206284fd472264a3c49516859dbb853313e0007",
+      "size": 24,
+      "git_mode": "100644",
+      "git_blob": "cf0eb7c06fd03d992df1f03639154e8811f7ec5d"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day23",
+      "destination": "python/2018/data/day23",
+      "sha256": "780557c20cbab27946114d4cf04359045dd76b6bfdb28b5bde2e1ceb2c520173",
+      "size": 298,
+      "git_mode": "100644",
+      "git_blob": "cc9420768fdec900bde43108c4ef668bcd8a1e28"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day24",
+      "destination": "python/2018/data/day24",
+      "sha256": "58338a3a98ac6923faa1225110f0ccd180513f9959e479711e6abe8fbda3e5b6",
+      "size": 85,
+      "git_mode": "100644",
+      "git_blob": "3a72cd23a11e62611447a2cad053493d7fc78659"
+    },
+    {
+      "source": "aoc18py",
+      "original": "data/day25",
+      "destination": "python/2018/data/day25",
+      "sha256": "908d6e320dd21cf3681bd9caa8c65d9269fe8dd2a4f9b3442db0af7a89b6ef0a",
+      "size": 98,
+      "git_mode": "100644",
+      "git_blob": "b1a1e8a8bca0041c77df37c6899f9d3ce4383d72"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/__init__.py",
+      "destination": "python/2018/days/__init__.py",
+      "sha256": "fd881383f1d24759b56d92228f334f7d942e424a35a5b4f2a0aaa146f29aace8",
+      "size": 28,
+      "git_mode": "100644",
+      "git_blob": "b189d74756a479e59f9477c51d549575265ef115"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day.py",
+      "destination": "python/2018/days/day.py",
+      "sha256": "675f6cb4138715e05816dd187b29ab2125bbb5aea4cd8054a434057bd4986ee2",
+      "size": 571,
+      "git_mode": "100644",
+      "git_blob": "0ab7e8f356905d447e249eda2f81becc96e7e807"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day01.py",
+      "destination": "python/2018/days/day01.py",
+      "sha256": "01cd7ef94e447ba7ff2f80790ac175d136e2edd0a02543cb996616475c576e5e",
+      "size": 801,
+      "git_mode": "100644",
+      "git_blob": "5a9d44006c35a3722aa7cc2fd29ebc5efd17a843"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day02.py",
+      "destination": "python/2018/days/day02.py",
+      "sha256": "7c6aa23a564d1bac476b56edfc8923d18d89d743120124bd8c2746b6d7f4052f",
+      "size": 886,
+      "git_mode": "100644",
+      "git_blob": "a38a996717b985a19302961b56147de4ca4e2344"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day03.py",
+      "destination": "python/2018/days/day03.py",
+      "sha256": "7b863c65ca5ba65f33b1b8a993802fc9e021399c0857097bdaac1aac9cd0366a",
+      "size": 1818,
+      "git_mode": "100644",
+      "git_blob": "5980d1806635df62459d8d5cdaebf98f7a3644d7"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day04.py",
+      "destination": "python/2018/days/day04.py",
+      "sha256": "ae39f0b39a8bdec465b79ba8508c5bde0ffe4541c1b02001ff54f5879acce6ef",
+      "size": 2409,
+      "git_mode": "100644",
+      "git_blob": "ba5fe44f6d850e0f015c2f9a24eea515d057a7b8"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day05.py",
+      "destination": "python/2018/days/day05.py",
+      "sha256": "9a4e215a41b0f53f00ff28dbfc513f96ca77c9ab8c283a26936f3764bfbd1cc7",
+      "size": 882,
+      "git_mode": "100644",
+      "git_blob": "9be5490396418202e77a2e0e1029fe807f575ff0"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day06.py",
+      "destination": "python/2018/days/day06.py",
+      "sha256": "4ee104fad6f9b1caec1c3fb0a1d3e7507dce02e0c0ca33462c661fa22bc0950f",
+      "size": 2642,
+      "git_mode": "100644",
+      "git_blob": "2d05fea7782dd128b3476f1614a50d48d38b1639"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day07.py",
+      "destination": "python/2018/days/day07.py",
+      "sha256": "5abe35d1cc2bb9170ca86fdd813025263973ec4a400aad5e28b18c5ab06ca58e",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "05f71dc8334d0f1899981abd00226e8774529374"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day08.py",
+      "destination": "python/2018/days/day08.py",
+      "sha256": "aed8c578954e91ab219caee4be58a1f553404bbab238c5ef0130718725127658",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "791ab737a4daefd9db67ff209b81fab455e5b318"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day09.py",
+      "destination": "python/2018/days/day09.py",
+      "sha256": "02813f7abeb0ba052bf2d069775bc778eb16d5739f917f434713897a718a1ff8",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "0ce328854b5135841b154ab972e1b1c8cf1c58e4"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day10.py",
+      "destination": "python/2018/days/day10.py",
+      "sha256": "311d9e4a4658df0a79d28884f93591a01cdda3a9bb7f2b1e8a8c1e9353241834",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "d420d2347bac0678ce9be5adc501f7b3e4720211"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day11.py",
+      "destination": "python/2018/days/day11.py",
+      "sha256": "62da7987c0fba1e94f35b5d277404a670601c8c55509b454255fc0f116fa3ff2",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "eccfb52fc141d59bf42e418471b2dd44c193b36b"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day12.py",
+      "destination": "python/2018/days/day12.py",
+      "sha256": "7b985ff72818fcb5990a37b195518bbd991a548eabb5300b6857b40771405e45",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "86fc401f9282cf9a9df11093fc24a28d8a88ad0f"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day13.py",
+      "destination": "python/2018/days/day13.py",
+      "sha256": "6e40ae059db683a75f3dba9442896ec473790426fce83761f14c5d4f82d009d1",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "25e68c3db7f0ca688cfd1cecf732513d9d8dddaf"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day14.py",
+      "destination": "python/2018/days/day14.py",
+      "sha256": "d0764d576862d5fbcca27d45e8bf58d2ba476b922d92cc9473d439ed32b76fd3",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "ca6303c4b0cf0db5402ab513184c6a5daf26a028"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day15.py",
+      "destination": "python/2018/days/day15.py",
+      "sha256": "ff79ad2b3ea76fa08d26d50f2dc4d08fbfd213b27e3e73f5c127bbcbc9d3da29",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "defe584a6c0b6e54e624e1b28ed6532afff27fc6"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day16.py",
+      "destination": "python/2018/days/day16.py",
+      "sha256": "19682e269cc8947ae5d4b546e9794ef5789b8779c0374b70c0f531b83a037700",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "8e48412425f22dea9f2c949dd61f9e30968cd115"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day17.py",
+      "destination": "python/2018/days/day17.py",
+      "sha256": "96665d333e5446cbf04580481d574bb50139c6b006155cd8c3877b36d49f8bc8",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "d3d94ffbe63ccfa296cc5eade4f81e6519d44dc6"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day18.py",
+      "destination": "python/2018/days/day18.py",
+      "sha256": "6aaace735576fd17300115805dcff9d7a63ab025ca81cd7212897a1da7bd69e3",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "6525c1bc15c13e953ff2f6aa12a4230c283c8a28"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day19.py",
+      "destination": "python/2018/days/day19.py",
+      "sha256": "0e193303c93573bca4f75a7d61cbc628687332a7161cb6e18f6ef036fa6aa307",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "b1520d914012753c24a53353d3a0930784f80c43"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day20.py",
+      "destination": "python/2018/days/day20.py",
+      "sha256": "4dfeab3a2b31645deea14c8d9779f2865302159323390619bdd1515c4f91b5f1",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "c580c55e00ed4892aa809d25334a56e6bcb7ee7f"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day21.py",
+      "destination": "python/2018/days/day21.py",
+      "sha256": "5fe6926d2d6960972be80be1df1b2899369dceb0f67877651430ae1847838f0f",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "bddd09b7c590aff36584bf8023d057dd683360fc"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day22.py",
+      "destination": "python/2018/days/day22.py",
+      "sha256": "f671e63429462909eeca09bb169a68efd40a14e626b4ea1a5ba847f5bc2db17a",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "7994ccaa72bd4fec1fd175bca7f1ba94dee497d9"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day23.py",
+      "destination": "python/2018/days/day23.py",
+      "sha256": "3f13ee641739dcc80548ed661ab57680ce59f0bd514590a1f9297adfbd20e4e1",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "07626fe398b25d8108db8ca88baf20008d9353e0"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day24.py",
+      "destination": "python/2018/days/day24.py",
+      "sha256": "0d853d560a54af302314f25aacf412aa394da6dee8e8645f207516891e26dc2c",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "29063d441a16ca13dba324cf63e122788bfec98e"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/day25.py",
+      "destination": "python/2018/days/day25.py",
+      "sha256": "7b8c75e57023334d3c7058e96a05e9663e5afcf31c88ef90f4a17dd96ee90f6e",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "271ca521c1c40a29c73321b057202e307f02f912"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/dayXX.py",
+      "destination": "python/2018/days/dayXX.py",
+      "sha256": "ecaaa30a0d5b1550887be5ccb7b201a5b3c663ac38b1b9d4d00ea092d7b4676a",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "b948deef069d879a9e131d7a909a34bdbaf351e8"
+    },
+    {
+      "source": "aoc18py",
+      "original": "days/factory.py",
+      "destination": "python/2018/days/factory.py",
+      "sha256": "01f18302759d0992d2dfc5a8d5d15592b37dabddeacac924f8662c3f2ad606bc",
+      "size": 2084,
+      "git_mode": "100644",
+      "git_blob": "236fd612a26a8db12eb95904bb461144b28bdeb8"
+    },
+    {
+      "source": "aoc18py",
+      "original": "main.py",
+      "destination": "python/2018/main.py",
+      "sha256": "f9c842aa9bff1b66e13a001973fd5e0cf9280b45ba157b51b52d2b0404823e74",
+      "size": 545,
+      "git_mode": "100755",
+      "git_blob": "06baeb22eede070f1cbf50ad4c7d0a5e8c48283a"
+    },
+    {
+      "source": "aoc18py",
+      "original": "requirements.txt",
+      "destination": "python/2018/requirements.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc19py",
+      "original": ".gitignore",
+      "destination": "python/2019/.gitignore",
+      "sha256": "30b06332e6faca1892d2ade1a033e713edb4a36501de2831c2292fe9a91733f2",
+      "size": 4670,
+      "git_mode": "100644",
+      "git_blob": "2f474abd220afd682614f16be7856bfec4c3354b"
+    },
+    {
+      "source": "aoc19py",
+      "original": "LICENSE",
+      "destination": "python/2019/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357,
+      "git_mode": "100644",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "source": "aoc19py",
+      "original": "README.md",
+      "destination": "python/2019/README.md",
+      "sha256": "32a0d7584c9901e577f2834b20291b88f49273ca63e1c4aa3d326dfe9cd19221",
+      "size": 10,
+      "git_mode": "100644",
+      "git_blob": "b6c6911bf4c43c282ac71ef2580b4dd6e0d5ccf8"
+    },
+    {
+      "source": "aoc19py",
+      "original": "__init__.py",
+      "destination": "python/2019/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day01",
+      "destination": "python/2019/data/day01",
+      "sha256": "2a437a2bc7ea1a15b3a2cdbbc53e4f7c9422fc0a42a54fcb51e3e7eff47c2c54",
+      "size": 7000,
+      "git_mode": "100644",
+      "git_blob": "73e014ea2763c0a542188ed5a089868f3d15face"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day02",
+      "destination": "python/2019/data/day02",
+      "sha256": "79a2c6132ccf1d7ff3082f503cb64a97222f31699113ee4ac4ed43f6e8d6a2ac",
+      "size": 8111,
+      "git_mode": "100644",
+      "git_blob": "74fefbf062fad7afb568026fa656ba8ea3b1a647"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day03",
+      "destination": "python/2019/data/day03",
+      "sha256": "75175db93543aec7260d2655c0bf65a3f3a4db761c49334ef13005cab5b82f06",
+      "size": 8192,
+      "git_mode": "100644",
+      "git_blob": "783e28b703c7007c33240e0f73b24b3186969e4c"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day04",
+      "destination": "python/2019/data/day04",
+      "sha256": "b782ba074539741f052715c37c00293bd1ca607c1de17607a9721cbdcb665625",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "73269d7b710cf73b43f28195648ed9923cd43577"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day05",
+      "destination": "python/2019/data/day05",
+      "sha256": "68369e6b3763e04836864705c49517d91116c86fbe01a919e71245de969334cf",
+      "size": 16999,
+      "git_mode": "100644",
+      "git_blob": "17f709fe5208a36fe3988a83d870ea904be1871d"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day06",
+      "destination": "python/2019/data/day06",
+      "sha256": "b07a27f7d959290473561c94dc152fb92f482f271f3f817fc384823a4c912cd9",
+      "size": 9530,
+      "git_mode": "100644",
+      "git_blob": "459b435b06039f8408d48f129d641e4b4d2bc168"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day07",
+      "destination": "python/2019/data/day07",
+      "sha256": "5720365225c85c4e10ef1d742c9664abf95b7e8e82946817484bec948c77f398",
+      "size": 5303,
+      "git_mode": "100644",
+      "git_blob": "61c01851437b64dc0adb5cb007fd01476f1b450a"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day08",
+      "destination": "python/2019/data/day08",
+      "sha256": "2299d80ba74fabf0c9f55e750ada84965825d6857b7625e851495bd65f2344d3",
+      "size": 6494,
+      "git_mode": "100644",
+      "git_blob": "a7de67fa8fe82997d4fc1f9b0ecae3f74f1e50bd"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day09",
+      "destination": "python/2019/data/day09",
+      "sha256": "624b890b16d6c31fbba005fec4764bfd492dd3f22817360ba17521ef4a56635f",
+      "size": 709,
+      "git_mode": "100644",
+      "git_blob": "ed251ee5aa8983d8fb1982a13ea9a1e37e44b679"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day10",
+      "destination": "python/2019/data/day10",
+      "sha256": "9cda07ebddb1f9c2255e6856a3b2b66b27737b9261bf80fd19162e7f5bc8ed2e",
+      "size": 10,
+      "git_mode": "100644",
+      "git_blob": "bf144d588c4fbb257aee0ec97df15f980f8bf9f7"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day11",
+      "destination": "python/2019/data/day11",
+      "sha256": "bf6777b56e62e00726ab45705596cbb57eeb4cb6ec2efe7b0e89eef16b77fa55",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "0b7a42665165dc84f8fd616c666f1827f7922c8a"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day12",
+      "destination": "python/2019/data/day12",
+      "sha256": "48dc95948ed4b1ab354264cb758d6267e7411ab1c039e209048347a13e770724",
+      "size": 27277,
+      "git_mode": "100644",
+      "git_blob": "ff28da87264e00175e9acee89abf380ae6627f8d"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day13",
+      "destination": "python/2019/data/day13",
+      "sha256": "5a835029e995a5ad0442af9e8c7f5a0ad00d53d2be07e28e4c5c3e5d8719bcdc",
+      "size": 3464,
+      "git_mode": "100644",
+      "git_blob": "06f51d109459b8daf17ca3cc96e16b071f3f7640"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day14",
+      "destination": "python/2019/data/day14",
+      "sha256": "6df82fb2df8f1b7b8c61f5cb97c3537f227b020768f5ba3f3fe55bcea9c43a17",
+      "size": 664,
+      "git_mode": "100644",
+      "git_blob": "e4477a7ac63b32bbac9785451bef33352831e0ba"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day15",
+      "destination": "python/2019/data/day15",
+      "sha256": "e1bd5b9a4238c0821f3ceb088acf36a88b3672c363f723aafd1ca4ed19335b50",
+      "size": 273,
+      "git_mode": "100644",
+      "git_blob": "e6ac335cbd81f27501891110f003b8e0c01db1fd"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day16",
+      "destination": "python/2019/data/day16",
+      "sha256": "cd6180672169abffd3b489e01da05c7f4bf6d0fb31a3f670efcfbfe8b2a30b42",
+      "size": 21627,
+      "git_mode": "100644",
+      "git_blob": "c0fc45dc2668ccffd238522236421bfa64c2b531"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day17",
+      "destination": "python/2019/data/day17",
+      "sha256": "8267ccf5548627fa98138ee63577220e2916de69fa808d1f314e5e86b9c69111",
+      "size": 57,
+      "git_mode": "100644",
+      "git_blob": "e87da5fe74ac13fef9a51783e06fab352c0bf92c"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day18",
+      "destination": "python/2019/data/day18",
+      "sha256": "de6f46467ed2cbc980cfc49ec39aae6de9c75541901479bd949f40ac5b92ef11",
+      "size": 10099,
+      "git_mode": "100644",
+      "git_blob": "6a14c51e898451868543ddd3d6356697a1ec9fd4"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day19",
+      "destination": "python/2019/data/day19",
+      "sha256": "a8ae42fae7e9b133153462e01b10f0d44fcab946a6db32e6c5165d6fdd565a17",
+      "size": 947,
+      "git_mode": "100644",
+      "git_blob": "4bfabdd6c2bdef7381e69a284ae6d51dadb764c0"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day20",
+      "destination": "python/2019/data/day20",
+      "sha256": "3e11d8cfec31e1f9a77a488d75f3452a948983564d5d04a15d7c04aa1d550831",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "8ba64a8d69c4debc9b61348c6a50c1c1bb319df7"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day21",
+      "destination": "python/2019/data/day21",
+      "sha256": "aaaaa07f7d759368ff2148ee5b9214a8391183b2e6b50427788ec5c5588bbf91",
+      "size": 34,
+      "git_mode": "100644",
+      "git_blob": "5ba6f4c2c1b3f0afb15d4e460aaf53ac0a5f22ee"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day22",
+      "destination": "python/2019/data/day22",
+      "sha256": "45ac2ff0c1a665ac503c77769206284fd472264a3c49516859dbb853313e0007",
+      "size": 24,
+      "git_mode": "100644",
+      "git_blob": "cf0eb7c06fd03d992df1f03639154e8811f7ec5d"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day23",
+      "destination": "python/2019/data/day23",
+      "sha256": "780557c20cbab27946114d4cf04359045dd76b6bfdb28b5bde2e1ceb2c520173",
+      "size": 298,
+      "git_mode": "100644",
+      "git_blob": "cc9420768fdec900bde43108c4ef668bcd8a1e28"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day24",
+      "destination": "python/2019/data/day24",
+      "sha256": "58338a3a98ac6923faa1225110f0ccd180513f9959e479711e6abe8fbda3e5b6",
+      "size": 85,
+      "git_mode": "100644",
+      "git_blob": "3a72cd23a11e62611447a2cad053493d7fc78659"
+    },
+    {
+      "source": "aoc19py",
+      "original": "data/day25",
+      "destination": "python/2019/data/day25",
+      "sha256": "908d6e320dd21cf3681bd9caa8c65d9269fe8dd2a4f9b3442db0af7a89b6ef0a",
+      "size": 98,
+      "git_mode": "100644",
+      "git_blob": "b1a1e8a8bca0041c77df37c6899f9d3ce4383d72"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/__init__.py",
+      "destination": "python/2019/days/__init__.py",
+      "sha256": "fd881383f1d24759b56d92228f334f7d942e424a35a5b4f2a0aaa146f29aace8",
+      "size": 28,
+      "git_mode": "100644",
+      "git_blob": "b189d74756a479e59f9477c51d549575265ef115"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day.py",
+      "destination": "python/2019/days/day.py",
+      "sha256": "675f6cb4138715e05816dd187b29ab2125bbb5aea4cd8054a434057bd4986ee2",
+      "size": 571,
+      "git_mode": "100644",
+      "git_blob": "0ab7e8f356905d447e249eda2f81becc96e7e807"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day01.py",
+      "destination": "python/2019/days/day01.py",
+      "sha256": "d53a8b73310cc68fd81eaf43b7e65f20ff5e344d57fdbc42209000560bd202bd",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "8e1e1def3a7ba0a96ca45ce49f80b98bbb939c92"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day02.py",
+      "destination": "python/2019/days/day02.py",
+      "sha256": "e26b4ba5a70303dfcc7071393f78cdde6f9b2293dcfaad54e0282ebdb1b5ff36",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "79e81346594ae1a95711156fb42aa19c4fbca654"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day03.py",
+      "destination": "python/2019/days/day03.py",
+      "sha256": "a3f607603dacea5bea857734a54ea963cc3d0473f41328161c5963e00ce96f7a",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "b07eb2ba79f32237ee67e12800a6b8136ec5ff05"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day04.py",
+      "destination": "python/2019/days/day04.py",
+      "sha256": "4c55eae2e9dda4a2613b1dbed19a1b10cc187f225a18d82fc1d6282dd526c845",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "0b450d2305b45afb0906cc53fdfa3fb571b49c77"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day05.py",
+      "destination": "python/2019/days/day05.py",
+      "sha256": "e74e3700825502b3697d8007a75f1b42a0460e3ba3b17631177dc51ac4798466",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "9789e2cb35960574c29dbf0b54db92deb3c5a7a0"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day06.py",
+      "destination": "python/2019/days/day06.py",
+      "sha256": "87df4175cb14f877dbbc4ee516685505209c08064d7901ee218b47d2eca535d8",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "31b0d3474e4ab4e4b3c4ef5766914d5ff3ef02de"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day07.py",
+      "destination": "python/2019/days/day07.py",
+      "sha256": "5abe35d1cc2bb9170ca86fdd813025263973ec4a400aad5e28b18c5ab06ca58e",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "05f71dc8334d0f1899981abd00226e8774529374"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day08.py",
+      "destination": "python/2019/days/day08.py",
+      "sha256": "aed8c578954e91ab219caee4be58a1f553404bbab238c5ef0130718725127658",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "791ab737a4daefd9db67ff209b81fab455e5b318"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day09.py",
+      "destination": "python/2019/days/day09.py",
+      "sha256": "02813f7abeb0ba052bf2d069775bc778eb16d5739f917f434713897a718a1ff8",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "0ce328854b5135841b154ab972e1b1c8cf1c58e4"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day10.py",
+      "destination": "python/2019/days/day10.py",
+      "sha256": "311d9e4a4658df0a79d28884f93591a01cdda3a9bb7f2b1e8a8c1e9353241834",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "d420d2347bac0678ce9be5adc501f7b3e4720211"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day11.py",
+      "destination": "python/2019/days/day11.py",
+      "sha256": "62da7987c0fba1e94f35b5d277404a670601c8c55509b454255fc0f116fa3ff2",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "eccfb52fc141d59bf42e418471b2dd44c193b36b"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day12.py",
+      "destination": "python/2019/days/day12.py",
+      "sha256": "7b985ff72818fcb5990a37b195518bbd991a548eabb5300b6857b40771405e45",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "86fc401f9282cf9a9df11093fc24a28d8a88ad0f"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day13.py",
+      "destination": "python/2019/days/day13.py",
+      "sha256": "6e40ae059db683a75f3dba9442896ec473790426fce83761f14c5d4f82d009d1",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "25e68c3db7f0ca688cfd1cecf732513d9d8dddaf"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day14.py",
+      "destination": "python/2019/days/day14.py",
+      "sha256": "d0764d576862d5fbcca27d45e8bf58d2ba476b922d92cc9473d439ed32b76fd3",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "ca6303c4b0cf0db5402ab513184c6a5daf26a028"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day15.py",
+      "destination": "python/2019/days/day15.py",
+      "sha256": "ff79ad2b3ea76fa08d26d50f2dc4d08fbfd213b27e3e73f5c127bbcbc9d3da29",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "defe584a6c0b6e54e624e1b28ed6532afff27fc6"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day16.py",
+      "destination": "python/2019/days/day16.py",
+      "sha256": "19682e269cc8947ae5d4b546e9794ef5789b8779c0374b70c0f531b83a037700",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "8e48412425f22dea9f2c949dd61f9e30968cd115"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day17.py",
+      "destination": "python/2019/days/day17.py",
+      "sha256": "96665d333e5446cbf04580481d574bb50139c6b006155cd8c3877b36d49f8bc8",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "d3d94ffbe63ccfa296cc5eade4f81e6519d44dc6"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day18.py",
+      "destination": "python/2019/days/day18.py",
+      "sha256": "6aaace735576fd17300115805dcff9d7a63ab025ca81cd7212897a1da7bd69e3",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "6525c1bc15c13e953ff2f6aa12a4230c283c8a28"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day19.py",
+      "destination": "python/2019/days/day19.py",
+      "sha256": "0e193303c93573bca4f75a7d61cbc628687332a7161cb6e18f6ef036fa6aa307",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "b1520d914012753c24a53353d3a0930784f80c43"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day20.py",
+      "destination": "python/2019/days/day20.py",
+      "sha256": "4dfeab3a2b31645deea14c8d9779f2865302159323390619bdd1515c4f91b5f1",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "c580c55e00ed4892aa809d25334a56e6bcb7ee7f"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day21.py",
+      "destination": "python/2019/days/day21.py",
+      "sha256": "5fe6926d2d6960972be80be1df1b2899369dceb0f67877651430ae1847838f0f",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "bddd09b7c590aff36584bf8023d057dd683360fc"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day22.py",
+      "destination": "python/2019/days/day22.py",
+      "sha256": "f671e63429462909eeca09bb169a68efd40a14e626b4ea1a5ba847f5bc2db17a",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "7994ccaa72bd4fec1fd175bca7f1ba94dee497d9"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day23.py",
+      "destination": "python/2019/days/day23.py",
+      "sha256": "3f13ee641739dcc80548ed661ab57680ce59f0bd514590a1f9297adfbd20e4e1",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "07626fe398b25d8108db8ca88baf20008d9353e0"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day24.py",
+      "destination": "python/2019/days/day24.py",
+      "sha256": "0d853d560a54af302314f25aacf412aa394da6dee8e8645f207516891e26dc2c",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "29063d441a16ca13dba324cf63e122788bfec98e"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/day25.py",
+      "destination": "python/2019/days/day25.py",
+      "sha256": "7b8c75e57023334d3c7058e96a05e9663e5afcf31c88ef90f4a17dd96ee90f6e",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "271ca521c1c40a29c73321b057202e307f02f912"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/dayXX.py",
+      "destination": "python/2019/days/dayXX.py",
+      "sha256": "ecaaa30a0d5b1550887be5ccb7b201a5b3c663ac38b1b9d4d00ea092d7b4676a",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "b948deef069d879a9e131d7a909a34bdbaf351e8"
+    },
+    {
+      "source": "aoc19py",
+      "original": "days/factory.py",
+      "destination": "python/2019/days/factory.py",
+      "sha256": "01f18302759d0992d2dfc5a8d5d15592b37dabddeacac924f8662c3f2ad606bc",
+      "size": 2084,
+      "git_mode": "100644",
+      "git_blob": "236fd612a26a8db12eb95904bb461144b28bdeb8"
+    },
+    {
+      "source": "aoc19py",
+      "original": "main.py",
+      "destination": "python/2019/main.py",
+      "sha256": "f9c842aa9bff1b66e13a001973fd5e0cf9280b45ba157b51b52d2b0404823e74",
+      "size": 545,
+      "git_mode": "100755",
+      "git_blob": "06baeb22eede070f1cbf50ad4c7d0a5e8c48283a"
+    },
+    {
+      "source": "aoc19py",
+      "original": "requirements.txt",
+      "destination": "python/2019/requirements.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc23py",
+      "original": ".gitignore",
+      "destination": "python/2023/.gitignore",
+      "sha256": "30b06332e6faca1892d2ade1a033e713edb4a36501de2831c2292fe9a91733f2",
+      "size": 4670,
+      "git_mode": "100644",
+      "git_blob": "2f474abd220afd682614f16be7856bfec4c3354b"
+    },
+    {
+      "source": "aoc23py",
+      "original": "LICENSE",
+      "destination": "python/2023/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357,
+      "git_mode": "100644",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "source": "aoc23py",
+      "original": "README.md",
+      "destination": "python/2023/README.md",
+      "sha256": "2b9f9ba03a7f453f730ce5a85552d0f4bb1bd09b86f17560affc85859b548a21",
+      "size": 9,
+      "git_mode": "100644",
+      "git_blob": "0ff4a772ab864fad5a1451ce070222cd6205d748"
+    },
+    {
+      "source": "aoc23py",
+      "original": "__init__.py",
+      "destination": "python/2023/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day01",
+      "destination": "python/2023/data/day01",
+      "sha256": "6c3ebafb0d429107a50159ccf5f74a1e8c9e75ee1581d7cede971dfa66e52daf",
+      "size": 21809,
+      "git_mode": "100644",
+      "git_blob": "07f31a491fa2735dfc20e2b3851edf468cfa4941"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day01a",
+      "destination": "python/2023/data/day01a",
+      "sha256": "40c673f9fd26d29e4e524140cb8984db439140c36b556d9907173b006f7ef6a2",
+      "size": 41,
+      "git_mode": "100644",
+      "git_blob": "7bbc69a64cd549d1326c083c011fece98a24af50"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day01b",
+      "destination": "python/2023/data/day01b",
+      "sha256": "d309c6f758846a1ae16ac8bda45189f5c42518f46c1c4e8638ba2cc84b1603c7",
+      "size": 93,
+      "git_mode": "100644",
+      "git_blob": "41aa89cf93069ed86678594554ae323cd7a5a92a"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day02",
+      "destination": "python/2023/data/day02",
+      "sha256": "c5e1bac47c48f18ea4b6d44b27fc7e9a191a49f6cc18d3d545b3ed75f20cf189",
+      "size": 10541,
+      "git_mode": "100644",
+      "git_blob": "5f5943c2e518a3cccb12514c87af202eefb759b1"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day02a",
+      "destination": "python/2023/data/day02a",
+      "sha256": "5ebeed0dd541874766889dffa3aafb8d2ab2a2f51a886ca69bc3f5df97e2c9a9",
+      "size": 320,
+      "git_mode": "100644",
+      "git_blob": "1cd7d3319fcdcb73311d80ce1bf26275b5159d55"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day03",
+      "destination": "python/2023/data/day03",
+      "sha256": "23e19ab4ef292e38e7afb62254924b2dc18e1bf10d2d632b1efc451ba3f83853",
+      "size": 19739,
+      "git_mode": "100644",
+      "git_blob": "b8b3866bace6e1b03114e490f50f6d2eb83958fd"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day03a",
+      "destination": "python/2023/data/day03a",
+      "sha256": "d94d07a807a3e316ba7b091c892b2fecdd0787feaedad79b3e955778bc2b1498",
+      "size": 109,
+      "git_mode": "100644",
+      "git_blob": "624ea4f22ff79a65dca91e59b2eedf99080c7a14"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day04",
+      "destination": "python/2023/data/day04",
+      "sha256": "db47732aed720541b770a987d71ead282534571bc1a04aa41d661b98e6f8e1e6",
+      "size": 24686,
+      "git_mode": "100644",
+      "git_blob": "fa1617427bc3ce1439f11e64cc7a337fe8c69463"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day04a",
+      "destination": "python/2023/data/day04a",
+      "sha256": "639153ae3564827e72a8b30c81765922db960185e7a69cd54f64f4058c920314",
+      "size": 293,
+      "git_mode": "100644",
+      "git_blob": "71f208a06f54b06db470e22dffaf02b8901eba4a"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day05",
+      "destination": "python/2023/data/day05",
+      "sha256": "b92beea24fbcc4bf9149a0e10b17f7852132350cdba0756f5a8b8f1013c8ec78",
+      "size": 7172,
+      "git_mode": "100644",
+      "git_blob": "d4fe61fc9b21bfe2a54453e776a1a5af05d3f0cc"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day05a",
+      "destination": "python/2023/data/day05a",
+      "sha256": "36dbdece74c8fd0090848d0154f00955308cdb22051f843edaa1b5049a938e23",
+      "size": 339,
+      "git_mode": "100644",
+      "git_blob": "bd902a4b686b91acedf4238764bed6ce05622911"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day06",
+      "destination": "python/2023/data/day06",
+      "sha256": "548d84701d1dea3a290059b9eedad77a3718c6fa799715beb5cc163843bdbf39",
+      "size": 73,
+      "git_mode": "100644",
+      "git_blob": "b2284e49fa038985938b23be5522039be787e09e"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day06a",
+      "destination": "python/2023/data/day06a",
+      "sha256": "74dcd6b1251db86e5e7ea9cad1adc9e040e368d40407ee73496d4ffb8cf93a5a",
+      "size": 43,
+      "git_mode": "100644",
+      "git_blob": "b39f49dac2b326650f1ad821a709cfeb7a4a103a"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day07",
+      "destination": "python/2023/data/day07",
+      "sha256": "735d05319273f5934d5991ed4d9934110fbc8906fc486566d2c0e6db3bdef49a",
+      "size": 9892,
+      "git_mode": "100644",
+      "git_blob": "014611891c4b40213b5c0229fba800bb753f43fe"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day07a",
+      "destination": "python/2023/data/day07a",
+      "sha256": "e457cf6d70e50cdd8e48d6f8c190e020de34700848cd886a21fe4b92b18e7086",
+      "size": 48,
+      "git_mode": "100644",
+      "git_blob": "bf2815e0a2df4594f28f434891d8f750b30c61c6"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day08",
+      "destination": "python/2023/data/day08",
+      "sha256": "900e7979a3f5e75d03dec21c4e39f8b5923c00846ab026a902eb91559b934d88",
+      "size": 12310,
+      "git_mode": "100644",
+      "git_blob": "c7284becd9cf0e4e41f002b0cd4b4316d6b077e0"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day08a",
+      "destination": "python/2023/data/day08a",
+      "sha256": "4e72f58ef0c3b9f7a4b5dbf24f8b4a55a3f0b8944f92161a15b7eeb77dccf958",
+      "size": 55,
+      "git_mode": "100644",
+      "git_blob": "34ffa8a308ac07c08c73d151939d29a723ce4d8d"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day08b",
+      "destination": "python/2023/data/day08b",
+      "sha256": "a61b629b43ef00fdaf4089b7c1240931178da15abd3450d0ce0e50f51d31b389",
+      "size": 139,
+      "git_mode": "100644",
+      "git_blob": "a8e2c9892de16ec81439bdf6e60743b88a6e6ada"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day09",
+      "destination": "python/2023/data/day09",
+      "sha256": "970b7c3d7733a28fdcb4f39bdf844f00dc024af3e9ad4563d59199e4e8f69826",
+      "size": 21366,
+      "git_mode": "100644",
+      "git_blob": "cb311bafef7846e1baf6da045b903d10829e7207"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day09a",
+      "destination": "python/2023/data/day09a",
+      "sha256": "17543fd6716d907f8ada7b623def1112ca97ed97982afeca401153d6d5d57028",
+      "size": 46,
+      "git_mode": "100644",
+      "git_blob": "70c5595c63c49e57e916b02c6c61c1fef981400e"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day10",
+      "destination": "python/2023/data/day10",
+      "sha256": "9309134e2bb1c721cb954e4bdd87582852c7666d76bea0f7e50025fcd77d59ff",
+      "size": 19739,
+      "git_mode": "100644",
+      "git_blob": "81a716e6bc24dd544d65dbae33a650907fe7d0cb"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day10a",
+      "destination": "python/2023/data/day10a",
+      "sha256": "a33040a91368e2e049018fb7ec37554c2172e57270d1376284a0ec7ca4d5b0b8",
+      "size": 29,
+      "git_mode": "100644",
+      "git_blob": "1ddc98049824087d204f90fddeaa75e31353aaf9"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day10b",
+      "destination": "python/2023/data/day10b",
+      "sha256": "d7c565b631d81f8e9a7622857242c147ecb4113ab83f6fa5f76c801ebf898eed",
+      "size": 209,
+      "git_mode": "100644",
+      "git_blob": "fbc0300e7f27850c6c103b2475e2a504d267c6c9"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day11",
+      "destination": "python/2023/data/day11",
+      "sha256": "730e5a4651b5c3a218f790b84fb97db559daeba77f9de58991d0a60c0f0ed79f",
+      "size": 19739,
+      "git_mode": "100644",
+      "git_blob": "2de4cd3cf5cebe79c323056abd25dfe043e68fef"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day11a",
+      "destination": "python/2023/data/day11a",
+      "sha256": "7ca94cd45e22d69dce4406b3dd01f2804c4bb0a9b2e6b96b7a9d2d1942dc9b0c",
+      "size": 109,
+      "git_mode": "100644",
+      "git_blob": "a0bda53e73058f388e61cf56f30cf1fca201ba40"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day12",
+      "destination": "python/2023/data/day12",
+      "sha256": "d0495d7c0196b40412bfdb75259ebeccf3134784a1c370aef14247c9bcf2856d",
+      "size": 22739,
+      "git_mode": "100644",
+      "git_blob": "315af77532f8414ef38506edb16c351e9bd17d9b"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day12a",
+      "destination": "python/2023/data/day12a",
+      "sha256": "6294ff3a46e17d59f56193523769cfda1d46d01e566003763a5a3273a82e3339",
+      "size": 123,
+      "git_mode": "100644",
+      "git_blob": "c5bec3ad0e2bb472c8d5dc49fd7ea289c96e67fd"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day13",
+      "destination": "python/2023/data/day13",
+      "sha256": "f588766eada4315f3ce4ee9ccf08cf83c45652d8f078cdb491dd09306afd0718",
+      "size": 17618,
+      "git_mode": "100644",
+      "git_blob": "32ffbe40d6bac03410692fd6d672f129028f30e3"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day13a",
+      "destination": "python/2023/data/day13a",
+      "sha256": "431b0dbbb05310bf5d095dc9f981dc929f1008092f0aa858a4fc3aa4908299af",
+      "size": 140,
+      "git_mode": "100644",
+      "git_blob": "f226414e6bbd5e6d8a6d40b77712cfffc1c860c2"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day14",
+      "destination": "python/2023/data/day14",
+      "sha256": "7b0f7eca91a34db19de6df64913cfc8c076b182ff812aea5036dc6a6c6cd97dd",
+      "size": 10099,
+      "git_mode": "100644",
+      "git_blob": "c63fb71d04ca1f2bb5b2df164a4a0122051c13f4"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day14a",
+      "destination": "python/2023/data/day14a",
+      "sha256": "5b589c6337afb447b049bc44469b722486ae986026fae16caeff6c3d47e66625",
+      "size": 109,
+      "git_mode": "100644",
+      "git_blob": "b92d1a30e56f1a04dc89f534928e7c564647e04f"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day15",
+      "destination": "python/2023/data/day15",
+      "sha256": "f79c77b619fed9e6e1c8368acd8490233ff0acef31b6bfd939f88684c73cd2c9",
+      "size": 22785,
+      "git_mode": "100644",
+      "git_blob": "3a70f6ed2143c336d69c8ed296cc8612fc3f9f79"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day15a",
+      "destination": "python/2023/data/day15a",
+      "sha256": "28d2b5f6f065c44c346934789f4d092508d33c789051c0617f9f1b26c1991a5d",
+      "size": 52,
+      "git_mode": "100644",
+      "git_blob": "4f58f7403adc411d5cea96662fefc2eb5526177c"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day16",
+      "destination": "python/2023/data/day16",
+      "sha256": "9d4165ebb6cb2593441625e448a949a19c49ee159f3859054065ce51cd3afd8b",
+      "size": 12209,
+      "git_mode": "100644",
+      "git_blob": "44366d141508ab613271f91407193312996095dc"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day16a",
+      "destination": "python/2023/data/day16a",
+      "sha256": "a447af8f149e789b7d5c447c580285d3b03a57f2ced8669b3db465fb13234da9",
+      "size": 109,
+      "git_mode": "100644",
+      "git_blob": "c78b2e7a0faa0c48d1df54af09497f1f50db6871"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day17",
+      "destination": "python/2023/data/day17",
+      "sha256": "21fa6c37ac5fd709147ae8ad68f4e2cadcbfb4183bd14c9abead85ad1a27e614",
+      "size": 20021,
+      "git_mode": "100644",
+      "git_blob": "438da4643a3a83da2c25ebf3a0eaacc227830908"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day17a",
+      "destination": "python/2023/data/day17a",
+      "sha256": "32621e5038b36cbb829716fe2dbe327fb5687c0fb355f8861ac4005c6897b4e0",
+      "size": 181,
+      "git_mode": "100644",
+      "git_blob": "3c85086967a98a8ff385af68c914790440d2c9ef"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day18",
+      "destination": "python/2023/data/day18",
+      "sha256": "81445a96bdd20b22716eff5f4ea4d439ee61cd89c3d0ec43205a9a6aa02d660d",
+      "size": 9694,
+      "git_mode": "100644",
+      "git_blob": "9aa1857d90914c0760ffc8347da436bf8f8bbd72"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day18a",
+      "destination": "python/2023/data/day18a",
+      "sha256": "b3d5e77b195194d7630e6075d76f468153447b0caa7f97e33d5af3fb4066e64b",
+      "size": 195,
+      "git_mode": "100644",
+      "git_blob": "0ad754bc5636d051e914b5667d991d5f05beee72"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day19",
+      "destination": "python/2023/data/day19",
+      "sha256": "071009e3e94d24b80dcdd02cf281dfb6e816b23224bdbdd6ac722df478e08a5a",
+      "size": 19451,
+      "git_mode": "100644",
+      "git_blob": "44d93e5d53ef97c638c4d8bbf2d2fe6ba662e0c3"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day19a",
+      "destination": "python/2023/data/day19a",
+      "sha256": "67480c8667bca20a7a571a1a318003c0865b3c178eef575d2e46ffb3db39fe06",
+      "size": 353,
+      "git_mode": "100644",
+      "git_blob": "a08746e54581f924e6f400d5c64f79ce3ba3244f"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day20",
+      "destination": "python/2023/data/day20",
+      "sha256": "2b6c096d16b5b5c23464d1123405372b6fd15a1395c9d06e7b391346d4fc3ab3",
+      "size": 791,
+      "git_mode": "100644",
+      "git_blob": "d22086baabdbffe03ffe403028cbf2471554ba1c"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day20a",
+      "destination": "python/2023/data/day20a",
+      "sha256": "5c28b169fb3650c60e9b657c89e65c1cbe32be2981fac5a2feb9add5c53871ba",
+      "size": 58,
+      "git_mode": "100644",
+      "git_blob": "9ed10ddda18b9c7620009bf53d5f2882c06821da"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day20b",
+      "destination": "python/2023/data/day20b",
+      "sha256": "19db462a4d6fd137567b233ef8e65909bab2694fbfd3f904074bf7df601f3e95",
+      "size": 66,
+      "git_mode": "100644",
+      "git_blob": "4da4379e6d81c36868b0d1ed44de2fe96cfcc16a"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day21",
+      "destination": "python/2023/data/day21",
+      "sha256": "0d9203eb4e63c89b4099988aa2dc2250d1e169f15bf84c513e7b4e4561841915",
+      "size": 17291,
+      "git_mode": "100644",
+      "git_blob": "2cc4ee86e35d1c3948e120e95b252473c99d8c46"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day21a",
+      "destination": "python/2023/data/day21a",
+      "sha256": "15fae28d6587ff011bd25b28b62b2d8c11a8f9c092a74003a0f5fd503dacec5a",
+      "size": 131,
+      "git_mode": "100644",
+      "git_blob": "c66328c4b97792450a79508af5a35384f10369b1"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day22",
+      "destination": "python/2023/data/day22",
+      "sha256": "73f59a7e07e2f139ed34d7341266015e6f60bc81986c188a84ae8ddcb8b8020b",
+      "size": 18398,
+      "git_mode": "100644",
+      "git_blob": "98cd12d34e24fe3667c0378358e195d16409d412"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day22a",
+      "destination": "python/2023/data/day22a",
+      "sha256": "bfd3e161d634418d1c32f02d07dbb6e74e9c30da410f6605e4049de5d9d24fd5",
+      "size": 83,
+      "git_mode": "100644",
+      "git_blob": "158a4071306eada0f9e4fdcb386f49bc936133be"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day23",
+      "destination": "python/2023/data/day23",
+      "sha256": "dc599ef628e21aefaab2a9d554c1585544b5b191eefe03324b512d250b88d626",
+      "size": 20021,
+      "git_mode": "100644",
+      "git_blob": "341eb5943ab25ed1b468bad11735c02bdd77a7cd"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day23a",
+      "destination": "python/2023/data/day23a",
+      "sha256": "0fed3f2910014e74f28eb7425fafba847d53c1413ca2d8543fd72e4934b32bea",
+      "size": 551,
+      "git_mode": "100644",
+      "git_blob": "65c7c3dab6ce8bf58b1a037d53ba8ee1f0326e38"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day24",
+      "destination": "python/2023/data/day24",
+      "sha256": "cbaa4877d42a441275b92f229fe689f39cf588cbde28905151ef81245db7f0ca",
+      "size": 19662,
+      "git_mode": "100644",
+      "git_blob": "596c74cf8abaf6c49264a33413ab8f1082920417"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day24a",
+      "destination": "python/2023/data/day24a",
+      "sha256": "e4c9ef16c03011db3b410c7e05bb65f7ad71d2dc5f2e4bf784bc763ffcb9610b",
+      "size": 119,
+      "git_mode": "100644",
+      "git_blob": "cbe1492c265834d0cbc3e1850560ec2db991828b"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day25",
+      "destination": "python/2023/data/day25",
+      "sha256": "2322d4491c6a026f99af2a004f584bbd03f2dab08c49c7fae613955921493458",
+      "size": 19572,
+      "git_mode": "100644",
+      "git_blob": "7461e7c5b6adb52474fb0e1555ee1b62baaa0085"
+    },
+    {
+      "source": "aoc23py",
+      "original": "data/day25a",
+      "destination": "python/2023/data/day25a",
+      "sha256": "08ba2259c5a6d6be4a5a982ed1ad824b00cdb32c2c36978107076ec3477ef5ec",
+      "size": 197,
+      "git_mode": "100644",
+      "git_blob": "bbfda0b9b7753b801b5b13b9ec9706301d0e2065"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/__init__.py",
+      "destination": "python/2023/days/__init__.py",
+      "sha256": "fd881383f1d24759b56d92228f334f7d942e424a35a5b4f2a0aaa146f29aace8",
+      "size": 28,
+      "git_mode": "100644",
+      "git_blob": "b189d74756a479e59f9477c51d549575265ef115"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day.py",
+      "destination": "python/2023/days/day.py",
+      "sha256": "d67e6d9fd856cf5d7caa40c7de4a00cf8a2200274489ee3a6d4c7aa37913f9df",
+      "size": 563,
+      "git_mode": "100644",
+      "git_blob": "f8f1294927511f95a2fe1e5a48ef15caeed70097"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day01.py",
+      "destination": "python/2023/days/day01.py",
+      "sha256": "e5579e841ad3e7ad1c7dc0f52eb9b0f5a67f682db9785681ccefc8d8b4d0d639",
+      "size": 1017,
+      "git_mode": "100644",
+      "git_blob": "bbd5ad233d49a22531fecd5790f7fdfac8b6182f"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day02.py",
+      "destination": "python/2023/days/day02.py",
+      "sha256": "bb67c01fe9c59b6b08dc32024e89c6efcae7b1c2b3fc85e5b19315ed3ee465e4",
+      "size": 1546,
+      "git_mode": "100644",
+      "git_blob": "3dab1a094f929889b3e073cd6e626defae1e2bfa"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day03.py",
+      "destination": "python/2023/days/day03.py",
+      "sha256": "0b496aaa22c664e9102b77425397de97cc385c3ea801d20a7f782e663f660a91",
+      "size": 1966,
+      "git_mode": "100644",
+      "git_blob": "a2e4f03e85db61a78d8bf7a7535f22c970fe388a"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day04.py",
+      "destination": "python/2023/days/day04.py",
+      "sha256": "333f19d3688f275999d0162154bd998dd16ffb52e470f765c8877cd5c7978988",
+      "size": 1118,
+      "git_mode": "100644",
+      "git_blob": "c3a2ee87aab6538004a7af6c76b8ed5c52c935f1"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day05.py",
+      "destination": "python/2023/days/day05.py",
+      "sha256": "ce957e6579aabd6d10cd13d3269a27d5d28eca63ab5bbefa73102c8dc0986042",
+      "size": 2726,
+      "git_mode": "100644",
+      "git_blob": "4ec85e97a95a970d232d86d014fa3652883477bd"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day06.py",
+      "destination": "python/2023/days/day06.py",
+      "sha256": "5c4b2c566ae95bad639ce89ad798a01d1d79955ec5f57b72bb1fd0e11d44e5c7",
+      "size": 1350,
+      "git_mode": "100644",
+      "git_blob": "e197b2fba2fbcb3eddae4431dde6ed76b9054e90"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day07.py",
+      "destination": "python/2023/days/day07.py",
+      "sha256": "744b19677f5ed9d1a96c6de24043cf1cda4d27fc88eebb5db794627b62662b51",
+      "size": 2768,
+      "git_mode": "100644",
+      "git_blob": "b9cbe37136d9c5bdfa05f56a3150bd989d5ea42c"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day08.py",
+      "destination": "python/2023/days/day08.py",
+      "sha256": "4b852259f3e5e1c15850fb130b8e961d0e22703df62c37f8c5cd80ce8179f762",
+      "size": 1729,
+      "git_mode": "100644",
+      "git_blob": "f95a6b0d73816982a14ecb82ee0c02b839c9552e"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day09.py",
+      "destination": "python/2023/days/day09.py",
+      "sha256": "d5c0cda2ce542ac3600e97ee090ec44936b05722dc4b1acf8f0630a051e1bce1",
+      "size": 1147,
+      "git_mode": "100644",
+      "git_blob": "2943f0a233b3e3bc09fe65ffc425cb72f7bd3c84"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day10.py",
+      "destination": "python/2023/days/day10.py",
+      "sha256": "ec47ad974686091052854186fe28a5143e05801b2c8c564d9f2a9022d9f18276",
+      "size": 4992,
+      "git_mode": "100644",
+      "git_blob": "edbebce24a062996099dcf7f9ebe5b681516ef39"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day11.py",
+      "destination": "python/2023/days/day11.py",
+      "sha256": "60e9eeb2eded198b4b7746e3061f703669f44fe1846fe6bdc602c1cbfd04546a",
+      "size": 1438,
+      "git_mode": "100644",
+      "git_blob": "4e6155a2e593569b543c03ae2e4ba232142a2ddb"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day12.py",
+      "destination": "python/2023/days/day12.py",
+      "sha256": "8ea06ccfd7776b99d829ba34306a9702d69cc8f8448075f761b1a6cff1b3f35e",
+      "size": 2600,
+      "git_mode": "100644",
+      "git_blob": "a6b146bb7032223a63e39ca2871c81b3f40f7163"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day13.py",
+      "destination": "python/2023/days/day13.py",
+      "sha256": "b5b3c6b5ad3294723bc03d0d2d3d19b6ccbadc1c196637392ab0d06c7b48a9f4",
+      "size": 1975,
+      "git_mode": "100644",
+      "git_blob": "f15ef64b68428d07d001f43dc79c858db3d0914e"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day14.py",
+      "destination": "python/2023/days/day14.py",
+      "sha256": "cf88d77a5050d6764e5291e96ccc4ab3fb0968be37b91d8faa7fe73fc8e74d82",
+      "size": 3980,
+      "git_mode": "100644",
+      "git_blob": "ff0c595fb3c588e13a8068fa37779007279a4a89"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day15.py",
+      "destination": "python/2023/days/day15.py",
+      "sha256": "4e51be41b4f932d836f316acae1c89bad423781c670315bbe7c43230c860a70a",
+      "size": 1534,
+      "git_mode": "100644",
+      "git_blob": "3ae3d5bf016f60fbf129925c77a88b236ddbf144"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day16.py",
+      "destination": "python/2023/days/day16.py",
+      "sha256": "6c5ab763dc6e9d4928d9256061137d6196d7e5b8959a6de93063aeeca91483bd",
+      "size": 4982,
+      "git_mode": "100644",
+      "git_blob": "697f09975e32d7e075636d36e498a087e402fd82"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day17.py",
+      "destination": "python/2023/days/day17.py",
+      "sha256": "cc25c8ffb777098ffc6b177fd059322243a15de9f53b995be8ec95ee7abf6a0a",
+      "size": 4550,
+      "git_mode": "100644",
+      "git_blob": "2c4fdbbea1e8694d89b096918a058d793b61666c"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day18.py",
+      "destination": "python/2023/days/day18.py",
+      "sha256": "4f057007dc5ced913c0c74e2e69370f4c72e9495f18f6843038829efba4c3f44",
+      "size": 3187,
+      "git_mode": "100644",
+      "git_blob": "ff6c2bca6c5a9e9fd3e14a46554fdc86d74bcab1"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day19.py",
+      "destination": "python/2023/days/day19.py",
+      "sha256": "1c41b90797998bd5eeefe859f746bb6f01f7dce9758af87791b64babcacdb40e",
+      "size": 6575,
+      "git_mode": "100644",
+      "git_blob": "3fe421fd7f0bcdcaffebf58dee59d00366447dc7"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day20.py",
+      "destination": "python/2023/days/day20.py",
+      "sha256": "c1155dc6513dd5d660101bb4b62d973de2c16e28dfb137a6079355cb3e04a124",
+      "size": 4647,
+      "git_mode": "100644",
+      "git_blob": "2422935b2db3ee6aaabcd9f3b0b618011917eb92"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day21.py",
+      "destination": "python/2023/days/day21.py",
+      "sha256": "2397699ff9cc8ceaa2fc203096622888eede91371728279d5d215a112832499d",
+      "size": 3275,
+      "git_mode": "100644",
+      "git_blob": "94685d0ec1ede3a8689d0ee2e8d4e6b6f9c0e141"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day22.py",
+      "destination": "python/2023/days/day22.py",
+      "sha256": "2fc114204b353f7ece5da5390118947324426500097d6ef451310d9986912988",
+      "size": 6331,
+      "git_mode": "100644",
+      "git_blob": "41fe1e8a56276e557c6ba7be031fb8e9e5b146ec"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day23.py",
+      "destination": "python/2023/days/day23.py",
+      "sha256": "9bbad47130304e6a3effe1fa852f3efe94c5a89a6b680f582d80138da54beacc",
+      "size": 9790,
+      "git_mode": "100644",
+      "git_blob": "8d7ef5e74f57c4f07d88800467141a885d84ac9f"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day24.py",
+      "destination": "python/2023/days/day24.py",
+      "sha256": "eadabd736271a81141a0b9ace173a12d570640497381384c76034c7b47bc2129",
+      "size": 6738,
+      "git_mode": "100644",
+      "git_blob": "fa712174567151f2cf521c14701c3a8150e93089"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/day25.py",
+      "destination": "python/2023/days/day25.py",
+      "sha256": "3c937d3ca58d953082acff8eff9c9cee47634690adbc662d61a0501f6cdfca76",
+      "size": 2296,
+      "git_mode": "100644",
+      "git_blob": "3d668723950d3a516123bc8e3c8e8541b7e9e1f3"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/dayXX.py",
+      "destination": "python/2023/days/dayXX.py",
+      "sha256": "ecaaa30a0d5b1550887be5ccb7b201a5b3c663ac38b1b9d4d00ea092d7b4676a",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "b948deef069d879a9e131d7a909a34bdbaf351e8"
+    },
+    {
+      "source": "aoc23py",
+      "original": "days/factory.py",
+      "destination": "python/2023/days/factory.py",
+      "sha256": "01f18302759d0992d2dfc5a8d5d15592b37dabddeacac924f8662c3f2ad606bc",
+      "size": 2084,
+      "git_mode": "100644",
+      "git_blob": "236fd612a26a8db12eb95904bb461144b28bdeb8"
+    },
+    {
+      "source": "aoc23py",
+      "original": "main.py",
+      "destination": "python/2023/main.py",
+      "sha256": "35ecef18feb8fb08ef97d4b660f4c13a491dd1f479022ba4c185705c446ad49a",
+      "size": 547,
+      "git_mode": "100755",
+      "git_blob": "bc861b25c13f1253a9fef9edd11cd07586d33d4b"
+    },
+    {
+      "source": "aoc23py",
+      "original": "requirements.txt",
+      "destination": "python/2023/requirements.txt",
+      "sha256": "02cbdd667de6880f0c9a0b286b8629193c409ff3c8765dc96e1ed96f0d66f5ce",
+      "size": 27,
+      "git_mode": "100644",
+      "git_blob": "3b8ca6f76647e615ff2619ac7edde72fac24e536"
+    },
+    {
+      "source": "aoc24py",
+      "original": ".gitignore",
+      "destination": "python/2024/.gitignore",
+      "sha256": "30b06332e6faca1892d2ade1a033e713edb4a36501de2831c2292fe9a91733f2",
+      "size": 4670,
+      "git_mode": "100644",
+      "git_blob": "2f474abd220afd682614f16be7856bfec4c3354b"
+    },
+    {
+      "source": "aoc24py",
+      "original": "LICENSE",
+      "destination": "python/2024/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357,
+      "git_mode": "100644",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "source": "aoc24py",
+      "original": "README.md",
+      "destination": "python/2024/README.md",
+      "sha256": "32a0d7584c9901e577f2834b20291b88f49273ca63e1c4aa3d326dfe9cd19221",
+      "size": 10,
+      "git_mode": "100644",
+      "git_blob": "b6c6911bf4c43c282ac71ef2580b4dd6e0d5ccf8"
+    },
+    {
+      "source": "aoc24py",
+      "original": "__init__.py",
+      "destination": "python/2024/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day01",
+      "destination": "python/2024/data/day01",
+      "sha256": "395684c63aec7e9b05e7a713eaa5fd5645b59b840807b202982ab1b83c1d896e",
+      "size": 13999,
+      "git_mode": "100644",
+      "git_blob": "1d943ca3b8cee7064539038f34a2c312d7151381"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day02",
+      "destination": "python/2024/data/day02",
+      "sha256": "60d99f2882a08cc9cedc7557f1be9968774852792674ada11b4c9e0b0b951a2f",
+      "size": 19341,
+      "git_mode": "100644",
+      "git_blob": "78906fa0ae9e1d44a51010196638dfd7ffc5b808"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day03",
+      "destination": "python/2024/data/day03",
+      "sha256": "4432fed9c1e00aaa4b259b41d66ab2c8c6408f4f7345b4f82d27ca4305d0a3d3",
+      "size": 18921,
+      "git_mode": "100644",
+      "git_blob": "b825d78f87cee23f0fbe6fe272dfb4bdbfdc525c"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day04",
+      "destination": "python/2024/data/day04",
+      "sha256": "9ed2f7b6286731b049f2deb0a5e4e5e4816dc8423ce145daa29cc5f4958d7cf0",
+      "size": 19739,
+      "git_mode": "100644",
+      "git_blob": "1f07fab203155195ab4f2b4753ef9e62dcbd0775"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day05",
+      "destination": "python/2024/data/day05",
+      "sha256": "898f991af970b68c32f95d7283fcf46bcbb5dc254d7ca164993398899f85b01e",
+      "size": 15774,
+      "git_mode": "100644",
+      "git_blob": "0d27859ae7bcd3c4ff0afedae3053bdb91212954"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day06",
+      "destination": "python/2024/data/day06",
+      "sha256": "98716050df519eb2cb6af767bdc86fc4e94ceb835890c15b1d55dc605deaa65f",
+      "size": 17029,
+      "git_mode": "100644",
+      "git_blob": "7af5b620c05577e6940e84d7e9c6b65986986b78"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day07",
+      "destination": "python/2024/data/day07",
+      "sha256": "63d33450695048a9a68699f0cabd6436eabcd42c4179e22b84e31bbc47db2a3f",
+      "size": 25014,
+      "git_mode": "100644",
+      "git_blob": "daffd451250ec9347095613e6f76523a026d9e95"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day08",
+      "destination": "python/2024/data/day08",
+      "sha256": "962117e2da43437758597cfce68a6e517a3900554a80d8dd41f81102c99049a1",
+      "size": 2549,
+      "git_mode": "100644",
+      "git_blob": "51da6f725d88646fae4d91053ac288b5034c0461"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day09",
+      "destination": "python/2024/data/day09",
+      "sha256": "c02c9ff4c1358880539dcd2c13330e555607c6a85a2f437a9aede2936f7159f6",
+      "size": 19999,
+      "git_mode": "100644",
+      "git_blob": "37c10c995c07ffb74453360ea3a4827e11fd71b0"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day09a",
+      "destination": "python/2024/data/day09a",
+      "sha256": "99def3b917fbbd768497c1cfe6d7bf7f0b6b8f2eecaab5d46023daee5415c9be",
+      "size": 20,
+      "git_mode": "100644",
+      "git_blob": "f96c390efb699b3bcab69009ffc499a20e8a4ab4"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day10",
+      "destination": "python/2024/data/day10",
+      "sha256": "742fa3021dff83bc8d24fc97749e4f3be94ee3dcab1c1e548631dc06c6caf55b",
+      "size": 1805,
+      "git_mode": "100644",
+      "git_blob": "1ce833d5c287e0f453e21b909678816ab65b078e"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day11",
+      "destination": "python/2024/data/day11",
+      "sha256": "f7b0b3e806e823b7da8e15ffa0c19a91f1b6d1d11e5df9ac2b88be8e807efc38",
+      "size": 36,
+      "git_mode": "100644",
+      "git_blob": "1b36708ff26d0ed666458dd050585e743c0341de"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day12",
+      "destination": "python/2024/data/day12",
+      "sha256": "87871143f1090dddf65eb4f83d720ce0f91f234b12b12f7959e468448c31e4e5",
+      "size": 19739,
+      "git_mode": "100644",
+      "git_blob": "f3baaa1cb8168c61973c5bd0f50ef7e50112a848"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day13",
+      "destination": "python/2024/data/day13",
+      "sha256": "dcca43815d60837a933fa89a268dec8869cb1aec6f397560eb92a5ea1130468f",
+      "size": 20965,
+      "git_mode": "100644",
+      "git_blob": "ad39ae51536502cda51f2feb886e41ba73bbe637"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day14",
+      "destination": "python/2024/data/day14",
+      "sha256": "a670df8c1f3cb91f529f8ac01286748faf7af9874364225a95d7589291f9ffc3",
+      "size": 8324,
+      "git_mode": "100644",
+      "git_blob": "fdaa96d5206fd95cf0db032a5afd1fb31d2e4600"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day14a",
+      "destination": "python/2024/data/day14a",
+      "sha256": "8c693b1af4097ce8be6bc2735292343e48d1f918d334aee0a930690185343ee0",
+      "size": 160,
+      "git_mode": "100644",
+      "git_blob": "2455da4c700006f34af47cb0e3422a9c34f38a26"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day15",
+      "destination": "python/2024/data/day15",
+      "sha256": "9ddedd3a931b7f01e79afbe797237e29f370e166c266048a61bb66296a749e8c",
+      "size": 22570,
+      "git_mode": "100644",
+      "git_blob": "f1c71782dc90dccb52a65ca497a2c58ed3e2710c"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day15a",
+      "destination": "python/2024/data/day15a",
+      "sha256": "41f1eff8e8610e95a961def381a4b3d81f6b81f5b282c43ed973a2f13a1139dd",
+      "size": 89,
+      "git_mode": "100644",
+      "git_blob": "8163605df9dc0d1f4ab192987bbc58da409d65f5"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day15b",
+      "destination": "python/2024/data/day15b",
+      "sha256": "d3080971b59ada96deb2a996f6634a545a76bdcc219b3613a0a86a5dcbd1d48e",
+      "size": 69,
+      "git_mode": "100644",
+      "git_blob": "6ee6098f2bd819a860cc90b270851313f6e5c933"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day15c",
+      "destination": "python/2024/data/day15c",
+      "sha256": "127a6d93d8ac532fb891d3fbf1fa0fe9fad61627d9d540776a35c79728277e4d",
+      "size": 821,
+      "git_mode": "100644",
+      "git_blob": "84cf1fbf18a2ac85029ca40a9fe1cab2489b5685"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day16",
+      "destination": "python/2024/data/day16",
+      "sha256": "c82e432befff2b9e9b209841737394b1fe60291e5318f27db0f9dca6be823656",
+      "size": 20022,
+      "git_mode": "100644",
+      "git_blob": "a33865a730df9dd2d9e37aaf76ac75787734f676"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day16a",
+      "destination": "python/2024/data/day16a",
+      "sha256": "0f8d4c7e9e9fc8a73ef4a3af316c897a5a7e1e0134ff3a3a3b8bd9e9ec490d66",
+      "size": 240,
+      "git_mode": "100644",
+      "git_blob": "2c21676cb6d75edd1466cf8a51b4ba5c79c163b0"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day16b",
+      "destination": "python/2024/data/day16b",
+      "sha256": "3b0f7e0133a06911d1f0315231201b70a0b0b6ad99eacd22983679c48a5a9da2",
+      "size": 306,
+      "git_mode": "100644",
+      "git_blob": "bc61c57ded3543a45a74c77cc0130d3ffb9e37be"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day17",
+      "destination": "python/2024/data/day17",
+      "sha256": "94623d57e07829afc809f3c13acd8529475c029cb35f286f8a3a0756b4b258c8",
+      "size": 90,
+      "git_mode": "100644",
+      "git_blob": "05366636a8ba147a519ea5f1ec8c7a29d4038cfa"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day17a",
+      "destination": "python/2024/data/day17a",
+      "sha256": "cac770cbba443be1b8f35ba31ff4d27bf323173b91bb36ee59347a1450274392",
+      "size": 66,
+      "git_mode": "100644",
+      "git_blob": "f09839b5bb9745091899893b926edf4913336b20"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day18",
+      "destination": "python/2024/data/day18",
+      "sha256": "3f6f0f31611794212ddad56eab44eac81d3d18b1b02c5f2b84e2f9b15b313dde",
+      "size": 19712,
+      "git_mode": "100644",
+      "git_blob": "981481f729d36f116e9bff0eb43bf9b00e775d5f"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day19",
+      "destination": "python/2024/data/day19",
+      "sha256": "1780f157559ca52cbe963dd2c2bb9775affdb901c13411f86153240e7a5e1262",
+      "size": 23189,
+      "git_mode": "100644",
+      "git_blob": "fdfe5bf8102ab8a02729b6e789e53c7cdf1510cc"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day20",
+      "destination": "python/2024/data/day20",
+      "sha256": "89f5d3a5f3af75b20e391afe580e5ae9809fe1b4e568db904dbc35852ca602ed",
+      "size": 20021,
+      "git_mode": "100644",
+      "git_blob": "da8b8dad38e89d5fc7aaabc7d2da3d46454d8f0e"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day20a",
+      "destination": "python/2024/data/day20a",
+      "sha256": "2dd9adce56fb7ad73251af5bc938347b3f62b13c4be7c2a108881b216542c148",
+      "size": 240,
+      "git_mode": "100644",
+      "git_blob": "c097dae438dd0d9d2c6cba50bc017bed8eef8249"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day21",
+      "destination": "python/2024/data/day21",
+      "sha256": "0d4ae832cc3827f020924fcc2748ea0009e5a0b8a2a46bb191d9be9deb13c7c6",
+      "size": 24,
+      "git_mode": "100644",
+      "git_blob": "77eba70e0315a1e5de40a999c7cbea9ee808d574"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day21a",
+      "destination": "python/2024/data/day21a",
+      "sha256": "37a78c5ae5a47d88b299ab4bfaf49bfb86691a63b70c646de487a03026d409b2",
+      "size": 25,
+      "git_mode": "100644",
+      "git_blob": "4cf0c29b0ab6ec4cd6e7b2bc8ff1d60c1e8ab6f8"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day22",
+      "destination": "python/2024/data/day22",
+      "sha256": "dbb46cee052252504c73fe933a70bfdbdfad162073ff5a9603d930d6f4586cca",
+      "size": 17384,
+      "git_mode": "100644",
+      "git_blob": "3a0d4484c2e12822b9c14b7cef86dfc6b0fbbd38"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day23",
+      "destination": "python/2024/data/day23",
+      "sha256": "19636f16985d3bb151acfa47da9a66ee811333c399df4b384bfdaf51d63858aa",
+      "size": 20279,
+      "git_mode": "100644",
+      "git_blob": "26c4e0ca0d4f9bc29630b4c2c296f410bc01f6b4"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day24",
+      "destination": "python/2024/data/day24",
+      "sha256": "d05edc97501c26145a0b11b7c48d2f3791d311a7504a297a02d14e6ac9c05c4f",
+      "size": 4804,
+      "git_mode": "100644",
+      "git_blob": "902418cc82ee9fd9d9fd1b3433fd617e5e15e4aa"
+    },
+    {
+      "source": "aoc24py",
+      "original": "data/day25",
+      "destination": "python/2024/data/day25",
+      "sha256": "061152b0190152e9b5570f9e38ca6a75261b8cf66a8a475414646b50d00f6955",
+      "size": 21498,
+      "git_mode": "100644",
+      "git_blob": "3bcd3bc22dbf6be554b35983aa8bafc943de559b"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/__init__.py",
+      "destination": "python/2024/days/__init__.py",
+      "sha256": "fd881383f1d24759b56d92228f334f7d942e424a35a5b4f2a0aaa146f29aace8",
+      "size": 28,
+      "git_mode": "100644",
+      "git_blob": "b189d74756a479e59f9477c51d549575265ef115"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day.py",
+      "destination": "python/2024/days/day.py",
+      "sha256": "675f6cb4138715e05816dd187b29ab2125bbb5aea4cd8054a434057bd4986ee2",
+      "size": 571,
+      "git_mode": "100644",
+      "git_blob": "0ab7e8f356905d447e249eda2f81becc96e7e807"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day01.py",
+      "destination": "python/2024/days/day01.py",
+      "sha256": "5bed7cb98a564e4b438188765c26f151044e8d9caad9c318d7151639d1e25910",
+      "size": 727,
+      "git_mode": "100644",
+      "git_blob": "52d6a32d347fcaf6257faa5c31539137376a1700"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day02.py",
+      "destination": "python/2024/days/day02.py",
+      "sha256": "ce2b87eb516d1f6ca729af88754130c34c7cfc195f591db41b66cf66e7d411b8",
+      "size": 946,
+      "git_mode": "100644",
+      "git_blob": "9a78f4c16abd7e0790e2a422340bf645e3779753"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day03.py",
+      "destination": "python/2024/days/day03.py",
+      "sha256": "9f292d51400e75043749c9d2bafda314887fb92f8c72f4199e2efd0d1d45720c",
+      "size": 1173,
+      "git_mode": "100644",
+      "git_blob": "3fb6655625bb5d4f4929e2e7e44edde542bfbcb6"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day04.py",
+      "destination": "python/2024/days/day04.py",
+      "sha256": "ce3e7c6b278e71b8305939fa63732f893323412d35087694f6614fcd3923c007",
+      "size": 1720,
+      "git_mode": "100644",
+      "git_blob": "031d1436e032800efe7aa3e3ec11f0e3d785a940"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day05.py",
+      "destination": "python/2024/days/day05.py",
+      "sha256": "735d3b8e5b68e601a2ea84c67fef2c954d7b7a88cc23025184866ac3fd415d20",
+      "size": 1924,
+      "git_mode": "100644",
+      "git_blob": "637e3bbbbf629b298b0b263822fa028ce3cb50e9"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day06.py",
+      "destination": "python/2024/days/day06.py",
+      "sha256": "3e5aec1de2356cbcbf631288257a0233dc1263725addf0537447c882a640e275",
+      "size": 1960,
+      "git_mode": "100644",
+      "git_blob": "8a1603db02b09eb8e5d70b47ed8bdae3363a63ac"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day07.py",
+      "destination": "python/2024/days/day07.py",
+      "sha256": "36cd425d617744ef40d573bd2f2b13350781d85136157744f0268a143db1a3a5",
+      "size": 1733,
+      "git_mode": "100644",
+      "git_blob": "be82af31e70e2575c33b76ec23bbe8cddf91d86f"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day08.py",
+      "destination": "python/2024/days/day08.py",
+      "sha256": "eef4a4c253b72c8919c08d9fdf8b0b60d5d27cc90956cd10f0fb3913ff4bd76f",
+      "size": 2358,
+      "git_mode": "100644",
+      "git_blob": "18d03087f2fd37502b4145994fa469ba93cb02cc"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day09.py",
+      "destination": "python/2024/days/day09.py",
+      "sha256": "85d076f1e90f8278128888e7f8319a5d3fd5b7a530dcd539db6c35fce9d2c794",
+      "size": 2782,
+      "git_mode": "100644",
+      "git_blob": "0824654dbafab007c98fa201d4d3ced30f3920c6"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day10.py",
+      "destination": "python/2024/days/day10.py",
+      "sha256": "34696479e7111664e72f321d61e0f2ed180dbc8f0a0513edc2e33552b3238e2d",
+      "size": 1908,
+      "git_mode": "100644",
+      "git_blob": "8a1dc9212395d16552c0521094ab86e47a87d034"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day11.py",
+      "destination": "python/2024/days/day11.py",
+      "sha256": "4dd692cda52fcb4ca10dbf30cb5ca25dde23ee19170c7a2279093697685d924a",
+      "size": 1168,
+      "git_mode": "100644",
+      "git_blob": "4dc93f14d9c8c846d2bb71f7882d286c91fad316"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day12.py",
+      "destination": "python/2024/days/day12.py",
+      "sha256": "fc9c79db3f5e1cf77801adeb8bf878081a20137eb2bee299ed1421f094050eb9",
+      "size": 3547,
+      "git_mode": "100644",
+      "git_blob": "af91de36ec2f6bbb59e661a712e8f65ab640e424"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day13.py",
+      "destination": "python/2024/days/day13.py",
+      "sha256": "280071180cd025bd087e9c3f96bc4fff5d62c518e23bc6cd7177d15679fdeafa",
+      "size": 3399,
+      "git_mode": "100644",
+      "git_blob": "81858c630e6f254c2d8e390d31ed0ccb7b528127"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day14.py",
+      "destination": "python/2024/days/day14.py",
+      "sha256": "c181dc60727695f9a7c705dbf89137afc050a1f70c575a8070c28ce0227d42de",
+      "size": 2064,
+      "git_mode": "100644",
+      "git_blob": "d32f51d85f8883983a48fa6bd851a1e7bacbe0af"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day15.py",
+      "destination": "python/2024/days/day15.py",
+      "sha256": "c1b778e6ef5469cba5b3fb23a9ad2ad2b523f541a26e34414f1d129594970aff",
+      "size": 8580,
+      "git_mode": "100644",
+      "git_blob": "ee34b8acc5703e0b11db393f8f1166bf8d32f971"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day16.py",
+      "destination": "python/2024/days/day16.py",
+      "sha256": "3692dd74f5c831d2d5a234a03d32f2605c61b16ad0a85760d54fbc7d38d2f86a",
+      "size": 4810,
+      "git_mode": "100644",
+      "git_blob": "cfe8309e1e177a078adf0910a749a1ea079381b9"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day17.py",
+      "destination": "python/2024/days/day17.py",
+      "sha256": "bb27c6b6431eae1075e56d26c3d613e538ccb7131d1bae855a98395fbdd0fcc0",
+      "size": 3121,
+      "git_mode": "100644",
+      "git_blob": "d0557ba975881a5778cfcd032a52a88b15126144"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day18.py",
+      "destination": "python/2024/days/day18.py",
+      "sha256": "cadf853957a3c4ea12bf0b8146ad36276632d037906387e90cd4ce1af09d7f61",
+      "size": 1492,
+      "git_mode": "100644",
+      "git_blob": "0a9f58a27c29d3e2980b59858a273f154261fb09"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day19.py",
+      "destination": "python/2024/days/day19.py",
+      "sha256": "2b92612924b61e75f4e54be4d3fd07d80a85ccd50eea91690549aab578200ecb",
+      "size": 1007,
+      "git_mode": "100644",
+      "git_blob": "b39b3597d79cdb7886c41dbdc0bbd8bb49cf3d97"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day20.py",
+      "destination": "python/2024/days/day20.py",
+      "sha256": "521b764405f941a1319aab1b0108848061b3b6823734908f468af91e9151f0b8",
+      "size": 3100,
+      "git_mode": "100644",
+      "git_blob": "a503f134b2365ca3440650bf4ad2f75698b47cd5"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day21.py",
+      "destination": "python/2024/days/day21.py",
+      "sha256": "e6cc7628546767dff6d5fcc2865b9dbd3f512fc858878ef1965c73ddd819af58",
+      "size": 4203,
+      "git_mode": "100644",
+      "git_blob": "0de55aaf38cfc3e7cb6fc16871f1a3768c77eff9"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day22.py",
+      "destination": "python/2024/days/day22.py",
+      "sha256": "220a36cb2596410170d98a5a76544b46aeb4569c8fecb790dbaf3afbfcbcbb7f",
+      "size": 1388,
+      "git_mode": "100644",
+      "git_blob": "a90444adf6b9e9923bfc87feec7c37d510dfd5bd"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day23.py",
+      "destination": "python/2024/days/day23.py",
+      "sha256": "a3a56bcee4779d850152c9cb8b39372d5ce27b650fdda7ad236e7c722cb5184e",
+      "size": 2384,
+      "git_mode": "100644",
+      "git_blob": "d2fedc78a0815c2a73ce6a6a3d14f6734acc8ac1"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day24.py",
+      "destination": "python/2024/days/day24.py",
+      "sha256": "d4a8b3156cd6a0bf98ec38ca7d3c1be4eef74b604cbcb2dac4911acfe3d972fa",
+      "size": 6154,
+      "git_mode": "100644",
+      "git_blob": "c1428aaed0fbb0fb35a7402ef106a51f9cb48822"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/day25.py",
+      "destination": "python/2024/days/day25.py",
+      "sha256": "0f8bfa90bd432df3b170301c163666417407c48612101440aed58a7e07dea83f",
+      "size": 1479,
+      "git_mode": "100644",
+      "git_blob": "865bb3c528f6df289adcfce835411471610aeb25"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/dayXX.py",
+      "destination": "python/2024/days/dayXX.py",
+      "sha256": "ecaaa30a0d5b1550887be5ccb7b201a5b3c663ac38b1b9d4d00ea092d7b4676a",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "b948deef069d879a9e131d7a909a34bdbaf351e8"
+    },
+    {
+      "source": "aoc24py",
+      "original": "days/factory.py",
+      "destination": "python/2024/days/factory.py",
+      "sha256": "01f18302759d0992d2dfc5a8d5d15592b37dabddeacac924f8662c3f2ad606bc",
+      "size": 2084,
+      "git_mode": "100644",
+      "git_blob": "236fd612a26a8db12eb95904bb461144b28bdeb8"
+    },
+    {
+      "source": "aoc24py",
+      "original": "main.py",
+      "destination": "python/2024/main.py",
+      "sha256": "f9c842aa9bff1b66e13a001973fd5e0cf9280b45ba157b51b52d2b0404823e74",
+      "size": 545,
+      "git_mode": "100755",
+      "git_blob": "06baeb22eede070f1cbf50ad4c7d0a5e8c48283a"
+    },
+    {
+      "source": "aoc24py",
+      "original": "requirements.txt",
+      "destination": "python/2024/requirements.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc25py",
+      "original": ".gitignore",
+      "destination": "python/2025/.gitignore",
+      "sha256": "30b06332e6faca1892d2ade1a033e713edb4a36501de2831c2292fe9a91733f2",
+      "size": 4670,
+      "git_mode": "100644",
+      "git_blob": "2f474abd220afd682614f16be7856bfec4c3354b"
+    },
+    {
+      "source": "aoc25py",
+      "original": "LICENSE",
+      "destination": "python/2025/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357,
+      "git_mode": "100644",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "source": "aoc25py",
+      "original": "README.md",
+      "destination": "python/2025/README.md",
+      "sha256": "32a0d7584c9901e577f2834b20291b88f49273ca63e1c4aa3d326dfe9cd19221",
+      "size": 10,
+      "git_mode": "100644",
+      "git_blob": "b6c6911bf4c43c282ac71ef2580b4dd6e0d5ccf8"
+    },
+    {
+      "source": "aoc25py",
+      "original": "__init__.py",
+      "destination": "python/2025/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "git_mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day01",
+      "destination": "python/2025/data/day01",
+      "sha256": "ccfb8dd928af0d5bc78f79a62528d50f678bbeabeaba07d453939f3bc41338be",
+      "size": 16608,
+      "git_mode": "100644",
+      "git_blob": "b55a1ce7674570ea99cd132d69ee0b60b893168e"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day01a",
+      "destination": "python/2025/data/day01a",
+      "sha256": "0a13f58bb3b2645d81ac469828a2b2fb57feb2d633ff2ff1fcc8f23528c88b56",
+      "size": 38,
+      "git_mode": "100644",
+      "git_blob": "53287c7b25e4636b459eaa50a4e514f7405c07ec"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day02",
+      "destination": "python/2025/data/day02",
+      "sha256": "b6a9cf171a102029a2650b59bf2167f9ca5762aa363740699502522b6c7b2f17",
+      "size": 528,
+      "git_mode": "100644",
+      "git_blob": "4ced0270c3bb555ec3d04b35af6d5216b1e3e882"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day02a",
+      "destination": "python/2025/data/day02a",
+      "sha256": "05e5b6bd2e17b536f1d1b49b9c12d180edfb38395de0895400a9cf8a1474d78c",
+      "size": 162,
+      "git_mode": "100644",
+      "git_blob": "a3f22ef5de6c26c9ee54949f7b4b8e65ffb183b8"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day03",
+      "destination": "python/2025/data/day03",
+      "sha256": "17757f033bbe480119bdddd7c0045c622eba80d54210329efaf60f5935489231",
+      "size": 20200,
+      "git_mode": "100644",
+      "git_blob": "f2d0b09b02851b8f796575ae9b0082a665df6319"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day04",
+      "destination": "python/2025/data/day04",
+      "sha256": "f7526ed70ba5c1031a58e0692858952ddef9e3076a3529cddb9d09b01cb245a1",
+      "size": 19182,
+      "git_mode": "100644",
+      "git_blob": "9351001fe68437fada6f8df7c573b0dae8556134"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day05",
+      "destination": "python/2025/data/day05",
+      "sha256": "db1da3b52a6d15a209014e2be50ea277203c8d6b976f446f5ba90410ec6a2090",
+      "size": 21413,
+      "git_mode": "100644",
+      "git_blob": "dad1a5d06bd29f855579addd044aa9ed22cce62e"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day06",
+      "destination": "python/2025/data/day06",
+      "sha256": "1834c63242fef3f165bfbb5da77b90002d0295cceaa335508c87f9046c2cf49f",
+      "size": 18790,
+      "git_mode": "100644",
+      "git_blob": "20901387b539ef3ff3eebba6033442980e73a6aa"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day07",
+      "destination": "python/2025/data/day07",
+      "sha256": "390a4d6f11cbe5912dd09535183c1532cfc3444c19c184dc6a07688e638f3cae",
+      "size": 20164,
+      "git_mode": "100644",
+      "git_blob": "af0984e5d710232a7975e9a025ae05f2f6502fa6"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day08",
+      "destination": "python/2025/data/day08",
+      "sha256": "5229421cc5f8386cbe95603e0227ed8a06a69123fb73c484ef929db9da4b9e2c",
+      "size": 17668,
+      "git_mode": "100644",
+      "git_blob": "28720c574be853ed1f68c5ef64315e95c75e2161"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day08a",
+      "destination": "python/2025/data/day08a",
+      "sha256": "b1056d654309c7159b622e82c12b50a5824f5eaa0d67ba3332ef0ee88393b249",
+      "size": 230,
+      "git_mode": "100644",
+      "git_blob": "e98a3b63a059f287de46c3bb1d2855c9185b963b"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day09",
+      "destination": "python/2025/data/day09",
+      "sha256": "fd503e5111c8825a979e688a544fe99a023d36883aae264f455b2d128ae7f3f8",
+      "size": 5770,
+      "git_mode": "100644",
+      "git_blob": "79a7937b834942cd0d716f1614d35c6dfcf039b7"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day10",
+      "destination": "python/2025/data/day10",
+      "sha256": "d7b426e2216a6b85dad54c1398af99ff0b152cc7156f1b37b78e2d8624c51a81",
+      "size": 17392,
+      "git_mode": "100644",
+      "git_blob": "e724681c791a44ae0381e30fdd05fdabb9e5680c"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day10a",
+      "destination": "python/2025/data/day10a",
+      "sha256": "048023f369e4ed2300871230f6a5c28753f9eef1a3fdda67cff7c70b79284369",
+      "size": 175,
+      "git_mode": "100644",
+      "git_blob": "dd91d7b31b2315054f83826b48402c449e49e65c"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day11",
+      "destination": "python/2025/data/day11",
+      "sha256": "c536ea231608b3715ccb3b27649dc69567d419e8615836fd975782c69aa141a8",
+      "size": 9855,
+      "git_mode": "100644",
+      "git_blob": "93a80819f9ccf865dd3068f9dc7b5813dc4e0586"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day11a",
+      "destination": "python/2025/data/day11a",
+      "sha256": "296129bc1557c3fe5a432cce06532c99ebfb9893e74c1e507a7d0940c7e6df52",
+      "size": 118,
+      "git_mode": "100644",
+      "git_blob": "01e5b43e0ccc690ab380bc98d597b36149ef370b"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day12",
+      "destination": "python/2025/data/day12",
+      "sha256": "48dc95948ed4b1ab354264cb758d6267e7411ab1c039e209048347a13e770724",
+      "size": 27277,
+      "git_mode": "100644",
+      "git_blob": "ff28da87264e00175e9acee89abf380ae6627f8d"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day13",
+      "destination": "python/2025/data/day13",
+      "sha256": "5a835029e995a5ad0442af9e8c7f5a0ad00d53d2be07e28e4c5c3e5d8719bcdc",
+      "size": 3464,
+      "git_mode": "100644",
+      "git_blob": "06f51d109459b8daf17ca3cc96e16b071f3f7640"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day14",
+      "destination": "python/2025/data/day14",
+      "sha256": "6df82fb2df8f1b7b8c61f5cb97c3537f227b020768f5ba3f3fe55bcea9c43a17",
+      "size": 664,
+      "git_mode": "100644",
+      "git_blob": "e4477a7ac63b32bbac9785451bef33352831e0ba"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day15",
+      "destination": "python/2025/data/day15",
+      "sha256": "e1bd5b9a4238c0821f3ceb088acf36a88b3672c363f723aafd1ca4ed19335b50",
+      "size": 273,
+      "git_mode": "100644",
+      "git_blob": "e6ac335cbd81f27501891110f003b8e0c01db1fd"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day16",
+      "destination": "python/2025/data/day16",
+      "sha256": "cd6180672169abffd3b489e01da05c7f4bf6d0fb31a3f670efcfbfe8b2a30b42",
+      "size": 21627,
+      "git_mode": "100644",
+      "git_blob": "c0fc45dc2668ccffd238522236421bfa64c2b531"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day17",
+      "destination": "python/2025/data/day17",
+      "sha256": "8267ccf5548627fa98138ee63577220e2916de69fa808d1f314e5e86b9c69111",
+      "size": 57,
+      "git_mode": "100644",
+      "git_blob": "e87da5fe74ac13fef9a51783e06fab352c0bf92c"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day18",
+      "destination": "python/2025/data/day18",
+      "sha256": "de6f46467ed2cbc980cfc49ec39aae6de9c75541901479bd949f40ac5b92ef11",
+      "size": 10099,
+      "git_mode": "100644",
+      "git_blob": "6a14c51e898451868543ddd3d6356697a1ec9fd4"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day19",
+      "destination": "python/2025/data/day19",
+      "sha256": "a8ae42fae7e9b133153462e01b10f0d44fcab946a6db32e6c5165d6fdd565a17",
+      "size": 947,
+      "git_mode": "100644",
+      "git_blob": "4bfabdd6c2bdef7381e69a284ae6d51dadb764c0"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day20",
+      "destination": "python/2025/data/day20",
+      "sha256": "3e11d8cfec31e1f9a77a488d75f3452a948983564d5d04a15d7c04aa1d550831",
+      "size": 8,
+      "git_mode": "100644",
+      "git_blob": "8ba64a8d69c4debc9b61348c6a50c1c1bb319df7"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day21",
+      "destination": "python/2025/data/day21",
+      "sha256": "aaaaa07f7d759368ff2148ee5b9214a8391183b2e6b50427788ec5c5588bbf91",
+      "size": 34,
+      "git_mode": "100644",
+      "git_blob": "5ba6f4c2c1b3f0afb15d4e460aaf53ac0a5f22ee"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day22",
+      "destination": "python/2025/data/day22",
+      "sha256": "45ac2ff0c1a665ac503c77769206284fd472264a3c49516859dbb853313e0007",
+      "size": 24,
+      "git_mode": "100644",
+      "git_blob": "cf0eb7c06fd03d992df1f03639154e8811f7ec5d"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day23",
+      "destination": "python/2025/data/day23",
+      "sha256": "780557c20cbab27946114d4cf04359045dd76b6bfdb28b5bde2e1ceb2c520173",
+      "size": 298,
+      "git_mode": "100644",
+      "git_blob": "cc9420768fdec900bde43108c4ef668bcd8a1e28"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day24",
+      "destination": "python/2025/data/day24",
+      "sha256": "58338a3a98ac6923faa1225110f0ccd180513f9959e479711e6abe8fbda3e5b6",
+      "size": 85,
+      "git_mode": "100644",
+      "git_blob": "3a72cd23a11e62611447a2cad053493d7fc78659"
+    },
+    {
+      "source": "aoc25py",
+      "original": "data/day25",
+      "destination": "python/2025/data/day25",
+      "sha256": "908d6e320dd21cf3681bd9caa8c65d9269fe8dd2a4f9b3442db0af7a89b6ef0a",
+      "size": 98,
+      "git_mode": "100644",
+      "git_blob": "b1a1e8a8bca0041c77df37c6899f9d3ce4383d72"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/__init__.py",
+      "destination": "python/2025/days/__init__.py",
+      "sha256": "fd881383f1d24759b56d92228f334f7d942e424a35a5b4f2a0aaa146f29aace8",
+      "size": 28,
+      "git_mode": "100644",
+      "git_blob": "b189d74756a479e59f9477c51d549575265ef115"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day.py",
+      "destination": "python/2025/days/day.py",
+      "sha256": "675f6cb4138715e05816dd187b29ab2125bbb5aea4cd8054a434057bd4986ee2",
+      "size": 571,
+      "git_mode": "100644",
+      "git_blob": "0ab7e8f356905d447e249eda2f81becc96e7e807"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day01.py",
+      "destination": "python/2025/days/day01.py",
+      "sha256": "fb56848a975e07063199d57a849a572da48da40291f8067dee9ce7bffa9aeedc",
+      "size": 1320,
+      "git_mode": "100644",
+      "git_blob": "fb697874825bd0fafc7d1d2bd475074d81a400d7"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day02.py",
+      "destination": "python/2025/days/day02.py",
+      "sha256": "350aec94765f4c6629a494b5ac24b9665dda67f2007cc06f3ccb349c2c2874e6",
+      "size": 1296,
+      "git_mode": "100644",
+      "git_blob": "6453364393afaba34b6c8cbdfe1de5521dd3db83"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day03.py",
+      "destination": "python/2025/days/day03.py",
+      "sha256": "1d1e7d61a4b95be3e409bbd90510d59b519f8de78a1c41d736024ed6c03e9863",
+      "size": 753,
+      "git_mode": "100644",
+      "git_blob": "1ab88ba866d6bdacd47b1d6c94665960cbed0b81"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day04.py",
+      "destination": "python/2025/days/day04.py",
+      "sha256": "f57027c08210e4e237d45c4e8fff064e2877d25fa60cc29ce5691493f8045e64",
+      "size": 1459,
+      "git_mode": "100644",
+      "git_blob": "561bea1a127e839f1ce54ae95a94787f8cec3e15"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day05.py",
+      "destination": "python/2025/days/day05.py",
+      "sha256": "519d42a247f776e8c353d6da539b0b022a800305264c0bd7c515d27e73edf210",
+      "size": 1563,
+      "git_mode": "100644",
+      "git_blob": "6a48b2ef472b5edb134be4917d2746b14c12347f"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day06.py",
+      "destination": "python/2025/days/day06.py",
+      "sha256": "c7a8b5c73dbf0e5a57d1254d296f37ffc77aa11a18715c7848bd00d06c64c850",
+      "size": 1784,
+      "git_mode": "100644",
+      "git_blob": "8e86fe7f5bdc53501b5cbccc5f49330632feed0e"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day07.py",
+      "destination": "python/2025/days/day07.py",
+      "sha256": "f51c0ddb4a4e648032dd335167b9a20467f2f212774e5f620548fbe0c7e1c035",
+      "size": 1066,
+      "git_mode": "100644",
+      "git_blob": "b81aff4189f1ca0ec059b9ffa9e3dd1125720c5f"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day08.py",
+      "destination": "python/2025/days/day08.py",
+      "sha256": "33e12852672323aa606111a07a6a4e709902aa557fbe5b1f445ce2145f02c403",
+      "size": 2593,
+      "git_mode": "100644",
+      "git_blob": "36ea82db6f9b39a660fc48c4c0a442e311c74b78"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day09.py",
+      "destination": "python/2025/days/day09.py",
+      "sha256": "6ac2146f5762bc0a1ef12c4bba32d8f3133134dbec12c7af98f383f0f27a6ab1",
+      "size": 2127,
+      "git_mode": "100644",
+      "git_blob": "d01a75d0370c90ab2c35f3f6e932e6a2d905dd31"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day10.py",
+      "destination": "python/2025/days/day10.py",
+      "sha256": "6718409a2b1c7b68c29de2248df977fef9694b441afbff59c63dd7552e48bfa6",
+      "size": 4652,
+      "git_mode": "100644",
+      "git_blob": "2d01e3cac979e63b64cfaac7c83465b4682479d2"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day11.py",
+      "destination": "python/2025/days/day11.py",
+      "sha256": "4734f0022df31697ea0cca1efd02e1119057f109a5d4446cac3be89dded67745",
+      "size": 1406,
+      "git_mode": "100644",
+      "git_blob": "778391245d686e383cc23bf5e518982ec1c7c800"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day12.py",
+      "destination": "python/2025/days/day12.py",
+      "sha256": "7b985ff72818fcb5990a37b195518bbd991a548eabb5300b6857b40771405e45",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "86fc401f9282cf9a9df11093fc24a28d8a88ad0f"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day13.py",
+      "destination": "python/2025/days/day13.py",
+      "sha256": "6e40ae059db683a75f3dba9442896ec473790426fce83761f14c5d4f82d009d1",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "25e68c3db7f0ca688cfd1cecf732513d9d8dddaf"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day14.py",
+      "destination": "python/2025/days/day14.py",
+      "sha256": "d0764d576862d5fbcca27d45e8bf58d2ba476b922d92cc9473d439ed32b76fd3",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "ca6303c4b0cf0db5402ab513184c6a5daf26a028"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day15.py",
+      "destination": "python/2025/days/day15.py",
+      "sha256": "ff79ad2b3ea76fa08d26d50f2dc4d08fbfd213b27e3e73f5c127bbcbc9d3da29",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "defe584a6c0b6e54e624e1b28ed6532afff27fc6"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day16.py",
+      "destination": "python/2025/days/day16.py",
+      "sha256": "19682e269cc8947ae5d4b546e9794ef5789b8779c0374b70c0f531b83a037700",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "8e48412425f22dea9f2c949dd61f9e30968cd115"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day17.py",
+      "destination": "python/2025/days/day17.py",
+      "sha256": "96665d333e5446cbf04580481d574bb50139c6b006155cd8c3877b36d49f8bc8",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "d3d94ffbe63ccfa296cc5eade4f81e6519d44dc6"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day18.py",
+      "destination": "python/2025/days/day18.py",
+      "sha256": "6aaace735576fd17300115805dcff9d7a63ab025ca81cd7212897a1da7bd69e3",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "6525c1bc15c13e953ff2f6aa12a4230c283c8a28"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day19.py",
+      "destination": "python/2025/days/day19.py",
+      "sha256": "0e193303c93573bca4f75a7d61cbc628687332a7161cb6e18f6ef036fa6aa307",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "b1520d914012753c24a53353d3a0930784f80c43"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day20.py",
+      "destination": "python/2025/days/day20.py",
+      "sha256": "4dfeab3a2b31645deea14c8d9779f2865302159323390619bdd1515c4f91b5f1",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "c580c55e00ed4892aa809d25334a56e6bcb7ee7f"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day21.py",
+      "destination": "python/2025/days/day21.py",
+      "sha256": "5fe6926d2d6960972be80be1df1b2899369dceb0f67877651430ae1847838f0f",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "bddd09b7c590aff36584bf8023d057dd683360fc"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day22.py",
+      "destination": "python/2025/days/day22.py",
+      "sha256": "f671e63429462909eeca09bb169a68efd40a14e626b4ea1a5ba847f5bc2db17a",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "7994ccaa72bd4fec1fd175bca7f1ba94dee497d9"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day23.py",
+      "destination": "python/2025/days/day23.py",
+      "sha256": "3f13ee641739dcc80548ed661ab57680ce59f0bd514590a1f9297adfbd20e4e1",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "07626fe398b25d8108db8ca88baf20008d9353e0"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day24.py",
+      "destination": "python/2025/days/day24.py",
+      "sha256": "0d853d560a54af302314f25aacf412aa394da6dee8e8645f207516891e26dc2c",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "29063d441a16ca13dba324cf63e122788bfec98e"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/day25.py",
+      "destination": "python/2025/days/day25.py",
+      "sha256": "7b8c75e57023334d3c7058e96a05e9663e5afcf31c88ef90f4a17dd96ee90f6e",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "271ca521c1c40a29c73321b057202e307f02f912"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/dayXX.py",
+      "destination": "python/2025/days/dayXX.py",
+      "sha256": "ecaaa30a0d5b1550887be5ccb7b201a5b3c663ac38b1b9d4d00ea092d7b4676a",
+      "size": 232,
+      "git_mode": "100644",
+      "git_blob": "b948deef069d879a9e131d7a909a34bdbaf351e8"
+    },
+    {
+      "source": "aoc25py",
+      "original": "days/factory.py",
+      "destination": "python/2025/days/factory.py",
+      "sha256": "01f18302759d0992d2dfc5a8d5d15592b37dabddeacac924f8662c3f2ad606bc",
+      "size": 2084,
+      "git_mode": "100644",
+      "git_blob": "236fd612a26a8db12eb95904bb461144b28bdeb8"
+    },
+    {
+      "source": "aoc25py",
+      "original": "main.py",
+      "destination": "python/2025/main.py",
+      "sha256": "f9c842aa9bff1b66e13a001973fd5e0cf9280b45ba157b51b52d2b0404823e74",
+      "size": 545,
+      "git_mode": "100755",
+      "git_blob": "06baeb22eede070f1cbf50ad4c7d0a5e8c48283a"
+    },
+    {
+      "source": "aoc25py",
+      "original": "requirements.txt",
+      "destination": "python/2025/requirements.txt",
+      "sha256": "24c10690e9eb6d27d6f32490f5f2aebe6d757e26bb04db6ce2b764f5afcc05be",
+      "size": 6,
+      "git_mode": "100644",
+      "git_blob": "ded0ee7520294e8b94b4559ac574766f84c31d43"
+    },
+    {
+      "source": "aoc-go",
+      "original": ".gitignore",
+      "destination": "go/2023/.gitignore",
+      "sha256": "678ec17da8e22100cd42bfa175580703d77ddf36e19f4d05bec7f5f5b679f857",
+      "size": 14,
+      "git_mode": "100644",
+      "git_blob": "f7a992323602a614c8416af4954d26dd215194ca"
+    },
+    {
+      "source": "aoc-go",
+      "original": "day23/data.go",
+      "destination": "go/2023/day23/data.go",
+      "sha256": "742cc3a1f004e321d09e0c718bcb7fcf6db7fd3d3afe59b827e821c4fe8b30ac",
+      "size": 21514,
+      "git_mode": "100644",
+      "git_blob": "1e653bdd9795fcbf6fe04462a8d157e08e40ab8f"
+    },
+    {
+      "source": "aoc-go",
+      "original": "day23/day23.go",
+      "destination": "go/2023/day23/day23.go",
+      "sha256": "e8301b94915dc024cceee2f788846c69d30956c267d81198d576269812451d20",
+      "size": 161,
+      "git_mode": "100644",
+      "git_blob": "0f7629105fec634374f57db9dd1290118738a8b6"
+    },
+    {
+      "source": "aoc-go",
+      "original": "day23/maze.go",
+      "destination": "go/2023/day23/maze.go",
+      "sha256": "21e68804aac09b9805907aad2f83845f5673166a7d900a45589de43ea6c55e32",
+      "size": 4667,
+      "git_mode": "100644",
+      "git_blob": "019528c2f6993eea3c3c444de36aec2df6fffdce"
+    },
+    {
+      "source": "aoc-go",
+      "original": "day23/maze_test.go",
+      "destination": "go/2023/day23/maze_test.go",
+      "sha256": "7c1ce7a76fc52f193d03b66962db2b68d9965ea37e895f4f554a6142dd253761",
+      "size": 878,
+      "git_mode": "100644",
+      "git_blob": "909e2497a2f7fd1abf354f4e64142a3a829659d4"
+    },
+    {
+      "source": "aoc-go",
+      "original": "go.mod",
+      "destination": "go/2023/go.mod",
+      "sha256": "a5d0ee818f753eaa5cd1672f302b92af0d81c1b5e41541d4d383b390214c07c6",
+      "size": 247,
+      "git_mode": "100644",
+      "git_blob": "2e2d82e1f1b90aa9c5167927255e8a9cb6fbaf95"
+    },
+    {
+      "source": "aoc-go",
+      "original": "go.sum",
+      "destination": "go/2023/go.sum",
+      "sha256": "f2a12c22942a632b45262ded247eb76d97117b5602c5a2638ffb1e2f69eb13b0",
+      "size": 1034,
+      "git_mode": "100644",
+      "git_blob": "13fc6357df61a0f96b44d1d28349a28f626b1b4c"
+    },
+    {
+      "source": "aoc-go",
+      "original": "main.go",
+      "destination": "go/2023/main.go",
+      "sha256": "bb1495b49bfa72bbfd2aae58d0990a2140255c86d93803dff55e64340130b572",
+      "size": 100,
+      "git_mode": "100644",
+      "git_blob": "a59652209eae0ebbecc3575284bae98af9813fd4"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/davecgh/go-spew/LICENSE",
+      "destination": "go/2023/vendor/github.com/davecgh/go-spew/LICENSE",
+      "sha256": "1b93a317849ee09d3d7e4f1d20c2b78ddb230b4becb12d7c224c927b9d470251",
+      "size": 766,
+      "git_mode": "100644",
+      "git_blob": "bc52e96f2b0ea97cc450e2fefbbb4cc430d1ac5a"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/davecgh/go-spew/spew/bypass.go",
+      "destination": "go/2023/vendor/github.com/davecgh/go-spew/spew/bypass.go",
+      "sha256": "2703ee123fee0581e5d142d4e493cb83869a60bc2faa43502c2b5c448d5906f1",
+      "size": 4715,
+      "git_mode": "100644",
+      "git_blob": "792994785e36ca74c5545a0d93a2cdecda006678"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/davecgh/go-spew/spew/bypasssafe.go",
+      "destination": "go/2023/vendor/github.com/davecgh/go-spew/spew/bypasssafe.go",
+      "sha256": "e031e1d2ecf569146b2e6680247f1214bff6096dd8b74fcaae42267bf43bf377",
+      "size": 1741,
+      "git_mode": "100644",
+      "git_blob": "205c28d68c474e4497e6aa1ce8b9fdeb260f4586"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/davecgh/go-spew/spew/common.go",
+      "destination": "go/2023/vendor/github.com/davecgh/go-spew/spew/common.go",
+      "sha256": "722fed0447e461ce618e13f6f984908dcae8e28558df2b62c7a94ebe58aad950",
+      "size": 10364,
+      "git_mode": "100644",
+      "git_blob": "1be8ce9457612e02a64c01b2321d087ebd6415f2"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/davecgh/go-spew/spew/config.go",
+      "destination": "go/2023/vendor/github.com/davecgh/go-spew/spew/config.go",
+      "sha256": "13338e0275c2acda68b73a755fe09677e9b878d090e01d700b1162e19bb1e66f",
+      "size": 12842,
+      "git_mode": "100644",
+      "git_blob": "2e3d22f312026ff2c863bbffcbc88b7f6fb942f5"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/davecgh/go-spew/spew/doc.go",
+      "destination": "go/2023/vendor/github.com/davecgh/go-spew/spew/doc.go",
+      "sha256": "b28885f61e7032d7996e1d4152a0fd3b508a23d7d14c1428400d7524081854e0",
+      "size": 8527,
+      "git_mode": "100644",
+      "git_blob": "aacaac6f1e1e936ee0022c00e139756c9bdc2b3e"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/davecgh/go-spew/spew/dump.go",
+      "destination": "go/2023/vendor/github.com/davecgh/go-spew/spew/dump.go",
+      "sha256": "6d4be861a2b95e7cf5ee1be0258423e099643ca4702c6887040d696456c72d53",
+      "size": 13794,
+      "git_mode": "100644",
+      "git_blob": "f78d89fc1f6c454df58cd1e346817db6e30c4299"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/davecgh/go-spew/spew/format.go",
+      "destination": "go/2023/vendor/github.com/davecgh/go-spew/spew/format.go",
+      "sha256": "f2bb8777293f2600e1201ce81edc32647d5b33af97592fc01f1125b74f799cbd",
+      "size": 11314,
+      "git_mode": "100644",
+      "git_blob": "b04edb7d7ac278ae0b873a1335f37822a00bfd7c"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/davecgh/go-spew/spew/spew.go",
+      "destination": "go/2023/vendor/github.com/davecgh/go-spew/spew/spew.go",
+      "sha256": "abb3ec05a83d6a4a9e82e57b860af6a0014eb89bc40f9d234b83cbf69cb132dc",
+      "size": 5969,
+      "git_mode": "100644",
+      "git_blob": "32c0e338825308f6b9b4d0407aa5682a23e2dc9c"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/pmezard/go-difflib/LICENSE",
+      "destination": "go/2023/vendor/github.com/pmezard/go-difflib/LICENSE",
+      "sha256": "2eb550be6801c1ea434feba53bf6d12e7c71c90253e0a9de4a4f46cf88b56477",
+      "size": 1445,
+      "git_mode": "100644",
+      "git_blob": "c67dad612a3dfca2b84599c640798d7be7d46728"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/pmezard/go-difflib/difflib/difflib.go",
+      "destination": "go/2023/vendor/github.com/pmezard/go-difflib/difflib/difflib.go",
+      "sha256": "8a3e1b4596a360a9b6e34c1152b56a8a8887f7ab666479f6556980e43147718b",
+      "size": 22879,
+      "git_mode": "100644",
+      "git_blob": "003e99fadb4f189565b409b9509ecf30b752d25a"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/stretchr/testify/LICENSE",
+      "destination": "go/2023/vendor/github.com/stretchr/testify/LICENSE",
+      "sha256": "f8e536c1c7b695810427095dc85f5f80d44ff7c10535e8a9486cf393e2599189",
+      "size": 1103,
+      "git_mode": "100644",
+      "git_blob": "4b0421cf9ee47908beae4b4648babb75b09ee028"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/stretchr/testify/assert/assertion_compare.go",
+      "destination": "go/2023/vendor/github.com/stretchr/testify/assert/assertion_compare.go",
+      "sha256": "62c76bc4c712288c5b4795043a4647b4d2272a9e35a459f1f6b4af5de486cb21",
+      "size": 12166,
+      "git_mode": "100644",
+      "git_blob": "4d4b4aad6fe88e01587e8f749727f648936d90ee"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/stretchr/testify/assert/assertion_format.go",
+      "destination": "go/2023/vendor/github.com/stretchr/testify/assert/assertion_format.go",
+      "sha256": "38012d9133adbc1252a684b4e376e14d51dd29aa7d087eb48054909251745a02",
+      "size": 33221,
+      "git_mode": "100644",
+      "git_blob": "3ddab109ad9ec6061eca508f8749996e5e5534a4"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/stretchr/testify/assert/assertion_format.go.tmpl",
+      "destination": "go/2023/vendor/github.com/stretchr/testify/assert/assertion_format.go.tmpl",
+      "sha256": "80fce224d7df2f3caa52626ceccf79bd45d1f0eb34f94a48d070d0807ded192e",
+      "size": 184,
+      "git_mode": "100644",
+      "git_blob": "d2bb0b81778858c364f4b3694c00cdd4c72b1c5b"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/stretchr/testify/assert/assertion_forward.go",
+      "destination": "go/2023/vendor/github.com/stretchr/testify/assert/assertion_forward.go",
+      "sha256": "76c26924091ef7c28bef65b68bd0dac6a6024a033c856f07267f408e58672d86",
+      "size": 59093,
+      "git_mode": "100644",
+      "git_blob": "a84e09bd40908cb712e81647835bca97e782a286"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/stretchr/testify/assert/assertion_forward.go.tmpl",
+      "destination": "go/2023/vendor/github.com/stretchr/testify/assert/assertion_forward.go.tmpl",
+      "sha256": "2654f4ce9a794c6766f939a5b0084856d18b91e6af9f7a8c19e8c6bd7d37422a",
+      "size": 185,
+      "git_mode": "100644",
+      "git_blob": "188bb9e174397295062da708cc9f5207e2331768"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/stretchr/testify/assert/assertion_order.go",
+      "destination": "go/2023/vendor/github.com/stretchr/testify/assert/assertion_order.go",
+      "sha256": "3df69e1ebe22e8fefb4131d65b72638206f3332be3f5832c2440a14a926ae6f2",
+      "size": 2779,
+      "git_mode": "100644",
+      "git_blob": "00df62a05992d6575377caea6ee99fc15c836bcb"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/stretchr/testify/assert/assertions.go",
+      "destination": "go/2023/vendor/github.com/stretchr/testify/assert/assertions.go",
+      "sha256": "30b0c19f5b6c0ab4c5683281d3fb7f5601948078a85338e7fcf5948aaa1b1633",
+      "size": 60730,
+      "git_mode": "100644",
+      "git_blob": "0b7570f21c631b5594aa5420c090c8c88c1a879d"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/stretchr/testify/assert/doc.go",
+      "destination": "go/2023/vendor/github.com/stretchr/testify/assert/doc.go",
+      "sha256": "d557ba80910085f92489c48aafebcef62ec361a80dd95fad1cf2d9de4978231b",
+      "size": 1329,
+      "git_mode": "100644",
+      "git_blob": "4953981d38780794a415aeaf9091e1174634326e"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/stretchr/testify/assert/errors.go",
+      "destination": "go/2023/vendor/github.com/stretchr/testify/assert/errors.go",
+      "sha256": "c64312fb0f855b8ea991766bbbe6ad62464c9cf763fefda8a28f2b17db967436",
+      "size": 326,
+      "git_mode": "100644",
+      "git_blob": "ac9dc9d1d6156b64c31ac0b130e7a2b1ca86f06d"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/stretchr/testify/assert/forward_assertions.go",
+      "destination": "go/2023/vendor/github.com/stretchr/testify/assert/forward_assertions.go",
+      "sha256": "f171cf6c9c97917b0b2ae267395a6e8150fc05e1d4d201e1435c6344eaf52976",
+      "size": 428,
+      "git_mode": "100644",
+      "git_blob": "df189d2348f17a3d16888e2581d2a3b7a9d47e93"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/github.com/stretchr/testify/assert/http_assertions.go",
+      "destination": "go/2023/vendor/github.com/stretchr/testify/assert/http_assertions.go",
+      "sha256": "ec10e32a6ad5745373a2edfbf172fe9674ada1d41402bac559094e9d3e2e37a9",
+      "size": 5748,
+      "git_mode": "100644",
+      "git_blob": "861ed4b7ced0beb48e459a0cdcb960868ffc9fa2"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/golang.org/x/sync/LICENSE",
+      "destination": "go/2023/vendor/golang.org/x/sync/LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad",
+      "size": 1453,
+      "git_mode": "100644",
+      "git_blob": "2a7cf70da6e498df9c11ab6a5eaa2ddd7af34da4"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/golang.org/x/sync/PATENTS",
+      "destination": "go/2023/vendor/golang.org/x/sync/PATENTS",
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc",
+      "size": 1303,
+      "git_mode": "100644",
+      "git_blob": "733099041f84fa1e58611ab2e11af51c1f26d1d2"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/golang.org/x/sync/semaphore/semaphore.go",
+      "destination": "go/2023/vendor/golang.org/x/sync/semaphore/semaphore.go",
+      "sha256": "c36737088c3a0f8404a813ebd113b472ac819090b241d57f121fe9b40ec2e2af",
+      "size": 4358,
+      "git_mode": "100644",
+      "git_blob": "b618162aab648f61fedf72757e0e46cca3af2c9a"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/LICENSE",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/LICENSE",
+      "sha256": "d18f6323b71b0b768bb5e9616e36da390fbd39369a81807cca352de4e4e6aa0b",
+      "size": 2151,
+      "git_mode": "100644",
+      "git_blob": "2683e4bb1f24c14aa2791e6d48ce0ecf3d8ab756"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/NOTICE",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/NOTICE",
+      "sha256": "f6c2dd3a67b576eafb89b80200b8b1627230bf3821a0c14cb99a22ac19107d00",
+      "size": 560,
+      "git_mode": "100644",
+      "git_blob": "866d74a7ad79165312a2ce3904b4bdb53e6aedf7"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/README.md",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/README.md",
+      "sha256": "f9e5f315e32751d29512482b3ba6417b5a0b3808e9ace434286096072b428fab",
+      "size": 3453,
+      "git_mode": "100644",
+      "git_blob": "08eb1babddfac3d8f4e006448496d0e0d1f8d720"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/apic.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/apic.go",
+      "sha256": "53051cabd9cd9e98d49dea201a11475a11e6cc436b32a54e7d46bebdce88cdc3",
+      "size": 21999,
+      "git_mode": "100644",
+      "git_blob": "ae7d049f182ae2419ded608e4c763487c99dff52"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/decode.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/decode.go",
+      "sha256": "a66a783addb0f9cdb45f9e87deb0e51c2aca6bf81e46d4e822136993ba81505d",
+      "size": 24953,
+      "git_mode": "100644",
+      "git_blob": "0173b6982e8437ee6b74c2708fc6c2f082ae650e"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/emitterc.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/emitterc.go",
+      "sha256": "5ce8fbd8a664831adb58c1c82280fd3568d14fab38868142a765d1eb1e05d3a3",
+      "size": 55187,
+      "git_mode": "100644",
+      "git_blob": "0f47c9ca8addf8e9d2e454e02842927ae825d0e9"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/encode.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/encode.go",
+      "sha256": "be13ba7293fb7a39157b58e304de89d81c46c0332b97bbc4152273515b61ee86",
+      "size": 14789,
+      "git_mode": "100644",
+      "git_blob": "de9e72a3e638d166e96ceab3d77ce59afe6e6f8a"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/parserc.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/parserc.go",
+      "sha256": "4ca0ff93c79c32592106e3c44a7a6dedd41f6d55d88809aaa3b28fd675b0aa82",
+      "size": 40822,
+      "git_mode": "100644",
+      "git_blob": "268558a0d6328a00db835512ca6d72369e2051d0"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/readerc.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/readerc.go",
+      "sha256": "7693311b8e90eebf81d8468cb5a312725491002c5c6061c49a5488435069c7a3",
+      "size": 14089,
+      "git_mode": "100644",
+      "git_blob": "b7de0a89c462af605f889bc46ce165e5d4238add"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/resolve.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/resolve.go",
+      "sha256": "69b6069012fef0a518e379222007f6ea7622cb1c235a35b1355bb5641ab16d26",
+      "size": 8514,
+      "git_mode": "100644",
+      "git_blob": "64ae888057a5aa24c5a3a6ca0fcb08a06269e3ad"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/scannerc.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/scannerc.go",
+      "sha256": "730400aff4d8033ea29e472fe29f63aa9d78068dc3a2f719385dc2a612ccf884",
+      "size": 87960,
+      "git_mode": "100644",
+      "git_blob": "ca0070108f4ebe6a09a222075267e0ffca996e72"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/sorter.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/sorter.go",
+      "sha256": "111f911a8095798fda2a7c708e20a931d2c228e637ff82de3ff44794d2d0ae92",
+      "size": 3345,
+      "git_mode": "100644",
+      "git_blob": "9210ece7e97232891625ed08c549b92c0e9bb169"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/writerc.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/writerc.go",
+      "sha256": "ebf6b56361527f081803c4067263ea97f44637ce2cc329168fb17e4e193fc40d",
+      "size": 1834,
+      "git_mode": "100644",
+      "git_blob": "b8a116bf9a22b9911958f44904289a8c6b482bd2"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/yaml.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/yaml.go",
+      "sha256": "447f1c34c1851298028e561e8aaefde8c9c3ebcc2f965ff81f9a603f2d9e4fc5",
+      "size": 20084,
+      "git_mode": "100644",
+      "git_blob": "8cec6da48d3ec4d8858ca622383c75e359faee1f"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/yamlh.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/yamlh.go",
+      "sha256": "013b8e96cde431fcacb828c6ea5de97d02f659ac02f42bb2310b7ad173897ff5",
+      "size": 29046,
+      "git_mode": "100644",
+      "git_blob": "7c6d0077061933c97979f6c84cb659b17391e1a3"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/gopkg.in/yaml.v3/yamlprivateh.go",
+      "destination": "go/2023/vendor/gopkg.in/yaml.v3/yamlprivateh.go",
+      "sha256": "5e29848cb6ddbfe90bea82fd2c26e507de666833a1ff45dfd545a4bf5bb6254d",
+      "size": 6129,
+      "git_mode": "100644",
+      "git_blob": "e88f9c54aecb54ed42665b2a08b66a4f03d999bc"
+    },
+    {
+      "source": "aoc-go",
+      "original": "vendor/modules.txt",
+      "destination": "go/2023/vendor/modules.txt",
+      "sha256": "668483cbdb81b51a6f1de0d83cab6e45806a7ce480f64f2da00a9c430090bd64",
+      "size": 393,
+      "git_mode": "100644",
+      "git_blob": "6fb34048b58fa22105bb953415d2d8327426954a"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "aoc15py",
+      "path": ".idea/.gitignore",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc15py",
+      "path": ".idea/aoc15py.iml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc15py",
+      "path": ".idea/misc.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc15py",
+      "path": ".idea/modules.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc15py",
+      "path": ".idea/vcs.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc15py",
+      "path": "aoc23py.iml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc16py",
+      "path": ".idea/.gitignore",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc16py",
+      "path": ".idea/aoc16py.iml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc16py",
+      "path": ".idea/misc.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc16py",
+      "path": ".idea/modules.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc16py",
+      "path": ".idea/vcs.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc16py",
+      "path": "aoc23py.iml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc17py",
+      "path": ".idea/.gitignore",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc17py",
+      "path": ".idea/aoc16py.iml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc17py",
+      "path": ".idea/misc.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc17py",
+      "path": ".idea/modules.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc17py",
+      "path": ".idea/vcs.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc18py",
+      "path": ".idea/.gitignore",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc18py",
+      "path": ".idea/aoc18py.iml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc18py",
+      "path": ".idea/misc.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc18py",
+      "path": ".idea/modules.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc18py",
+      "path": ".idea/vcs.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc23py",
+      "path": ".idea/.gitignore",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc23py",
+      "path": ".idea/codeStyles/Project.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc23py",
+      "path": ".idea/codeStyles/codeStyleConfig.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc23py",
+      "path": ".idea/google-java-format.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc23py",
+      "path": ".idea/misc.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc23py",
+      "path": ".idea/modules.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc23py",
+      "path": ".idea/vcs.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc23py",
+      "path": "aoc23py.iml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc24py",
+      "path": ".idea/.gitignore",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc24py",
+      "path": ".idea/aoc16py.iml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc24py",
+      "path": ".idea/misc.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc24py",
+      "path": ".idea/modules.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    },
+    {
+      "source": "aoc24py",
+      "path": ".idea/vcs.xml",
+      "reason": "Machine-specific JetBrains metadata"
+    }
+  ]
+}

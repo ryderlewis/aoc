@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+"""Repository-local entry point; solution modules are never imported here."""
+from tools.aoc import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())

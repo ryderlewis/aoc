@@ -1,0 +1,14 @@
+{
+  "commits_verified": 215,
+  "preserved_fields": [
+    "author name",
+    "author email",
+    "author date",
+    "committer name",
+    "committer email",
+    "committer date",
+    "commit message"
+  ],
+  "all_import_tips_are_ancestors_of_main": true,
+  "file_modes_and_git_blobs_verified": 587
+}

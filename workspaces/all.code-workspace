@@ -1,0 +1,51 @@
+{
+  "folders": [
+    {
+      "name": "c/2017",
+      "path": "../c/2017"
+    },
+    {
+      "name": "go/2017",
+      "path": "../go/2017"
+    },
+    {
+      "name": "go/2023",
+      "path": "../go/2023"
+    },
+    {
+      "name": "python/2015",
+      "path": "../python/2015"
+    },
+    {
+      "name": "python/2016",
+      "path": "../python/2016"
+    },
+    {
+      "name": "python/2017",
+      "path": "../python/2017"
+    },
+    {
+      "name": "python/2018",
+      "path": "../python/2018"
+    },
+    {
+      "name": "python/2019",
+      "path": "../python/2019"
+    },
+    {
+      "name": "python/2023",
+      "path": "../python/2023"
+    },
+    {
+      "name": "python/2024",
+      "path": "../python/2024"
+    },
+    {
+      "name": "python/2025",
+      "path": "../python/2025"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": false
+  }
+}

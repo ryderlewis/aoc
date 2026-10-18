@@ -1,0 +1,83 @@
+[
+  {
+    "source": "aoc15py",
+    "original_path": "/Users/ryder/Projects/aoc15py",
+    "remote": "git@github.com:ryderlewis/aoc15py.git",
+    "original_head": "cf8b6bda1123c7049582137cbd71bbb964f208b3",
+    "imported_head": "00df4068b577e3c7d7ef2fe73d5788c9f30bd22b",
+    "commits": 34,
+    "backup_bundle": "/Users/ryder/Projects/.aoc-migration/20261018T214226Z/aoc15py.bundle"
+  },
+  {
+    "source": "aoc16py",
+    "original_path": "/Users/ryder/Projects/aoc16py",
+    "remote": "git@github.com:ryderlewis/aoc16py.git",
+    "original_head": "2416eaf37bfee6b44a7a98749ede2e23293c7155",
+    "imported_head": "ed28311e2e10bc9bbcdce564a9e96b0cb78a04d1",
+    "commits": 32,
+    "backup_bundle": "/Users/ryder/Projects/.aoc-migration/20261018T214226Z/aoc16py.bundle"
+  },
+  {
+    "source": "aoc17py",
+    "original_path": "/Users/ryder/Projects/aoc17py",
+    "remote": "git@github.com:ryderlewis/aoc17py.git",
+    "original_head": "03d6e631b6a3f185b55e7084d8aacd67c9ffb4a6",
+    "imported_head": "0e4eb68cbc599489b52ef0ca23934eeae2d337fc",
+    "commits": 30,
+    "backup_bundle": "/Users/ryder/Projects/.aoc-migration/20261018T214226Z/aoc17py.bundle"
+  },
+  {
+    "source": "aoc18py",
+    "original_path": "/Users/ryder/Projects/aoc18py",
+    "remote": "git@github.com:ryderlewis/aoc18py.git",
+    "original_head": "220d43f2ab00c2acf6fcbc2446ff658f80637a73",
+    "imported_head": "ed1b6a7457614282d496bf4ddce66fcf9c11c26c",
+    "commits": 8,
+    "backup_bundle": "/Users/ryder/Projects/.aoc-migration/20261018T214226Z/aoc18py.bundle"
+  },
+  {
+    "source": "aoc19py",
+    "original_path": "/Users/ryder/Projects/aoc19py",
+    "remote": "git@github.com:ryderlewis/aoc19py.git",
+    "original_head": "87669ac1642c6ae5297bcd9964a15d1d001e847e",
+    "imported_head": "0af00fa8a1677eb1637a118e374dcc4b66068f94",
+    "commits": 1,
+    "backup_bundle": "/Users/ryder/Projects/.aoc-migration/20261018T214226Z/aoc19py.bundle"
+  },
+  {
+    "source": "aoc23py",
+    "original_path": "/Users/ryder/Projects/aoc23py",
+    "remote": "git@github.com:ryderlewis/aoc23py.git",
+    "original_head": "99374fd33e27ed96c26c62aa5980b19784d809d2",
+    "imported_head": "bec7ffd0924b91e25b6e1b2a996a0565b6343b65",
+    "commits": 50,
+    "backup_bundle": "/Users/ryder/Projects/.aoc-migration/20261018T214226Z/aoc23py.bundle"
+  },
+  {
+    "source": "aoc24py",
+    "original_path": "/Users/ryder/Projects/aoc24py",
+    "remote": "git@github.com:ryderlewis/aoc24py.git",
+    "original_head": "d92a8968bd078d8be399851c5425fd5013c98650",
+    "imported_head": "cd57714ac8edd4296e7a8678fc2fd3538857b675",
+    "commits": 35,
+    "backup_bundle": "/Users/ryder/Projects/.aoc-migration/20261018T214226Z/aoc24py.bundle"
+  },
+  {
+    "source": "aoc25py",
+    "original_path": "/Users/ryder/Projects/aoc25py",
+    "remote": "git@github.com:ryderlewis/aoc25py.git",
+    "original_head": "8ff7614c2e432ddbcf74cf1f389e5f6f2d3baa38",
+    "imported_head": "547a39d2e671babe4998b6632e35d78b56504f35",
+    "commits": 20,
+    "backup_bundle": "/Users/ryder/Projects/.aoc-migration/20261018T214226Z/aoc25py.bundle"
+  },
+  {
+    "source": "aoc-go",
+    "original_path": "/Users/ryder/Projects/aoc-go",
+    "remote": null,
+    "original_head": "148a957200540a824cd49f857cfa03180e6d09d6",
+    "imported_head": "c81264ce5f0226123e1467c6a16b76d8c0113c99",
+    "commits": 5,
+    "backup_bundle": "/Users/ryder/Projects/.aoc-migration/20261018T214226Z/aoc-go.bundle"
+  }
+]

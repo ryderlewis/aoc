@@ -1,0 +1,1024 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "lang": "c",
+      "year": 2017,
+      "path": "c/2017",
+      "fixed": true,
+      "build": [
+        "cc",
+        "day23/main.c",
+        "-o",
+        "{build}/c/2017/day23"
+      ],
+      "command": [
+        "{build}/c/2017/day23"
+      ],
+      "days": {
+        "23": [
+          "native"
+        ]
+      },
+      "skipped": {},
+      "description": "Original standalone day 23 program with embedded instructions"
+    },
+    {
+      "lang": "go",
+      "year": 2017,
+      "path": "go/2017",
+      "fixed": true,
+      "command": [
+        "go",
+        "run",
+        "./day18"
+      ],
+      "days": {
+        "18": [
+          "native"
+        ]
+      },
+      "skipped": {},
+      "description": "Original standalone day 18 program with embedded instructions"
+    },
+    {
+      "lang": "go",
+      "year": 2023,
+      "path": "go/2023",
+      "fixed": true,
+      "command": [
+        "go",
+        "run",
+        "-mod=vendor",
+        "."
+      ],
+      "days": {
+        "23": [
+          "native"
+        ]
+      },
+      "skipped": {},
+      "description": "Original main invokes day23.Part2 with embedded input"
+    },
+    {
+      "lang": "python",
+      "year": 2015,
+      "path": "python/2015",
+      "python": "3.13",
+      "command": [
+        "{python}",
+        "-u",
+        "-B",
+        "main.py",
+        "{day}",
+        "{part}",
+        "{input}"
+      ],
+      "days": {
+        "01": [
+          1,
+          2
+        ],
+        "02": [
+          1,
+          2
+        ],
+        "03": [
+          1,
+          2
+        ],
+        "04": [
+          1,
+          2
+        ],
+        "05": [
+          1,
+          2
+        ],
+        "06": [
+          1,
+          2
+        ],
+        "07": [
+          1,
+          2
+        ],
+        "08": [
+          1,
+          2
+        ],
+        "09": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "11": [
+          1,
+          2
+        ],
+        "12": [
+          1,
+          2
+        ],
+        "13": [
+          1,
+          2
+        ],
+        "14": [
+          1,
+          2
+        ],
+        "15": [
+          1,
+          2
+        ],
+        "16": [
+          1,
+          2
+        ],
+        "17": [
+          1,
+          2
+        ],
+        "18": [
+          1,
+          2
+        ],
+        "19": [
+          1,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "21": [
+          1,
+          2
+        ],
+        "22": [
+          1,
+          2
+        ],
+        "23": [
+          1,
+          2
+        ],
+        "24": [
+          1,
+          2
+        ],
+        "25": [
+          1
+        ]
+      },
+      "skipped": {
+        "25": {
+          "2": "Original empty part (no runnable implementation)"
+        }
+      }
+    },
+    {
+      "lang": "python",
+      "year": 2016,
+      "path": "python/2016",
+      "python": "3.13",
+      "command": [
+        "{python}",
+        "-u",
+        "-B",
+        "main.py",
+        "{day}",
+        "{part}",
+        "{input}"
+      ],
+      "days": {
+        "01": [
+          1,
+          2
+        ],
+        "02": [
+          1,
+          2
+        ],
+        "03": [
+          1,
+          2
+        ],
+        "04": [
+          1,
+          2
+        ],
+        "05": [
+          1,
+          2
+        ],
+        "06": [
+          1,
+          2
+        ],
+        "07": [
+          1,
+          2
+        ],
+        "08": [
+          1,
+          2
+        ],
+        "09": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "11": [
+          1,
+          2
+        ],
+        "12": [
+          1,
+          2
+        ],
+        "13": [
+          1,
+          2
+        ],
+        "14": [
+          1,
+          2
+        ],
+        "15": [
+          1,
+          2
+        ],
+        "16": [
+          1,
+          2
+        ],
+        "17": [
+          1,
+          2
+        ],
+        "18": [
+          1,
+          2
+        ],
+        "19": [
+          1,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "21": [
+          1,
+          2
+        ],
+        "22": [
+          1,
+          2
+        ],
+        "23": [
+          1,
+          2
+        ],
+        "24": [
+          1,
+          2
+        ],
+        "25": [
+          1
+        ]
+      },
+      "skipped": {
+        "25": {
+          "2": "Original empty part (no runnable implementation)"
+        }
+      }
+    },
+    {
+      "lang": "python",
+      "year": 2017,
+      "path": "python/2017",
+      "python": "3.13",
+      "command": [
+        "{python}",
+        "-u",
+        "-B",
+        "main.py",
+        "{day}",
+        "{part}",
+        "{input}"
+      ],
+      "days": {
+        "01": [
+          1,
+          2
+        ],
+        "02": [
+          1,
+          2
+        ],
+        "03": [
+          1,
+          2
+        ],
+        "04": [
+          1,
+          2
+        ],
+        "05": [
+          1,
+          2
+        ],
+        "06": [
+          1,
+          2
+        ],
+        "07": [
+          1,
+          2
+        ],
+        "08": [
+          1,
+          2
+        ],
+        "09": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "11": [
+          1,
+          2
+        ],
+        "12": [
+          1,
+          2
+        ],
+        "13": [
+          1,
+          2
+        ],
+        "14": [
+          1,
+          2
+        ],
+        "15": [
+          1,
+          2
+        ],
+        "16": [
+          1,
+          2
+        ],
+        "17": [
+          1,
+          2
+        ],
+        "18": [
+          1,
+          2
+        ],
+        "19": [
+          1,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "21": [
+          1,
+          2
+        ],
+        "22": [
+          1,
+          2
+        ],
+        "23": [
+          1,
+          2
+        ],
+        "24": [
+          1,
+          2
+        ],
+        "25": [
+          1
+        ]
+      },
+      "skipped": {
+        "25": {
+          "2": "Original unimplemented placeholder"
+        }
+      }
+    },
+    {
+      "lang": "python",
+      "year": 2018,
+      "path": "python/2018",
+      "python": "3.13",
+      "command": [
+        "{python}",
+        "-u",
+        "-B",
+        "main.py",
+        "{day}",
+        "{part}",
+        "{input}"
+      ],
+      "days": {
+        "01": [
+          1,
+          2
+        ],
+        "02": [
+          1,
+          2
+        ],
+        "03": [
+          1,
+          2
+        ],
+        "04": [
+          1,
+          2
+        ],
+        "05": [
+          1,
+          2
+        ],
+        "06": [
+          1
+        ]
+      },
+      "skipped": {
+        "06": {
+          "2": "Original unimplemented placeholder"
+        },
+        "07": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "08": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "09": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "10": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "11": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "12": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "13": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "14": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "15": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "16": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "17": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "18": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "19": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "20": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "21": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "22": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "23": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "24": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "25": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        }
+      }
+    },
+    {
+      "lang": "python",
+      "year": 2019,
+      "path": "python/2019",
+      "python": "3.13",
+      "command": [
+        "{python}",
+        "-u",
+        "-B",
+        "main.py",
+        "{day}",
+        "{part}",
+        "{input}"
+      ],
+      "days": {},
+      "skipped": {
+        "01": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "02": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "03": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "04": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "05": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "06": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "07": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "08": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "09": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "10": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "11": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "12": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "13": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "14": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "15": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "16": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "17": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "18": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "19": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "20": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "21": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "22": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "23": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "24": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "25": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        }
+      }
+    },
+    {
+      "lang": "python",
+      "year": 2023,
+      "path": "python/2023",
+      "python": "3.13",
+      "command": [
+        "{python}",
+        "-u",
+        "-B",
+        "main.py",
+        "{day}",
+        "{part}",
+        "{input}"
+      ],
+      "days": {
+        "01": [
+          1,
+          2
+        ],
+        "02": [
+          1,
+          2
+        ],
+        "03": [
+          1,
+          2
+        ],
+        "04": [
+          1,
+          2
+        ],
+        "05": [
+          1,
+          2
+        ],
+        "06": [
+          1,
+          2
+        ],
+        "07": [
+          1,
+          2
+        ],
+        "08": [
+          1,
+          2
+        ],
+        "09": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "11": [
+          1,
+          2
+        ],
+        "12": [
+          1,
+          2
+        ],
+        "13": [
+          1,
+          2
+        ],
+        "14": [
+          1,
+          2
+        ],
+        "15": [
+          1,
+          2
+        ],
+        "16": [
+          1,
+          2
+        ],
+        "17": [
+          1,
+          2
+        ],
+        "18": [
+          1,
+          2
+        ],
+        "19": [
+          1,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "21": [
+          1,
+          2
+        ],
+        "22": [
+          1,
+          2
+        ],
+        "23": [
+          1,
+          2
+        ],
+        "24": [
+          1,
+          2
+        ],
+        "25": [
+          1,
+          2
+        ]
+      },
+      "skipped": {}
+    },
+    {
+      "lang": "python",
+      "year": 2024,
+      "path": "python/2024",
+      "python": "3.13",
+      "command": [
+        "{python}",
+        "-u",
+        "-B",
+        "main.py",
+        "{day}",
+        "{part}",
+        "{input}"
+      ],
+      "days": {
+        "01": [
+          1,
+          2
+        ],
+        "02": [
+          1,
+          2
+        ],
+        "03": [
+          1,
+          2
+        ],
+        "04": [
+          1,
+          2
+        ],
+        "05": [
+          1,
+          2
+        ],
+        "06": [
+          1,
+          2
+        ],
+        "07": [
+          1,
+          2
+        ],
+        "08": [
+          1,
+          2
+        ],
+        "09": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "11": [
+          1,
+          2
+        ],
+        "12": [
+          1,
+          2
+        ],
+        "13": [
+          1,
+          2
+        ],
+        "14": [
+          1,
+          2
+        ],
+        "15": [
+          1,
+          2
+        ],
+        "16": [
+          1,
+          2
+        ],
+        "17": [
+          1,
+          2
+        ],
+        "18": [
+          1,
+          2
+        ],
+        "19": [
+          1,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "21": [
+          1,
+          2
+        ],
+        "22": [
+          1,
+          2
+        ],
+        "23": [
+          1,
+          2
+        ],
+        "24": [
+          1,
+          2
+        ],
+        "25": [
+          1
+        ]
+      },
+      "skipped": {
+        "25": {
+          "2": "Original unimplemented placeholder"
+        }
+      }
+    },
+    {
+      "lang": "python",
+      "year": 2025,
+      "path": "python/2025",
+      "python": "3.14",
+      "command": [
+        "{python}",
+        "-u",
+        "-B",
+        "main.py",
+        "{day}",
+        "{part}",
+        "{input}"
+      ],
+      "days": {
+        "01": [
+          1,
+          2
+        ],
+        "02": [
+          1,
+          2
+        ],
+        "03": [
+          1,
+          2
+        ],
+        "04": [
+          1,
+          2
+        ],
+        "05": [
+          1,
+          2
+        ],
+        "06": [
+          1,
+          2
+        ],
+        "07": [
+          1,
+          2
+        ],
+        "08": [
+          1,
+          2
+        ],
+        "09": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "11": [
+          1,
+          2
+        ]
+      },
+      "skipped": {
+        "12": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "13": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "14": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "15": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "16": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "17": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "18": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "19": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "20": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "21": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "22": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "23": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "24": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        },
+        "25": {
+          "1": "Original unimplemented placeholder",
+          "2": "Original unimplemented placeholder"
+        }
+      }
+    }
+  ]
+}
