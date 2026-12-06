@@ -43,6 +43,10 @@
     {
       "name": "python/2025",
       "path": "../python/2025"
+    },
+    {
+      "name": "python/2026",
+      "path": "../python/2026"
     }
   ],
   "settings": {

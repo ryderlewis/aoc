@@ -45,49 +45,44 @@
     "initial_sweep_report": "reports/20261018T214728Z-2a2e30/report.json",
     "followup_timeout_seconds": 15,
     "comparison_summary": {
-      "matching-output": 252,
-      "original-nondeterministic-output": 1,
-      "time-limited": 29,
-      "status-difference": 0,
-      "output-difference": 0
+      "time-limited": 13,
+      "matching-output": 266,
+      "original-nondeterministic-output": 2,
+      "matching-output-unordered-set-display": 1
     },
     "completed_after_followups": 253,
-    "still_time_limited": 29,
+    "still_time_limited": 13,
     "time_limited_entries": [
       "c/2017/23/native",
       "go/2023/23/native",
-      "python/2015/20/1",
-      "python/2016/05/2",
-      "python/2016/11/1",
       "python/2016/11/2",
-      "python/2016/12/2",
-      "python/2016/14/2",
       "python/2016/23/2",
-      "python/2017/15/1",
-      "python/2017/15/2",
       "python/2017/18/2",
       "python/2017/23/2",
-      "python/2018/06/1",
       "python/2023/17/1",
       "python/2023/17/2",
-      "python/2023/21/2",
-      "python/2023/22/1",
       "python/2023/22/2",
-      "python/2023/23/1",
       "python/2023/23/2",
-      "python/2024/06/2",
-      "python/2024/09/1",
       "python/2024/14/2",
-      "python/2024/18/2",
-      "python/2024/23/1",
-      "python/2024/23/2",
       "python/2025/09/2",
       "python/2025/10/2"
     ],
     "all_entries_completed_without_timeout": false,
     "unexplained_behavior_differences": 0,
     "nondeterministic_entry": "python/2023/25/1",
-    "nondeterministic_observation": "Original diagnostic output varies on repeated runs; final output line agrees in all observed original and migrated runs. No solution code or randomness was changed."
+    "nondeterministic_observation": "Original diagnostic output varies on repeated runs; final output line agrees in all observed original and migrated runs. No solution code or randomness was changed.",
+    "slow_followup": {
+      "report": "docs/migration/slow-validation.json",
+      "timeout_seconds_per_run": 600,
+      "summary": {
+        "time-limited": 13,
+        "matching-output": 14,
+        "original-nondeterministic-output": 1,
+        "matching-output-unordered-set-display": 1
+      },
+      "finished_utc": "2026-10-18T23:45:31.082301+00:00"
+    },
+    "completed_after_slow_followup": 269
   },
   "known_existing_test_failure": {
     "project": "go/2023",
@@ -116,5 +111,6 @@
   },
   "backups": "/Users/ryder/Projects/.aoc-migration/20261018T214226Z",
   "github_push_performed": false,
-  "original_repositories_removed": false
+  "original_repositories_removed": false,
+  "last_slow_followup_utc": "2026-10-18T23:45:31.082301+00:00"
 }

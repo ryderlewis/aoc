@@ -1,0 +1,1937 @@
+{
+  "started_utc": "2026-10-18T22:40:50.014915+00:00",
+  "timeout_seconds_per_run": 600,
+  "concurrent_pairs": 6,
+  "pair_execution": "migrated then original, sequential within each pair",
+  "report_directory": "reports/slow-validation-20261018T224050Z",
+  "solution_files_verified_before": 587,
+  "original_files_verified_before": 622,
+  "results": [
+    {
+      "id": "c/2017/23/native",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "c/2017/23/native",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/c-2017-23-native.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/c-2017-23-native.stderr",
+          "build_command": [
+            "cc",
+            "day23/main.c",
+            "-o",
+            "/Users/ryder/Projects/aoc/.build/c/2017/day23"
+          ],
+          "build_stdout": "reports/slow-validation-20261018T224050Z/migrated/c-2017-23-native.build.stdout",
+          "build_stderr": "reports/slow-validation-20261018T224050Z/migrated/c-2017-23-native.build.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/.build/c/2017/day23"
+          ],
+          "exit_code": -9,
+          "seconds": 600.138,
+          "stdout_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.009,
+          "command": [
+            "/Users/ryder/Projects/aoc/reports/slow-validation-20261018T224050Z/original-c-2017-23-native"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/c-2017-23-native.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/c-2017-23-native.stderr",
+          "stdout_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:55:30.641851+00:00",
+      "interrupted_attempts": [
+        {
+          "side": "migrated",
+          "elapsed_seconds": 279.83,
+          "reason": "Rescheduled to six CPU workers",
+          "logs": [
+            "/Users/ryder/Projects/aoc/reports/slow-validation-20261018T224050Z/migrated/interrupted-c-2017-23-native.build.stderr",
+            "/Users/ryder/Projects/aoc/reports/slow-validation-20261018T224050Z/migrated/interrupted-c-2017-23-native.stdout",
+            "/Users/ryder/Projects/aoc/reports/slow-validation-20261018T224050Z/migrated/interrupted-c-2017-23-native.build.stdout",
+            "/Users/ryder/Projects/aoc/reports/slow-validation-20261018T224050Z/migrated/interrupted-c-2017-23-native.stderr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "go/2023/23/native",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "go/2023/23/native",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/go-2023-23-native.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/go-2023-23-native.stderr",
+          "command": [
+            "go",
+            "run",
+            "-mod=vendor",
+            "."
+          ],
+          "exit_code": -9,
+          "seconds": 600.013,
+          "stdout_summary": {
+            "sha256": "043dc6215260260dde9fdc043e8e4878f42fc8d8276bd9827323b6f4fca1b69e",
+            "bytes": 516,
+            "last_nonempty_line": "So far 6538"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.01,
+          "command": [
+            "go",
+            "run",
+            "-mod=vendor",
+            "."
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/go-2023-23-native.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/go-2023-23-native.stderr",
+          "stdout_summary": {
+            "sha256": "9e15436f8583ccbbcfceddfe6169d79930398a8e1821e33bc45daaa2505ee033",
+            "bytes": 99,
+            "last_nonempty_line": "So far 6530"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:55:30.515314+00:00",
+      "interrupted_attempts": [
+        {
+          "side": "migrated",
+          "elapsed_seconds": 279.831,
+          "reason": "Rescheduled to six CPU workers",
+          "logs": [
+            "/Users/ryder/Projects/aoc/reports/slow-validation-20261018T224050Z/migrated/interrupted-go-2023-23-native.stdout",
+            "/Users/ryder/Projects/aoc/reports/slow-validation-20261018T224050Z/migrated/interrupted-go-2023-23-native.stderr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "python/2015/20/1",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2015/20/1",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2015-20-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2015-20-1.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2015/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "20",
+            "1",
+            "/Users/ryder/Projects/aoc/python/2015/data/day20"
+          ],
+          "exit_code": 0,
+          "seconds": 7.6,
+          "stdout_summary": {
+            "sha256": "f2b0e700bb6d0af0e01101d216fb3e360fb98bcdfb31805d03b3a45dd321f467",
+            "bytes": 7,
+            "last_nonempty_line": "776160"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 7.551,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2015/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "20",
+            "1",
+            "/Users/ryder/Projects/aoc15py/data/day20"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2015-20-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2015-20-1.stderr",
+          "stdout_summary": {
+            "sha256": "f2b0e700bb6d0af0e01101d216fb3e360fb98bcdfb31805d03b3a45dd321f467",
+            "bytes": 7,
+            "last_nonempty_line": "776160"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:40:57.621985+00:00"
+    },
+    {
+      "id": "python/2016/05/2",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2016/05/2",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2016-05-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2016-05-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "5",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2016/data/day05"
+          ],
+          "exit_code": 0,
+          "seconds": 11.134,
+          "stdout_summary": {
+            "sha256": "f25f3fe94da01a847c555d85dd976ce65c2881723dc64434dc98c0bad4051977",
+            "bytes": 9,
+            "last_nonempty_line": "863dde27"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 10.752,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "5",
+            "2",
+            "/Users/ryder/Projects/aoc16py/data/day05"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2016-05-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2016-05-2.stderr",
+          "stdout_summary": {
+            "sha256": "f25f3fe94da01a847c555d85dd976ce65c2881723dc64434dc98c0bad4051977",
+            "bytes": 9,
+            "last_nonempty_line": "863dde27"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:41:16.309574+00:00"
+    },
+    {
+      "id": "python/2016/11/1",
+      "comparison": "output-difference",
+      "runs": {
+        "migrated": {
+          "id": "python/2016/11/1",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2016-11-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2016-11-1.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "11",
+            "1",
+            "/Users/ryder/Projects/aoc/python/2016/data/day11"
+          ],
+          "exit_code": 0,
+          "seconds": 3.594,
+          "stdout_summary": {
+            "sha256": "e91cd7b885df10da1413b4c3bce0c0f05375b707962e136ea710f25d6f3b6e18",
+            "bytes": 3261,
+            "last_nonempty_line": "47"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 3.46,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "11",
+            "1",
+            "/Users/ryder/Projects/aoc16py/data/day11"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2016-11-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2016-11-1.stderr",
+          "stdout_summary": {
+            "sha256": "dd1aa17b62f5bcdc0dc53abc47f89764adfeab143e6945e781f5e49bd4b8fce1",
+            "bytes": 3261,
+            "last_nonempty_line": "47"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:41:30.659394+00:00",
+      "resolved_comparison": "original-nondeterministic-output",
+      "diagnostic_repeat": {
+        "id": "python/2016/11/1",
+        "status": "ok",
+        "exit_code": 0,
+        "seconds": 3.844,
+        "stdout": "reports/slow-validation-20261018T224050Z/repeats/python-2016-11-1-original.stdout",
+        "stderr": "reports/slow-validation-20261018T224050Z/repeats/python-2016-11-1-original.stderr",
+        "original_output_varies_across_repeats": true,
+        "final_output_line_matches_in_all_observed_runs": true,
+        "stderr_matches": true,
+        "controlled_hash_seed_check": {
+          "environment": {
+            "PYTHONHASHSEED": "0"
+          },
+          "runs": [
+            {
+              "side": "original",
+              "status": "ok",
+              "exit_code": 0,
+              "seconds": 10.228,
+              "stdout": "reports/slow-validation-20261018T224050Z/repeats/python-2016-11-1-original-hashseed0.stdout",
+              "stderr": "reports/slow-validation-20261018T224050Z/repeats/python-2016-11-1-original-hashseed0.stderr"
+            },
+            {
+              "side": "migrated",
+              "status": "ok",
+              "exit_code": 0,
+              "seconds": 10.114,
+              "stdout": "reports/slow-validation-20261018T224050Z/repeats/python-2016-11-1-migrated-hashseed0.stdout",
+              "stderr": "reports/slow-validation-20261018T224050Z/repeats/python-2016-11-1-migrated-hashseed0.stderr"
+            }
+          ],
+          "stdout_and_stderr_match_exactly": true
+        }
+      }
+    },
+    {
+      "id": "python/2016/11/2",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "python/2016/11/2",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2016-11-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2016-11-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "11",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2016/data/day11"
+          ],
+          "exit_code": -9,
+          "seconds": 600.265,
+          "stdout_summary": {
+            "sha256": "20737af151278562affa302c8dc2e245e5bdba2259c7877721eaea981bd6d612",
+            "bytes": 37241,
+            "last_nonempty_line": "iterations=5996705, max_steps=60, len(work_items)=16554"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.309,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "11",
+            "2",
+            "/Users/ryder/Projects/aoc16py/data/day11"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2016-11-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2016-11-2.stderr",
+          "stdout_summary": {
+            "sha256": "93e28aa79bb53e2d54795ad186c1c3f2f68153c047a257db6b292117b5d91d3c",
+            "bytes": 35785,
+            "last_nonempty_line": "iterations=5790000, max_steps=54, len(work_items)=63852"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:55:30.770282+00:00",
+      "interrupted_attempts": [
+        {
+          "side": "migrated",
+          "elapsed_seconds": 235.728,
+          "reason": "Rescheduled to six CPU workers",
+          "logs": [
+            "/Users/ryder/Projects/aoc/reports/slow-validation-20261018T224050Z/migrated/interrupted-python-2016-11-2.stderr",
+            "/Users/ryder/Projects/aoc/reports/slow-validation-20261018T224050Z/migrated/interrupted-python-2016-11-2.stdout"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "python/2016/12/2",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2016/12/2",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2016-12-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2016-12-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "12",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2016/data/day12"
+          ],
+          "exit_code": 0,
+          "seconds": 8.837,
+          "stdout_summary": {
+            "sha256": "68b36534ae1d53b34373b92c3a20645e770ff296961480ef77a6beb6cd5e3d36",
+            "bytes": 8,
+            "last_nonempty_line": "9227771"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 8.465,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "12",
+            "2",
+            "/Users/ryder/Projects/aoc16py/data/day12"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2016-12-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2016-12-2.stderr",
+          "stdout_summary": {
+            "sha256": "68b36534ae1d53b34373b92c3a20645e770ff296961480ef77a6beb6cd5e3d36",
+            "bytes": 8,
+            "last_nonempty_line": "9227771"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:45:39.344278+00:00"
+    },
+    {
+      "id": "python/2016/14/2",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2016/14/2",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2016-14-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2016-14-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "14",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2016/data/day14"
+          ],
+          "exit_code": 0,
+          "seconds": 32.221,
+          "stdout_summary": {
+            "sha256": "7d99642f51aa4f78ffba0e2d3bf22e912d96853210eadb8e73ed11dd7e4dcfd3",
+            "bytes": 4845,
+            "last_nonempty_line": "19968"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 30.793,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "14",
+            "2",
+            "/Users/ryder/Projects/aoc16py/data/day14"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2016-14-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2016-14-2.stderr",
+          "stdout_summary": {
+            "sha256": "7d99642f51aa4f78ffba0e2d3bf22e912d96853210eadb8e73ed11dd7e4dcfd3",
+            "bytes": 4845,
+            "last_nonempty_line": "19968"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:46:02.730201+00:00"
+    },
+    {
+      "id": "python/2016/23/2",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "python/2016/23/2",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2016-23-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2016-23-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "23",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2016/data/day23"
+          ],
+          "exit_code": -9,
+          "seconds": 600.015,
+          "stdout_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.013,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "23",
+            "2",
+            "/Users/ryder/Projects/aoc16py/data/day23"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2016-23-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2016-23-2.stderr",
+          "stdout_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:55:30.525333+00:00"
+    },
+    {
+      "id": "python/2017/15/1",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2017/15/1",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2017-15-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2017-15-1.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2017/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "15",
+            "1",
+            "/Users/ryder/Projects/aoc/python/2017/data/day15"
+          ],
+          "exit_code": 0,
+          "seconds": 15.63,
+          "stdout_summary": {
+            "sha256": "858330c1a39fdc51dec55fc80a4ee41ce50ccdabc6e07aab1c9ec549038be70e",
+            "bytes": 4,
+            "last_nonempty_line": "619"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 15.707,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2017/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "15",
+            "1",
+            "/Users/ryder/Projects/aoc17py/data/day15"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2017-15-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2017-15-1.stderr",
+          "stdout_summary": {
+            "sha256": "858330c1a39fdc51dec55fc80a4ee41ce50ccdabc6e07aab1c9ec549038be70e",
+            "bytes": 4,
+            "last_nonempty_line": "619"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:46:03.443359+00:00"
+    },
+    {
+      "id": "python/2017/15/2",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2017/15/2",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2017-15-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2017-15-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2017/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "15",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2017/data/day15"
+          ],
+          "exit_code": 0,
+          "seconds": 12.625,
+          "stdout_summary": {
+            "sha256": "ea09c00087d596ae1d2eb84cf8aff46271f950ff41c998f1c541885014b2581c",
+            "bytes": 4,
+            "last_nonempty_line": "290"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 12.184,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2017/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "15",
+            "2",
+            "/Users/ryder/Projects/aoc17py/data/day15"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2017-15-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2017-15-2.stderr",
+          "stdout_summary": {
+            "sha256": "ea09c00087d596ae1d2eb84cf8aff46271f950ff41c998f1c541885014b2581c",
+            "bytes": 4,
+            "last_nonempty_line": "290"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:46:31.778820+00:00"
+    },
+    {
+      "id": "python/2017/18/2",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "python/2017/18/2",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2017-18-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2017-18-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2017/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "18",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2017/data/day18"
+          ],
+          "exit_code": -9,
+          "seconds": 600.008,
+          "stdout_summary": {
+            "sha256": "e160a1300cb320d4e2c54804f1122a32d53d58f6e8ceddfb6b5c17df109a0539",
+            "bytes": 625687,
+            "last_nonempty_line": "Swapping: m1 now active. m1_send_count=44471722"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.011,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2017/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "18",
+            "2",
+            "/Users/ryder/Projects/aoc17py/data/day18"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2017-18-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2017-18-2.stderr",
+          "stdout_summary": {
+            "sha256": "21a4ba88406f2aea90f8b0bb07e1b6eee472adf0d45024751677013245530418",
+            "bytes": 613447,
+            "last_nonempty_line": "Swapping: m0 now active. m1_send_count=42793925"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:56:33.535701+00:00"
+    },
+    {
+      "id": "python/2017/23/2",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "python/2017/23/2",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2017-23-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2017-23-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2017/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "23",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2017/data/day23"
+          ],
+          "exit_code": -9,
+          "seconds": 600.012,
+          "stdout_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.007,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2017/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "23",
+            "2",
+            "/Users/ryder/Projects/aoc17py/data/day23"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2017-23-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2017-23-2.stderr",
+          "stdout_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T22:56:43.978318+00:00"
+    },
+    {
+      "id": "python/2018/06/1",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2018/06/1",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2018-06-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2018-06-1.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2018/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "6",
+            "1",
+            "/Users/ryder/Projects/aoc/python/2018/data/day06"
+          ],
+          "exit_code": 0,
+          "seconds": 12.751,
+          "stdout_summary": {
+            "sha256": "bef4b128f7cc231a06c7a720bc7429002c8dcc63739149a790b759d28ea0feb7",
+            "bytes": 5,
+            "last_nonempty_line": "3933"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 12.533,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2018/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "6",
+            "1",
+            "/Users/ryder/Projects/aoc18py/data/day06"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2018-06-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2018-06-1.stderr",
+          "stdout_summary": {
+            "sha256": "bef4b128f7cc231a06c7a720bc7429002c8dcc63739149a790b759d28ea0feb7",
+            "bytes": 5,
+            "last_nonempty_line": "3933"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:05:43.294643+00:00"
+    },
+    {
+      "id": "python/2023/17/1",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "python/2023/17/1",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2023-17-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2023-17-1.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "17",
+            "1",
+            "/Users/ryder/Projects/aoc/python/2023/data/day17"
+          ],
+          "exit_code": -9,
+          "seconds": 600.012,
+          "stdout_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.03,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "17",
+            "1",
+            "/Users/ryder/Projects/aoc23py/data/day17"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2023-17-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2023-17-1.stderr",
+          "stdout_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:15:30.563253+00:00"
+    },
+    {
+      "id": "python/2023/17/2",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "python/2023/17/2",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2023-17-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2023-17-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "17",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2023/data/day17"
+          ],
+          "exit_code": -9,
+          "seconds": 600.017,
+          "stdout_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.031,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "17",
+            "2",
+            "/Users/ryder/Projects/aoc23py/data/day17"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2023-17-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2023-17-2.stderr",
+          "stdout_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:15:30.840046+00:00"
+    },
+    {
+      "id": "python/2023/21/2",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2023/21/2",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2023-21-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2023-21-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "21",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2023/data/day21"
+          ],
+          "exit_code": 0,
+          "seconds": 49.914,
+          "stdout_summary": {
+            "sha256": "049cb3f293ba6fdfa19855b3f13fd31922ccde9e4a6914418b6c1945816cb9b1",
+            "bytes": 11417,
+            "last_nonempty_line": "day 2"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 50.464,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "21",
+            "2",
+            "/Users/ryder/Projects/aoc23py/data/day21"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2023-21-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2023-21-2.stderr",
+          "stdout_summary": {
+            "sha256": "049cb3f293ba6fdfa19855b3f13fd31922ccde9e4a6914418b6c1945816cb9b1",
+            "bytes": 11417,
+            "last_nonempty_line": "day 2"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:06:21.007777+00:00"
+    },
+    {
+      "id": "python/2023/22/1",
+      "comparison": "output-difference",
+      "runs": {
+        "migrated": {
+          "id": "python/2023/22/1",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2023-22-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2023-22-1.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "22",
+            "1",
+            "/Users/ryder/Projects/aoc/python/2023/data/day22"
+          ],
+          "exit_code": 0,
+          "seconds": 267.154,
+          "stdout_summary": {
+            "sha256": "e5175c050bc545c0e81dae6a8e80de98b32da9d237237583d26b1b96d6b86e8c",
+            "bytes": 1412656,
+            "last_nonempty_line": "386"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 245.008,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "22",
+            "1",
+            "/Users/ryder/Projects/aoc23py/data/day22"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2023-22-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2023-22-1.stderr",
+          "stdout_summary": {
+            "sha256": "194f0681e3df4065d54efe3d74559a87933915bd4a77155606319def1c30cba0",
+            "bytes": 1412656,
+            "last_nonempty_line": "386"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:10:22.988274+00:00",
+      "resolved_comparison": "matching-output-unordered-set-display",
+      "unordered_representation_check": {
+        "id": "python/2023/22/1",
+        "normalization": "Only unordered set display order inside Python dictionary representations; dictionary key order and every typed value preserved",
+        "total_lines": 94255,
+        "different_lines": [
+          94253,
+          94254
+        ],
+        "all_differing_lines_match_after_normalization": true,
+        "final_output_line_matches": true,
+        "stderr_matches": true
+      }
+    },
+    {
+      "id": "python/2023/22/2",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "python/2023/22/2",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2023-22-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2023-22-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "22",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2023/data/day22"
+          ],
+          "exit_code": -9,
+          "seconds": 600.008,
+          "stdout_summary": {
+            "sha256": "a2a8bac66a6458552b5f018ad610b487e7afa402ac3911b02c0cba77cf11d686",
+            "bytes": 1310464,
+            "last_nonempty_line": "fall_count 19: 50"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.01,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "22",
+            "2",
+            "/Users/ryder/Projects/aoc23py/data/day22"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2023-22-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2023-22-2.stderr",
+          "stdout_summary": {
+            "sha256": "44c28f9915e2d3289ecdf9687f45234a5894f996e2fe27e467787b5d4e215b91",
+            "bytes": 1310446,
+            "last_nonempty_line": "fall_count 18: 0"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:16:33.584678+00:00"
+    },
+    {
+      "id": "python/2023/23/1",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2023/23/1",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2023-23-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2023-23-1.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "23",
+            "1",
+            "/Users/ryder/Projects/aoc/python/2023/data/day23"
+          ],
+          "exit_code": 0,
+          "seconds": 68.418,
+          "stdout_summary": {
+            "sha256": "da943cd08576f199fb9d5a42661652db55e3d8c4a06ad18aa9ddcafd2d0b0d4b",
+            "bytes": 5,
+            "last_nonempty_line": "2214"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 63.57,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "23",
+            "1",
+            "/Users/ryder/Projects/aoc23py/data/day23"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2023-23-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2023-23-1.stderr",
+          "stdout_summary": {
+            "sha256": "da943cd08576f199fb9d5a42661652db55e3d8c4a06ad18aa9ddcafd2d0b0d4b",
+            "bytes": 5,
+            "last_nonempty_line": "2214"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:07:52.417222+00:00"
+    },
+    {
+      "id": "python/2023/23/2",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "python/2023/23/2",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2023-23-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2023-23-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "23",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2023/data/day23"
+          ],
+          "exit_code": -9,
+          "seconds": 600.016,
+          "stdout_summary": {
+            "sha256": "10dce2e3bbcd2c3951b5e70fb698f3be3b371aab0e38d9561dccd7816a811dae",
+            "bytes": 123566,
+            "last_nonempty_line": "loop_count=315414, pruned 2 down to 1 next paths, max_len=5398, len(to_visit)=16"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.013,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "23",
+            "2",
+            "/Users/ryder/Projects/aoc23py/data/day23"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2023-23-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2023-23-2.stderr",
+          "stdout_summary": {
+            "sha256": "7897c4ef76131251a2d5e59cb00933c600e30596f66bf5e92ee036f0c9dd8ab6",
+            "bytes": 72618,
+            "last_nonempty_line": "loop_count=193766, pruned 2 down to 1 next paths, max_len=5870, len(to_visit)=15"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:17:11.497040+00:00"
+    },
+    {
+      "id": "python/2024/06/2",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2024/06/2",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2024-06-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2024-06-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "6",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2024/data/day06"
+          ],
+          "exit_code": 0,
+          "seconds": 52.498,
+          "stdout_summary": {
+            "sha256": "a5d2720575bed630523e87ad294ff4a25a9502682065f6baab0b92eb5efdb70b",
+            "bytes": 5,
+            "last_nonempty_line": "1928"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 51.662,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "6",
+            "2",
+            "/Users/ryder/Projects/aoc24py/data/day06"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2024-06-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2024-06-2.stderr",
+          "stdout_summary": {
+            "sha256": "a5d2720575bed630523e87ad294ff4a25a9502682065f6baab0b92eb5efdb70b",
+            "bytes": 5,
+            "last_nonempty_line": "1928"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:09:48.492901+00:00"
+    },
+    {
+      "id": "python/2024/09/1",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2024/09/1",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2024-09-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2024-09-1.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "9",
+            "1",
+            "/Users/ryder/Projects/aoc/python/2024/data/day09"
+          ],
+          "exit_code": 0,
+          "seconds": 23.476,
+          "stdout_summary": {
+            "sha256": "1db258af102510c2232577b68001616b76cf95979c4eaa81cc1e8c13287e1bd9",
+            "bytes": 14,
+            "last_nonempty_line": "6225730762521"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 23.657,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "9",
+            "1",
+            "/Users/ryder/Projects/aoc24py/data/day09"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2024-09-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2024-09-1.stderr",
+          "stdout_summary": {
+            "sha256": "1db258af102510c2232577b68001616b76cf95979c4eaa81cc1e8c13287e1bd9",
+            "bytes": 14,
+            "last_nonempty_line": "6225730762521"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:11:03.635907+00:00"
+    },
+    {
+      "id": "python/2024/14/2",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "python/2024/14/2",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2024-14-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2024-14-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "14",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2024/data/day14"
+          ],
+          "exit_code": -9,
+          "seconds": 600.018,
+          "stdout_summary": {
+            "sha256": "0d4d7f4f6cea0c72d105b9896651efc12ff731e00fd41949a995a72fdcad9baf",
+            "bytes": 74463778,
+            "last_nonempty_line": "#"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.014,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "14",
+            "2",
+            "/Users/ryder/Projects/aoc24py/data/day14"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2024-14-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2024-14-2.stderr",
+          "stdout_summary": {
+            "sha256": "a66e3d6f3f96ff3e2eb7e8f1ea3d175f279f2a526ba35f21b98cf046f86b4b9a",
+            "bytes": 64119964,
+            "last_nonempty_line": "#   ###        ##  #  #              #        #                   #"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:21:27.319388+00:00"
+    },
+    {
+      "id": "python/2024/18/2",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2024/18/2",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2024-18-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2024-18-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "18",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2024/data/day18"
+          ],
+          "exit_code": 0,
+          "seconds": 11.881,
+          "stdout_summary": {
+            "sha256": "a1b42a3a10b95393904d4df4858c6f256a5b9291ed6f07bc943001922851229b",
+            "bytes": 16,
+            "last_nonempty_line": "Pos(x=34, y=40)"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 11.842,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "18",
+            "2",
+            "/Users/ryder/Projects/aoc24py/data/day18"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2024-18-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2024-18-2.stderr",
+          "stdout_summary": {
+            "sha256": "a1b42a3a10b95393904d4df4858c6f256a5b9291ed6f07bc943001922851229b",
+            "bytes": 16,
+            "last_nonempty_line": "Pos(x=34, y=40)"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:14:39.969264+00:00"
+    },
+    {
+      "id": "python/2024/23/1",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2024/23/1",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2024-23-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2024-23-1.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "23",
+            "1",
+            "/Users/ryder/Projects/aoc/python/2024/data/day23"
+          ],
+          "exit_code": 0,
+          "seconds": 15.137,
+          "stdout_summary": {
+            "sha256": "3415a54f39dafb0735b88066db27af0c7c514fad4fc1f3ba5c5852011e71b4c2",
+            "bytes": 5,
+            "last_nonempty_line": "1370"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 14.789,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "23",
+            "1",
+            "/Users/ryder/Projects/aoc24py/data/day23"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2024-23-1.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2024-23-1.stderr",
+          "stdout_summary": {
+            "sha256": "3415a54f39dafb0735b88066db27af0c7c514fad4fc1f3ba5c5852011e71b4c2",
+            "bytes": 5,
+            "last_nonempty_line": "1370"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:15:06.953725+00:00"
+    },
+    {
+      "id": "python/2024/23/2",
+      "comparison": "matching-output",
+      "runs": {
+        "migrated": {
+          "id": "python/2024/23/2",
+          "status": "ok",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2024-23-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2024-23-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "23",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2024/data/day23"
+          ],
+          "exit_code": 0,
+          "seconds": 161.871,
+          "stdout_summary": {
+            "sha256": "71917ae7643eae186ba79650455762bb3eb4ad21eeef267d4c7809595f8e21e9",
+            "bytes": 3007,
+            "last_nonempty_line": "am,au,be,cm,fo,ha,hh,im,nt,os,qz,rr,so"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "ok",
+          "exit_code": 0,
+          "seconds": 162.964,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "23",
+            "2",
+            "/Users/ryder/Projects/aoc24py/data/day23"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2024-23-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2024-23-2.stderr",
+          "stdout_summary": {
+            "sha256": "71917ae7643eae186ba79650455762bb3eb4ad21eeef267d4c7809595f8e21e9",
+            "bytes": 3007,
+            "last_nonempty_line": "am,au,be,cm,fo,ha,hh,im,nt,os,qz,rr,so"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:18:03.621133+00:00"
+    },
+    {
+      "id": "python/2025/09/2",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "python/2025/09/2",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2025-09-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2025-09-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2025/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "9",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2025/data/day09"
+          ],
+          "exit_code": -9,
+          "seconds": 600.669,
+          "stdout_summary": {
+            "sha256": "f7d7fa98bbaf915a30ef54918b014cb7076174e1d086a6000f303e48063062b0",
+            "bytes": 20,
+            "last_nonempty_line": "Border area: 595762"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.803,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2025/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "9",
+            "2",
+            "/Users/ryder/Projects/aoc25py/data/day09"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2025-09-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2025-09-2.stderr",
+          "stdout_summary": {
+            "sha256": "f7d7fa98bbaf915a30ef54918b014cb7076174e1d086a6000f303e48063062b0",
+            "bytes": 20,
+            "last_nonempty_line": "Border area: 595762"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:30:47.260684+00:00"
+    },
+    {
+      "id": "python/2025/10/2",
+      "comparison": "time-limited",
+      "runs": {
+        "migrated": {
+          "id": "python/2025/10/2",
+          "status": "timeout",
+          "reason": null,
+          "stdout": "reports/slow-validation-20261018T224050Z/migrated/python-2025-10-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/migrated/python-2025-10-2.stderr",
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2025/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "10",
+            "2",
+            "/Users/ryder/Projects/aoc/python/2025/data/day10"
+          ],
+          "exit_code": -9,
+          "seconds": 600.021,
+          "stdout_summary": {
+            "sha256": "6a407ec996f899ab12c3b62d5cdb84e293ec78b7aa72d908e0e416617a6427c1",
+            "bytes": 9291,
+            "last_nonempty_line": "RYDER: tested 30000"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        },
+        "original": {
+          "status": "timeout",
+          "exit_code": -9,
+          "seconds": 600.016,
+          "command": [
+            "/Users/ryder/Projects/aoc/python/2025/.venv/bin/python",
+            "-u",
+            "-B",
+            "main.py",
+            "10",
+            "2",
+            "/Users/ryder/Projects/aoc25py/data/day10"
+          ],
+          "stdout": "reports/slow-validation-20261018T224050Z/originals/python-2025-10-2.stdout",
+          "stderr": "reports/slow-validation-20261018T224050Z/originals/python-2025-10-2.stderr",
+          "stdout_summary": {
+            "sha256": "e001c4e1147c5c8ef0546bff7c9508fb644c7b88693073d12f2e54d8e0bd880f",
+            "bytes": 10029,
+            "last_nonempty_line": "Min sum = 78"
+          },
+          "stderr_summary": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "last_nonempty_line": ""
+          }
+        }
+      },
+      "active_side": null,
+      "side_started_utc": "2026-10-18T23:35:30.633101+00:00"
+    }
+  ],
+  "resumed_utc": "2026-10-18T22:45:30.499134+00:00",
+  "finished_utc": "2026-10-18T23:45:31.082301+00:00",
+  "solution_files_verified_after": 587,
+  "original_files_verified_after": 622,
+  "original_heads_refs_and_worktrees_unchanged": true,
+  "summary": {
+    "matching-output": 14,
+    "output-difference": 2,
+    "time-limited": 13
+  },
+  "python_environments": {
+    "2015": {
+      "executable": "/Users/ryder/Projects/aoc/python/2015/.venv/bin/python",
+      "version": "3.13.16 (main, Oct 14 2026, 00:55:38) [Clang 23.1.3 ]",
+      "requirements_lock_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "2016": {
+      "executable": "/Users/ryder/Projects/aoc/python/2016/.venv/bin/python",
+      "version": "3.13.16 (main, Oct 14 2026, 00:55:38) [Clang 23.1.3 ]",
+      "requirements_lock_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "2017": {
+      "executable": "/Users/ryder/Projects/aoc/python/2017/.venv/bin/python",
+      "version": "3.13.16 (main, Oct 14 2026, 00:55:38) [Clang 23.1.3 ]",
+      "requirements_lock_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "2018": {
+      "executable": "/Users/ryder/Projects/aoc/python/2018/.venv/bin/python",
+      "version": "3.13.16 (main, Oct 14 2026, 00:55:38) [Clang 23.1.3 ]",
+      "requirements_lock_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "2023": {
+      "executable": "/Users/ryder/Projects/aoc/python/2023/.venv/bin/python",
+      "version": "3.13.16 (main, Oct 14 2026, 00:55:38) [Clang 23.1.3 ]",
+      "requirements_lock_sha256": "02cbdd667de6880f0c9a0b286b8629193c409ff3c8765dc96e1ed96f0d66f5ce"
+    },
+    "2024": {
+      "executable": "/Users/ryder/Projects/aoc/python/2024/.venv/bin/python",
+      "version": "3.13.16 (main, Oct 14 2026, 00:55:38) [Clang 23.1.3 ]",
+      "requirements_lock_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "2025": {
+      "executable": "/Users/ryder/Projects/aoc/python/2025/.venv/bin/python",
+      "version": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+      "requirements_lock_sha256": "96464f405b58137236b9c10c698be08a780ff7d062dd918ac40c0460f1b0831f"
+    }
+  },
+  "timing_note": "Wall-time limits; multiple pairs ran concurrently. Timings are not performance benchmarks.",
+  "resolved_summary": {
+    "time-limited": 13,
+    "matching-output": 14,
+    "original-nondeterministic-output": 1,
+    "matching-output-unordered-set-display": 1
+  }
+}

@@ -1019,6 +1019,29 @@
           "2": "Original unimplemented placeholder"
         }
       }
+    },
+    {
+      "lang": "python",
+      "year": 2026,
+      "path": "python/2026",
+      "days": {},
+      "skipped": {
+        "01": {
+          "1": "Unimplemented placeholder",
+          "2": "Unimplemented placeholder"
+        }
+      },
+      "scaffold": true,
+      "python": "3.14",
+      "command": [
+        "{python}",
+        "-u",
+        "-B",
+        "main.py",
+        "{day}",
+        "{part}",
+        "{input}"
+      ]
     }
   ]
 }

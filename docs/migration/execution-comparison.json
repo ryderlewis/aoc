@@ -16,7 +16,12 @@
       "seconds": 3.009,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/c-2017-23-native.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/c-2017-23-native.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "go/2017/18/native",
@@ -36,7 +41,12 @@
       "seconds": 3.007,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/go-2023-23-native.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/go-2023-23-native.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "python/2015/01/1",
@@ -426,7 +436,12 @@
       "seconds": 3.008,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2015-20-1.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2015-20-1.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2015/20/2",
@@ -646,7 +661,12 @@
       "seconds": 3.012,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2016-05-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2016-05-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2016/06/1",
@@ -756,7 +776,12 @@
       "seconds": 3.013,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2016-11-1.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2016-11-1.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "original-nondeterministic-output"
+      },
+      "resolved_comparison": "original-nondeterministic-output"
     },
     {
       "id": "python/2016/11/2",
@@ -766,7 +791,12 @@
       "seconds": 3.009,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2016-11-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2016-11-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "python/2016/12/1",
@@ -786,7 +816,12 @@
       "seconds": 3.009,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2016-12-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2016-12-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2016/13/1",
@@ -826,7 +861,12 @@
       "seconds": 3.005,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2016-14-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2016-14-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2016/15/1",
@@ -1006,7 +1046,12 @@
       "seconds": 3.012,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2016-23-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2016-23-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "python/2016/24/1",
@@ -1326,7 +1371,12 @@
       "seconds": 3.003,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2017-15-1.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2017-15-1.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2017/15/2",
@@ -1336,7 +1386,12 @@
       "seconds": 3.004,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2017-15-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2017-15-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2017/16/1",
@@ -1396,7 +1451,12 @@
       "seconds": 3.012,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2017-18-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2017-18-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "python/2017/19/1",
@@ -1496,7 +1556,12 @@
       "seconds": 3.009,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2017-23-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2017-23-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "python/2017/24/1",
@@ -1636,7 +1701,12 @@
       "seconds": 3.006,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2018-06-1.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2018-06-1.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2023/01/1",
@@ -1986,7 +2056,12 @@
       "seconds": 3.005,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2023-17-1.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2023-17-1.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "python/2023/17/2",
@@ -1996,7 +2071,12 @@
       "seconds": 3.011,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2023-17-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2023-17-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "python/2023/18/1",
@@ -2076,7 +2156,12 @@
       "seconds": 3.013,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2023-21-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2023-21-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2023/22/1",
@@ -2086,7 +2171,12 @@
       "seconds": 3.012,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2023-22-1.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2023-22-1.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output-unordered-set-display"
+      },
+      "resolved_comparison": "matching-output-unordered-set-display"
     },
     {
       "id": "python/2023/22/2",
@@ -2096,7 +2186,12 @@
       "seconds": 3.004,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2023-22-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2023-22-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "python/2023/23/1",
@@ -2106,7 +2201,12 @@
       "seconds": 3.059,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2023-23-1.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2023-23-1.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2023/23/2",
@@ -2116,7 +2216,12 @@
       "seconds": 3.007,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2023-23-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2023-23-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "python/2023/24/1",
@@ -2285,7 +2390,12 @@
       "seconds": 3.003,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2024-06-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2024-06-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2024/07/1",
@@ -2335,7 +2445,12 @@
       "seconds": 3.01,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2024-09-1.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2024-09-1.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2024/09/2",
@@ -2445,7 +2560,12 @@
       "seconds": 3.008,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2024-14-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2024-14-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "python/2024/15/1",
@@ -2525,7 +2645,12 @@
       "seconds": 3.004,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2024-18-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2024-18-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2024/19/1",
@@ -2615,7 +2740,12 @@
       "seconds": 3.004,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2024-23-1.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2024-23-1.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2024/23/2",
@@ -2625,7 +2755,12 @@
       "seconds": 3.012,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2024-23-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2024-23-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "matching-output"
+      },
+      "resolved_comparison": "matching-output"
     },
     {
       "id": "python/2024/24/1",
@@ -2835,7 +2970,12 @@
       "seconds": 3.009,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2025-09-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2025-09-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "python/2025/10/1",
@@ -2855,7 +2995,12 @@
       "seconds": 3.008,
       "stdout": "reports/20261018T214728Z-2a2e30/originals/python-2025-10-2.stdout",
       "stderr": "reports/20261018T214728Z-2a2e30/originals/python-2025-10-2.stderr",
-      "comparison": "time-limited"
+      "comparison": "time-limited",
+      "slow_followup": {
+        "report": "docs/migration/slow-validation.json",
+        "comparison": "time-limited"
+      },
+      "resolved_comparison": "time-limited"
     },
     {
       "id": "python/2025/11/1",
@@ -2879,10 +3024,10 @@
     }
   ],
   "resolved_summary": {
-    "matching-output": 252,
-    "original-nondeterministic-output": 1,
-    "time-limited": 29,
-    "status-difference": 0,
-    "output-difference": 0
-  }
+    "time-limited": 13,
+    "matching-output": 266,
+    "original-nondeterministic-output": 2,
+    "matching-output-unordered-set-display": 1
+  },
+  "last_slow_followup_utc": "2026-10-18T23:45:31.082301+00:00"
 }

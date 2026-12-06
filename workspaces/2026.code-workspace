@@ -1,0 +1,14 @@
+{
+  "folders": [
+    {
+      "name": "python 2026",
+      "path": "../python/2026"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": false,
+    "chat.disableAIFeatures": true,
+    "editor.inlineSuggest.enabled": false,
+    "terminal.integrated.fontFamily": "'MesloLGS NF'"
+  }
+}
