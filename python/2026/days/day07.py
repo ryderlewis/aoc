@@ -14,38 +14,85 @@ class Item:
     name: str
     position: Coordinate | None = None
     between: tuple[Item|str, Item|str] | None = None
-    rel_position: Coordinate | None = None
-    rel_from: Item | str | None = None
+    rel_position: list[Coordinate] | None = None
+    rel_from: list[Item | str] | None = None
+    special: bool = False
 
-    def get_position(self) -> Coordinate:
+    def get_position(self) -> Coordinate | None:
         if self.position is None:
             if self.between:
-                p1 = self.between[0].get_position()
-                p2 = self.between[1].get_position()
-                self.position = Coordinate(x=(p1.x + p2.x)//2, y=(p1.y + p2.y)//2)
-            elif self.rel_from:
-                pr = self.rel_from.get_position()
-                self.position = Coordinate(x=pr.x + self.rel_position.x, y=pr.y + self.rel_position.y)
+                for b in self.between:
+                    p1 = b[0].get_position()
+                    p2 = b[1].get_position()
+                    if p1 and p2:
+                        self.position = Coordinate(x=(p1.x + p2.x)//2, y=(p1.y + p2.y)//2)
+                    else:
+                        pass #  print(f"RYDER 1: {self=}, {self.between[0]=}, {self.between[1]=}")
+            if self.rel_from:
+                for rf, rp in zip(self.rel_from, self.rel_position):
+                    pr = rf.get_position()
+                    if pr:
+                        self.position = Coordinate(x=pr.x + rp.x, y=pr.y + rp.y)
+                    else:
+                        pass #  print(f"RYDER 2: {self=}, {self.rel_from=}")
 
-        if self.position is None:
-            raise "Oh shit"
         return self.position
 
     def resolve(self, items: dict[str, Item]) -> None:
-        to_check = [self.rel_from]
+        to_check = []
+        if self.rel_from:
+            to_check.extend(self.rel_from)
         if self.between:
-            to_check.append(self.between[0])
-            to_check.append(self.between[1])
+            for b in self.between:
+                to_check.append(b[0])
+                to_check.append(b[1])
 
         for c in to_check:
             if isinstance(c, str) and c not in items:
                 items[c] = Item(name=c)
+                items[c].resolve(items)
+            elif isinstance(c, Item) and c.name not in items:
+                items[c.name] = c
+                c.resolve(items)
 
     def update(self, items: dict[str, Item]) -> None:
         if self.rel_from:
-            self.rel_from = items[self.rel_from]
+            self.rel_from = [items[rf] for rf in self.rel_from]
         if self.between:
-            self.between = (items[self.between[0]], items[self.between[1]])
+            self.between = [(items[b[0]], items[b[1]]) for b in self.between]
+
+    def combine(self, item: Item) -> None:
+        if item.position:
+            if self.position:
+                raise Exception("Double position")
+            self.position = item.position
+        if item.between:
+            if self.between is None:
+                self.between = []
+            self.between.extend(item.between)
+        if item.rel_position:
+            if self.rel_position is None:
+                self.rel_position = []
+            self.rel_position.extend(item.rel_position)
+        if item.rel_from:
+            if self.rel_from is None:
+                self.rel_from = []
+            self.rel_from.extend(item.rel_from)
+
+        if self.position and (self.between or self.rel_from):
+            self.special = True
+
+    def reverse_update(self) -> None:
+        if self.rel_from:
+            for rf, rp in zip(self.rel_from, self.rel_position):
+                other = rf
+                if other.rel_from is None:
+                    other.rel_from = []
+                    other.rel_position = []
+
+                if not any([x is self for x in other.rel_from]):
+                    other.rel_from.append(self)
+                    other.rel_position.append(Coordinate(x=-rp.x, y=-rp.y))
 
     @staticmethod
     def from_str(s: str) -> Item: 
@@ -63,10 +110,10 @@ class Item:
             return Item(name=name, position=Coordinate(x=int(x), y=int(y)))
         elif m_from:
             name, x, y, fro = m_from.groups()
-            return Item(name=name, rel_position=Coordinate(x=int(x), y=int(y)), rel_from=fro)
+            return Item(name=name, rel_position=[Coordinate(x=int(x), y=int(y))], rel_from=[fro])
         elif m_between:
             name, fro, to = m_between.groups()
-            return Item(name=name, between=(fro, to))
+            return Item(name=name, between=[(fro, to)])
         else:
             raise Exception(f"Oh fuck: {s=}")
 
@@ -77,15 +124,24 @@ class Day07(Day):
         return f"{p.x},{p.y}"
 
     def part2(self):
-        pass
+        items = self._parse()
+        for i in items.values():
+            i.get_position()
+        p = items["X"].get_position()
+        return f"{p.x},{p.y}"
 
     def _parse(self) -> dict[str, Item]:
         items: dict[str, Item] = {}
         for line in self.data_lines():
             item = Item.from_str(line)
-            items[item.name] = item
+            if item.name in items:
+                items[item.name].combine(item)
+            else:
+                items[item.name] = item
         for i in list(items.values()):
             i.resolve(items)
         for i in items.values():
             i.update(items)
+        for i in items.values():
+            i.reverse_update()
         return items
