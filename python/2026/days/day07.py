@@ -18,23 +18,25 @@ class Item:
     rel_from: list[Item | str] | None = None
     special: bool = False
 
-    def get_position(self) -> Coordinate | None:
+    def get_position(self, stack: list[Item] = []) -> Coordinate | None:
         if self.position is None:
+            if any(x is self for x in stack):
+                return None
+
+            full_stack = stack + [self]
             if self.between:
                 for b in self.between:
-                    p1 = b[0].get_position()
-                    p2 = b[1].get_position()
+                    p1 = b[0].get_position(full_stack)
+                    p2 = b[1].get_position(full_stack)
                     if p1 and p2:
                         self.position = Coordinate(x=(p1.x + p2.x)//2, y=(p1.y + p2.y)//2)
-                    else:
-                        pass #  print(f"RYDER 1: {self=}, {self.between[0]=}, {self.between[1]=}")
+                        break
             if self.rel_from:
                 for rf, rp in zip(self.rel_from, self.rel_position):
-                    pr = rf.get_position()
+                    pr = rf.get_position(full_stack)
                     if pr:
                         self.position = Coordinate(x=pr.x + rp.x, y=pr.y + rp.y)
-                    else:
-                        pass #  print(f"RYDER 2: {self=}, {self.rel_from=}")
+                        break
 
         return self.position
 
@@ -93,6 +95,15 @@ class Item:
                 if not any([x is self for x in other.rel_from]):
                     other.rel_from.append(self)
                     other.rel_position.append(Coordinate(x=-rp.x, y=-rp.y))
+        if self.between and self.position:
+            for b in self.between:
+                i1, i2 = b
+                if not i1.position and i2.position:
+                    i1, i2 = i2, i1
+                if i1.position and not i2.position:
+                    # update i2 based on i1 and self
+                    print(f"YEAH BABY: {i2.name}")
+                    i2.position = Coordinate(x=2*self.position.x - i1.position.x, y=2*self.position.y - i1.position.y)
 
     @staticmethod
     def from_str(s: str) -> Item: 
@@ -114,8 +125,6 @@ class Item:
         elif m_between:
             name, fro, to = m_between.groups()
             return Item(name=name, between=[(fro, to)])
-        else:
-            raise Exception(f"Oh fuck: {s=}")
 
 class Day07(Day):
     def part1(self):
@@ -125,8 +134,10 @@ class Day07(Day):
 
     def part2(self):
         items = self._parse()
-        for i in items.values():
-            i.get_position()
+        for _ in range(len(items)):
+            for i in items.values():
+                i.get_position()
+                i.reverse_update()
         p = items["X"].get_position()
         return f"{p.x},{p.y}"
 
