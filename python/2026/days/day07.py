@@ -34,19 +34,19 @@ class Item:
     bookends: list[Bookend] = field(default_factory=list)
     froms: list[From] = field(default_factory=list)
 
-    def get_position(self, visited: set[str]) -> Coordinate | None:
-        if self.position or self.name in visited:
+    def get_position(self, visited: set[str], max_depth: int) -> Coordinate | None:
+        if self.position or self.name in visited or len(visited) > max_depth:
             return self.position
 
         visited.add(self.name)
-        print(f"Finding {self.name}, depth={len(visited)}")
+        # print(f"Finding {self.name}, depth={len(visited)}")
 
         for between in self.betweens:
             if self.position:
                 break
             b1, b2 = between.items
-            p1 = b1.get_position(visited)
-            p2 = b2.get_position(visited)
+            p1 = b1.get_position(visited, max_depth)
+            p2 = b2.get_position(visited, max_depth)
             if p1 is not None and p2 is not None:
                 self.position = Coordinate((p1.x + p2.x)//2, (p1.y + p2.y)//2)
 
@@ -55,8 +55,8 @@ class Item:
                 break
             mid = bookend.middle
             other = bookend.other_end
-            midp = mid.get_position(visited)
-            otherp = other.get_position(visited)
+            midp = mid.get_position(visited, max_depth)
+            otherp = other.get_position(visited, max_depth)
             if midp is not None and otherp is not None:
                 self.position = Coordinate(
                     otherp.x + (midp.x - otherp.x)*2,
@@ -66,16 +66,16 @@ class Item:
         for fro in self.froms:
             if self.position:
                 break
-            p = fro.item.get_position(visited)
+            p = fro.item.get_position(visited, max_depth)
             if p is not None:
                 self.position = Coordinate(p.x + fro.dist.x, p.y + fro.dist.y)
 
         visited.remove(self.name)
 
-        if self.position is not None:
-            print(f"Located {self.name}, depth={len(visited)}")
-        else:
-            print(f"Nope {self.name}, depth={len(visited)}")
+        # if self.position is not None:
+        #     print(f"Located {self.name}, depth={len(visited)}")
+        # else:
+        #     print(f"Nope {self.name}, depth={len(visited)}")
 
         return self.position
 
@@ -83,12 +83,25 @@ class Item:
 class Day07(Day):
     def part1(self):
         items = self._parse()
-        p = items["SHOVEL"].get_position(set())
+        p = items["SHOVEL"].get_position(set(), 25)
         return f"{p.x},{p.y}"
 
     def part2(self):
         items = self._parse()
-        p = items["X"].get_position(set())
+        for d in range(20, len(items)):
+            found = sum(1 for item in items.values() if item.position is not None)
+            print(f"{found=}, {d=}")
+            for item in items.values():
+                if item.position is not None:
+                    for b in item.bookends:
+                        if b.other_end.position is not None and b.middle.position is None:
+                            b.middle.get_position(set(), d)
+                    for r in item.froms:
+                        if r.item.position is None:
+                            r.item.get_position(set(), d)
+                else:
+                    item.get_position(set(), d//2)
+        p = items["X"].get_position(set(), 30)
         return f"{p.x},{p.y}"
 
     def _parse(self) -> dict[str, Item]:
