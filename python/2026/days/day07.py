@@ -9,18 +9,18 @@ class Coordinate:
     y: int
 
 
-@dataclass(frozen=True)
+@dataclass
 class From:
     item: Item
     dist: Coordinate
 
 
-@dataclass(frozen=True)
+@dataclass
 class Between:
     items: tuple[Item, Item]
 
 
-@dataclass(frozen=True)
+@dataclass
 class Bookend:
     middle: Item
     other_end: Item
@@ -33,11 +33,12 @@ class Item:
     betweens: list[Between] = field(default_factory=list)
     bookends: list[Bookend] = field(default_factory=list)
     froms: list[From] = field(default_factory=list)
+    aliases: set[str] = field(default_factory=set)
 
     def __str__(self):
         name = self.name
         position = self.position
-        betweens = [f"{b.items[0].name}, {b.items[1].name}" for b in self.betweens]
+        betweens = [f"({b.items[0].name}, {b.items[1].name})" for b in self.betweens]
         froms = [f.item.name for f in self.froms]
         return f"Item({name=}, {position=}, {betweens=}, {froms=})"
 
@@ -83,8 +84,36 @@ class Item:
         #     print(f"Located {self.name}, depth={len(visited)}")
         # else:
         #     print(f"Nope {self.name}, depth={len(visited)}")
-
         return self.position
+
+    def absorb(self, other: Item, reason: str) -> None:
+        print(f"{self.name} is absorbing {other.name} due to {reason}")
+        self.aliases.add(other.name)
+        if self.position is None:
+            self.position = other.position
+        else:
+            assert other.position is None or other.position == self.position
+
+        self.betweens.extend(other.betweens)
+        self.bookends.extend(other.bookends)
+        self.froms.extend(other.froms)
+    
+    def replace_references(self, source: Item, dest: Item) -> None:
+        for b in self.betweens:
+            if b.items[0] is source:
+                b.items = (dest, b.items[1])
+            if b.items[1] is source:
+                b.items = (b.items[0], dest)
+
+        for b in self.bookends:
+            if b.middle is source:
+                b.middle = dest
+            if b.other_end is source:
+                b.other_end = dest
+
+        for f in self.froms:
+            if f.item is source:
+                f.item = dest
 
 
 class Day07(Day):
@@ -109,46 +138,73 @@ class Day07(Day):
                 else:
                     item.get_position(set(), d//2)
 
-        between_map: dict[tuple[str, str], set[str]] = {}
-        from_map: dict[tuple[str, int, int], set[str]] = {}
-        for item in items.values():
-            for b in item.betweens:
-                bkey = tuple(sorted([b.items[0].name, b.items[1].name]))
-                if bkey not in between_map:
-                    between_map[bkey] = set()
-                between_map[bkey].add(item.name)
-
-            for f in item.froms:
-                fkey = (f.item.name, f.dist.x, f.dist.y)
-                if fkey not in from_map:
-                    from_map[fkey] = set()
-                from_map[fkey].add(item.name)
-
         for it in range(15):
-            print(f"RYDER: {it=}")
+            print(f"RYDER: {it=}, {len(items)=}")
+
+            between_map: dict[tuple[str, str], set[str]] = {}
+            for item in items.values():
+                for b in item.betweens:
+                    bkey = tuple(sorted([b.items[0].name, b.items[1].name]))
+                    if bkey not in between_map:
+                        between_map[bkey] = set()
+                    between_map[bkey].add(item.name)
+
             for bkey, i in between_map.items():
                 if len(i) > 1:
                     x = sorted(i)
-                    i1 = items[x[0]]
-                    i2 = items[x[1]]
-                    if i1.position is None and i2.position is not None:
-                        i1.position = i2.position
-                        print(f"Copying BETWEEN position from {i2.name} to {i1.name}")
-                    elif i2.position is None and i1.position is not None:
-                        i2.position = i1.position
-                        print(f"Copying BETWEEN position from {i1.name} to {i2.name}")
+                    if x[0] not in items:
+                        print(f"SKIPPING BETWEEN MERGE OF {x[0]} <- {x[1]} DUE TO MISSING DEST")
+                    elif x[1] not in items:
+                        print(f"SKIPPING BETWEEN MERGE OF {x[0]} <- {x[1]} DUE TO MISSING SOURCE")
+                    else:
+                        i1 = items[x[0]]
+                        i2 = items[x[1]]
+                        assert i1.name < i2.name
+                        i1.absorb(i2, 'between')
+                        self.replace_items(items, i2, i1)
+
+            from_map: dict[tuple[str, int, int], set[str]] = {}
+            for item in items.values():
+                for f in item.froms:
+                    fkey = (f.item.name, f.dist.x, f.dist.y)
+                    if fkey not in from_map:
+                        from_map[fkey] = set()
+                    from_map[fkey].add(item.name)
 
             for fkey, i in from_map.items():
                 if len(i) > 1:
                     x = sorted(i)
-                    i1 = items[x[0]]
-                    i2 = items[x[1]]
-                    if i1.position is None and i2.position is not None:
-                        i1.position = i2.position
-                        print(f"Copying FROM position from {i2.name} to {i1.name}")
-                    elif i2.position is None and i1.position is not None:
-                        i2.position = i1.position
-                        print(f"Copying FROM position from {i1.name} to {i2.name}")
+                    if x[0] not in items:
+                        print(f"SKIPPING FROM MERGE OF {x[0]} <- {x[1]} DUE TO MISSING DEST")
+                    elif x[1] not in items:
+                        print(f"SKIPPING FROM MERGE OF {x[0]} <- {x[1]} DUE TO MISSING SOURCE")
+                    else:
+                        i1 = items[x[0]]
+                        i2 = items[x[1]]
+                        assert i1.name < i2.name
+                        i1.absorb(i2, 'from')
+                        self.replace_items(items, i2, i1)
+
+            pos_map: dict[Coordinate, set[str]] = {}
+            for item in items.values():
+                if item.position:
+                    if item.position not in pos_map:
+                        pos_map[item.position] = set()
+                    pos_map[item.position].add(item.name)
+
+            for pkey, i in pos_map.items():
+                if len(i) > 1:
+                    x = sorted(i)
+                    if x[0] not in items:
+                        print(f"SKIPPING POS MERGE OF {x[0]} <- {x[1]} DUE TO MISSING DEST")
+                    elif x[1] not in items:
+                        print(f"SKIPPING POS MERGE OF {x[0]} <- {x[1]} DUE TO MISSING SOURCE")
+                    else:
+                        i1 = items[x[0]]
+                        i2 = items[x[1]]
+                        assert i1.name < i2.name
+                        i1.absorb(i2, 'pos')
+                        self.replace_items(items, i2, i1)
 
             d = it+1
             found = sum(1 for item in items.values() if item.position is not None)
@@ -162,11 +218,16 @@ class Day07(Day):
                         if r.item.position is None:
                             r.item.get_position(set(), d)
                 else:
-                    item.get_position(set(), d//2)
+                    item.get_position(set(), d)
 
 
         p = items["X"].get_position(set(), 10)
         return f"{p.x},{p.y}"
+
+    def replace_items(self, items: dict[str, Item], source: Item, dest: Item) -> None:
+        items.pop(source.name)
+        for item in items.values():
+            item.replace_references(source, dest)
 
     def _parse(self) -> dict[str, Item]:
         items: dict[str, Item] = {}
