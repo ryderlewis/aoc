@@ -3,11 +3,11 @@ class Day:
         self._filename = filename
         self._part = int(part)
 
-    def data(self):
+    def data(self) -> str:
         with open(self._filename) as file:
             return file.read()
 
-    def data_lines(self):
+    def data_lines(self) -> list[str]:
         return self.data().splitlines()
 
     def run(self):
