@@ -140,4 +140,9 @@ class Day09(Day):
         return board.score()
 
     def part2(self):
-        pass
+        board = Board.from_lines(self.data_lines())
+        board.solve()
+        print()
+        print(str(board))
+        print()
+        return board.score()
